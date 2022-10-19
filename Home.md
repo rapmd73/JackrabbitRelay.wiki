@@ -18,6 +18,7 @@ For now, this is going to be a roadmap of what is finished, in progress, and pla
 ## In Progress
 
 1. Version 2
+   1. Distributed lock manager. (Complete)
    1. Improve suppprt for previous completed cryptocurrency exchanges
    1. Rebuild entire frameork to allow expandability of additional exchanges/brokers
       1. Now allows unlimited API's to be added
