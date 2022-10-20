@@ -23,7 +23,7 @@ For now, this is going to be a roadmap of what is finished, in progress, and pla
    1. Rebuild entire frameork to allow expandability of additional exchanges/brokers
       1. Now allows unlimited API's to be added (Complte)
       1. Placing orders on spot cryptocurrency markets (Complete)
-      1. Placing orders on futures cryptocurrency markets (In Progress)
+      1. Placing orders on futures cryptocurrency markets (Complete)
       1. Support for forex broker OANDA (REST API), (Complete)
       1. Convert Version 1 programs to Version 2
 
