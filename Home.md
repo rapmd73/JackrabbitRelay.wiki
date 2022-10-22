@@ -1,5 +1,7 @@
 # Jackrabbit Relay, Version 2
 
+Version 1 documents includd in repository. VERSION 2 IS **NOT** READY FOR DOWNLOAD.
+
 Jackrabbit Relay is an API endpoint for stock, forex and cryptocurrency exchanges that accept REST webhooks. 
 
 This software is designed to act as an intermediary between TradingView, or any other RESP payload generator, and a broker/exchange for stocks, forex, and cryptocurrencies.
@@ -61,11 +63,11 @@ The **main** branch is currently frozen.
 **Special Thanks** to the following people for providing me with testing
 accounts.
 
-    1. Me4tGrind3r | Jonas
-    2. MisterCrease
-    3. Riodda
-    4. Cozzy
-    5. bobo2314
+   1. Me4tGrind3r | Jonas
+   1. MisterCrease
+   1. Riodda
+   1. Cozzy
+   1. bobo2314
 
 Having the test accounts really help in tracking issues and solving
 problems. If you would like to donate a test account, please DM me of Discord.
@@ -85,22 +87,25 @@ everything. Rinse and repeat as many times as needed :)
 
 [Relay Extras](https://youtu.be/qXykEckzEgs)
 
-## Exchanges
+## Forex Brokers
+### Confirmed working brokers
+
+   1. OANDA
+
+## Cryptocurrency Exchanges
 ### Confirmed working exchanges
 
-    ftx                 ftxus           kraken          kucoin
-
-### Problematic exchanges
-
-    binance
+   1. binance
+   1. ftx
+   1. ftxus
+   1. kraken
+   1. kucoin
 
 ### Theoretically supported
 
 This is a theoretical list. The exchange name listed below is what MUST be
 used in your alert message to interact with a given exchange. Some
 exchange may NOT work, but I have no way of testing them.
-
-These exchanges accept market and limit orders,
 
     aax                  ascendex             bequant              bibox                bigone               
     binance              binancecoinm         binanceus            binanceusdm          bit2c                
