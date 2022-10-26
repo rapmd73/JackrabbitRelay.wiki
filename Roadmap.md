@@ -25,6 +25,7 @@ Here is a list of what's finishd (and working), what currently being worked on (
       1. Placing orders on spot cryptocurrency markets (Complete)
       1. Placing orders on futures cryptocurrency markets (Complete)
       1. Support for forex broker OANDA (REST API), (Complete)
+      1. Logging fully separated by exchange/broker, account, and asset (Complete)
       1. Improve limit order processing.
       1. Convert Version 1 programs to Version 2
 
