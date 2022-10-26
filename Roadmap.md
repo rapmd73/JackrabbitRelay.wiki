@@ -21,10 +21,11 @@ Here is a list of what's finishd (and working), what currently being worked on (
    1. Distributed lock manager. (Complete)
    1. Improve suppprt for previous completed cryptocurrency exchanges
    1. Rebuild entire frameork to allow expandability of additional exchanges/brokers
-      1. Now allows unlimited API's to be added (Complte)
+      1. Now allows unlimited API's to be added (Complete)
       1. Placing orders on spot cryptocurrency markets (Complete)
       1. Placing orders on futures cryptocurrency markets (Complete)
       1. Support for forex broker OANDA (REST API), (Complete)
+      1. Improve limit order processing.
       1. Convert Version 1 programs to Version 2
 
 ## Future Plans
