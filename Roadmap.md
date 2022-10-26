@@ -1,6 +1,6 @@
-# Welcome to the JackrabbitRelay wiki!
+# Roadmap
 
-For now, this is going to be a roadmap of what is finished, in progress, and planned. Eventually, it will become full documentation.
+Here is a list of what's finishd (and working), what currently being worked on (and proabably broken), and what I would like to accomplish in the future.
 
 ## Finished
 
