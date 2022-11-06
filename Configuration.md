@@ -51,6 +51,8 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `LimitTaker` | Limit order. You pay taker fee, This is a fill or kill order |
 | `LimitMaker` | Limit order. You pay maker fee. |
 
+### Examples
+
 Note: KuCoin *requires* a passphrase as well. It is case sensitive and must be
 *EXACTLY* as you gave it to KuCoin. Here is an example:
 
