@@ -11,7 +11,7 @@ named something like `ftxus.cfg`. This file would be the configuration for the F
 
 In general, exchange/broker names follow this convention:
 
-> The name of each file is `[exchangename].cfg` where `[exchangename]` is the lowercase representation of your exchange. See the [Exchanges](https://github.com/rapmd73/JackrabbitRelay/wiki#forex-brokers).
+The name of each file is `[exchangename].cfg` where `[exchangename]` is the lowercase representation of your exchange. See the [Exchanges](https://github.com/rapmd73/JackrabbitRelay/wiki#forex-brokers).
 
 ### File contents
 
@@ -33,12 +33,12 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `RateLimit` | This is the amount Relay waits between each exchange API call. <br>*ALL EXCHANGES HAVE RATE LIMIT REQUIREMENTS*.<br>This value represent milliseconds. 1000 is one second. If you leave this out, chances are you will be banned from your exchange, most likely temporarily. You will have to tweak this number based upon your exchange/broker. |
 | `MaxAssets` | This is the maximum number of assets that can be traded simultaneously. |
 | `ReduceOnly` | This tells the exchange NOT to flip a position from long to short or vice-versa.<br>It can have any value as its presence is only required. |
-| `OrderTypeOverride` | This overrides the specified order type. |
+| `OrderTypeOverride` | This overrides the specified order type and applies to **ALL** orders on this account. |
 | `Reduction` | The amount to reduce your position to all your exchange to close it.<br>This is a percentage. Do NOT put a percent (%) sign. Use this ONLY if you receive errors closing a position. Finding the amount of the reduction is strictly *trial and error*. |
 | `Sandbox` | Any value accepted as its presence activates an exchange's/broker's testnet or sandbox mode. Demo accounts (like those provided by OANDA) will most likely **NOT** need this. |
 | `OverridePCTtable` | Overrides the PCT table and forces a balance percentage based upon the immediate current balance of the account for all orders on this exchange. |
 | `RemapSymbol` | For use with the TradingView `{{ticker}}` macro. All orders for this account are remapped. |
-| `Orphan` | Any value accepted as its presence tells Jackrabbit Relay to use `Oliver Twist` to manage and track limit orders. |
+| `Orphan` | Any value accepted as its presence tells Jackrabbit Relay to use `Oliver Twist` to manage and track limit orders. This applies to **ALL** limit orders on this account. |
 | `Webhook` | Many functions backfeed into Jackrabbit Relay for efficiency. This is usually the local host (127.0.0.1)and the port Jackrabbit Relay is running on. |
 | `Identity` | This is this account's identity string. This **MUST** be the same for all accounts of the **same name**. It is optional and *WILL* override the main identity string in `Identity.cfg`. If you use an account identity, be sure to use in in your order payload as well. |
 
