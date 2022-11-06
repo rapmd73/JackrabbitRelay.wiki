@@ -11,7 +11,7 @@ named something like `ftxus.cfg`. This file would be the configuration for the F
 
 In general, exchange/broker names follow this convention:
 
-> The name of each file is `[exchangename].cfg` where `[exchangename]` is the lowercase representation of your exchange. See the [Exchanges](#exchanges) section above.
+> The name of each file is `[exchangename].cfg` where `[exchangename]` is the lowercase representation of your exchange. See the [Exchanges](https://github.com/rapmd73/JackrabbitRelay/wiki#forex-brokers).
 
 ### File contents
 
