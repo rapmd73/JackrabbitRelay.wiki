@@ -5,7 +5,8 @@ Before Jackrabbit Relay is ready to run, it needs to be configured.
 ## Configuration files
 
 ### Location and file names
-This would be placed in a folder called `/home/JackrabbitRelay/Config/` and
+
+This would be placed in a folder called `/home/JackrabbitRelay2/Config/` and
 named something like `ftxus.cfg`. This file would be the configuration for the FTX.US exchange.
 
 In general, the name of each file is `[exchangename].cfg` where `[exchangename]` is the ccxt lowercase representation of your exchange. See the [Exchanges](#exchanges) section above.
