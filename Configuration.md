@@ -39,6 +39,7 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `RemapSymbol` | For use with the TradingView `{{ticker}}` macro. All orders for this account are remapped. |
 | `Orphan` | Any value accepted as its presence tells Jackrabbit Relay to use `Oliver Twist` to manage and track limit orders. |
 | `Webhook` | Many functions backfeed into Jackrabbit Relay for efficiency. This is usually the local host (127.0.0.1)and the port Jackrabbit Relay is running on. |
+| `Identity` | This is this account's identity string. This **MUST** be the same for all accounts of the **same name**. It is optional and *WILL* override the main identity string in `Identity.cfg`. If you use an account identity, be sure to use in in your order payload as well. |
 
 #Order types `OrderTypeOverride`:
 
