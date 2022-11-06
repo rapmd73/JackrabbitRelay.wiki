@@ -10,7 +10,7 @@ Description of the payload items
 | :--- | :--- |
 | `Identity` | The identity string from the main `Identity.cfg` or the one from the exchange config file, if one is used |
 | `Exchange` | This is one of the supported exchanges |
-| `Market` | This is the market you are trading. <table><tr><td>`Spot`<td><td>Working</td></tr><tr><td>`Future`<td><td>Working</td></tr><tr><td>`Margin`<td><td>In progress</td></tr></table> |
+| `Market` | This is the market you are trading. `Spot`, `Future`, `Margin`. Only applies to cryptocurrency markets. |
 | `Account` | All main accounts must be called `MAIN`. Subaccounts can be used (if your exchange supports them) and must be exactly as listed on the exchange. |
 | `OrderType` | This is one of the allowed [order types](#Order Types) |
 | `Action` | This is one of the [supported actions](#Actions) |
