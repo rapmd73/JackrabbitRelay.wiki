@@ -194,47 +194,12 @@ completed next.
 
 ## Updating
 
-Please be sure to update Jackrabbit Relay frequently. The following commands can be used to pull the latest code from GitHub:
+Please be sure to update Jackrabbit Relay frequently. Running the `install` command also updates your existing code base with the latest version.
 
 ```bash
 cd /home/GitHub/JackrabbitRelay
-git pull https://github.com/rapmd73/JackrabbitRelay
+./install
 ```
-
-**IMPORTANT** This only updates the files in the GitHub directory. **IT
-DOES NOT OVERWRITE ANY FILES IN THE WORKING DIRECTORIES**
-
-To update code that was installed via the `./install` script, there is also an update script that will do this for you. It also updates the Extras and Equilibrium directories as applicable:
-
-```bash
-cd /home/GitHub/JackrabbitRelay
-./update
-```
-
-## Structure
-
-The Jackrabbit Relay file structure and folder layout is as follows:
-
-| Folder | Description |
-| :--- | :--- |
-| `/home/JackrabbitRelay/` | This is the main folder |
-| `/home/JackrabbitRelay/Base/` | All program files go here |
-| `/home/JackrabbitRelay/Config/` | This is where all configuration files are stored |
-| `/home/JackrabbitRelay/Data/` | This is where all state tracking files are stored |
-| `/home/JackrabbitRelay/Logs/` | All log files go here |
-| `/home/JackrabbitRelay/Ledger/` | All ledger files go here |
-| `/home/JackrabbitRelay/Statistics/Balances` | Location for exchange balance data for Statistatorium |
-| `/home/JackrabbitRelay/Statistics/Charts` | Statistatorium charts |
-| `/home/JackrabbitRelay/Extras/Statistics` | Charting programs |
-
-In the base directory (`/home/JackrabbitRelay/Base/`), there are several
-files:
-| File | Description |
-| :--- | :--- |
-| `CCXT-PlaceOrder.spot` and `CCXT-PlaceOrder.future` | These are the Order Processors. You actually wont use these files directly, but rather copy them to the actual exchange designated order transactor, for example `PlaceOrder.ftxus.spot` |
-| `PlaceOrder.tester.spot` | This is just a dummy test module that you can use to test the connection with TradingView. |
-| `JackrabbitRelay` | This is the actual server program that waits for a connection. It should NOT be ran directly, but rather through the RelayLauncher shell script. |
-| `RelayLauncher` | This shell script sets the port and launches the server. It is the harness that keeps everything running and is what you place in your CronTab. |
 
 ## Configuration files
 
@@ -248,7 +213,7 @@ needs to be added to your crontab. BE SURE TO CHANGE THE 12345 TO THE
 PORT YOU WANT.
 
 ```crontab
-@reboot ( /home/JackrabbitRelay/Base/RelayLauncher 12345 & ) > /dev/null 2>&1
+@reboot ( /home/JackrabbitRelay2/StartJackrabbit 12345 & ) > /dev/null 2>&1
 ```
 
 ## Manual startup
@@ -256,6 +221,6 @@ PORT YOU WANT.
 Use the following command. Be sure to replace the 12345 with the proper port.
 
 ```bash
-( /home/JackrabbitRelay/Base/RelayLauncher 12345 & ) > /dev/null 2>&1
+( /home/JackrabbitRelay2/StartJackrabbit 12345 & ) > /dev/null 2>&1
 ```
 
