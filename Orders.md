@@ -8,6 +8,7 @@ Description of the payload items
 
 | Property Name | Description |
 | :--- | :--- |
+| `Identity` | The identity string from the main `Identity.cfg` or the one from the exchange config file, if one is used |
 | `Exchange` | This is one of the supported exchanges |
 | `Market` | This is the market you are trading. <table><tr><td>`Spot`<td><td>Working</td></tr><tr><td>`Future`<td><td>Working</td></tr><tr><td>`Margin`<td><td>In progress</td></tr></table> |
 | `Account` | All main accounts must be called `MAIN`. Subaccounts can be used (if your exchange supports them) and must be exactly as listed on the exchange. |
@@ -18,10 +19,13 @@ Description of the payload items
 | `Price` | For limit orders. This value can be `bid`, `ask`, or a value. If this is not present, the current closing price is used. |
 | `Leverage` | For binanceusdm and ftx, this sets the leverage amount |
 | `Margin` | For binanceusdm, this sets the margin to `Crossed` or `Isolated`. |
+| `ReduceOnly` | Prevents position flipping on exchanges/brokers that allow it. |
 | `Spread` | This evaluate the difference between the bid and ask prices. Trades are only places if the spread is *under this value* |
 | `OverridePCTtable` | Overrides thew PCT table and forces a balance percentage based upon the immediate current balance of the account |
+| `OverrideMaxAssets` | Override the `MaxAssets` setting from the account configuration for **THIS** order only. |
 | `RemapSymbol` | For use with the TradingView `{{ticker}}` macro. Only this order is remapped. Applies to THIS order only. |
-| `Orphan` | Uses OliverTwist to manage and track limit orders. Applies to THIS order only. ||
+| `Orphan` | Uses OliverTwist to manage and track limit orders. Applies to THIS order only. |
+| `LedgerNotes` | This is a note about this trade that is recorded in the ledger once the trade is filled. Can be any text you want. |
 
 ### Order Types
 
