@@ -29,16 +29,18 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `API` | Your API key exactly as your exchange/broker gives it to you. Do **NOT** give this out to anyone. |
 | `SECRET` | Your SECRET key exactly as your exchange gives it to you. This may also be called a bearer token (OANDA). Do **NOT** give this our to anyone. |
 | `Passphrase` | This is only required for exchanges that use passphrases, such as KuCoin. Do **NOT** give this out to anyone. |
-| `RateLimit` | This is the amount Relay waits between each exchange API call. <br> ALL EXCHANGES HAVE RATE LIMIT REQUIREMENTS. <br> This value represent milliseconds. 1000 is one second. If you leave this out, chances are you will be banned from your exchange, most likely temporarily. You will have to tweak this number based upon your exchange. |
+| `RateLimit` | This is the amount Relay waits between each exchange API call. <br>*ALL EXCHANGES HAVE RATE LIMIT REQUIREMENTS*.<br>This value represent milliseconds. 1000 is one second. If you leave this out, chances are you will be banned from your exchange, most likely temporarily. You will have to tweak this number based upon your exchange/broker. |
 | `MaxAssets` | This is the maximum number of assets that can be traded simultaneously. |
-| `ReduceOnly` | This tells the exchange NOT to flip a position from long to short or vice-versa. <br> It can have any value as its presence is only required. |
+| `ReduceOnly` | This tells the exchange NOT to flip a position from long to short or vice-versa.<br>It can have any value as its presence is only required. |
 | `OrderTypeOverride` | This overrides the specified order type. |
-| `Reduction` | The amount to reduce your position to all your exchange to close it. Deprecated... <br> This is a percentage. Do NOT put a percent (%) sign. Use this ONLY if you receive errors closing a position. Finding the amount of the reduction is strictly trial and error. |
-| `Sandbox` | Any value accepted as its presence activates an exchange's testnet or sandbox mode |
-| `OverridePCTtable` | Overrides thew PCT table and forces a balance percentage based upon the immediate current balance of the account for all orders on this exchange. |
+| `Reduction` | The amount to reduce your position to all your exchange to close it.<br>This is a percentage. Do NOT put a percent (%) sign. Use this ONLY if you receive errors closing a position. Finding the amount of the reduction is strictly *trial and error*. |
+| `Sandbox` | Any value accepted as its presence activates an exchange's/broker's testnet or sandbox mode. Demo accounts (like those provided by OANDA) will most likely **NOT** need this. |
+| `OverridePCTtable` | Overrides the PCT table and forces a balance percentage based upon the immediate current balance of the account for all orders on this exchange. |
 | `RemapSymbol` | For use with the TradingView `{{ticker}}` macro. All orders for this account are remapped. |
+| `Orphan` | Any value accepted as its presence tells Jackrabbit Relay to use `Oliver Twist` to manage and track limit orders. |
+| `Webhook` | Many functions backfeed into Jackrabbit Relay for efficiency. This is usually the local host (127.0.0.1)and the port Jackrabbit Relay is running on. |
 
-Order types `OrderTypeOverride`:
+#Order types `OrderTypeOverride`:
 
 | Property Name | Description |
 | :--- | :--- |
