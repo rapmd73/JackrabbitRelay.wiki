@@ -1,6 +1,6 @@
 # Jackrabbit Relay
 
-Version 1 documents includd in repository. VERSION 2 IS **NOT** READY FOR DOWNLOAD.
+Version 1 documents included in repository. VERSION 2 IS **NOT** READY FOR DOWNLOAD.
 
 Jackrabbit Relay is an API endpoint for stock, forex and cryptocurrency exchanges that accept REST webhooks. 
 
