@@ -15,28 +15,20 @@ In general, exchange/broker names follow this convention:
 
 ### File contents
 
-The Jackrabbit Relay configuration files contain JSON-based text. Here is an example:
+The Jackrabbit Relay configuration files contain JSON-based text. Here is an simple example:
 
 ```json
-{ "Account":"MAIN","API":"YourAPI","SECRET":"YourSecret","RateLimit":"200","MaxAssets":"7","Reduction":"0.00001","ReduceOnly":"Yes" }
+{ "Account":"MAIN","API":"YourAPI","SECRET":"YourSecret","RateLimit":"200","MaxAssets":"7" }
 ```
 
-Note: KuCoin *requires* a passphrase as well. It is case sensitive and must be
-*EXACTLY* as you gave it to KuCoin. Here is an example:
-
-```json
-# ./JackrabbitRelay/Config/kucoin.cfg
-{ "Account":"MAIN","API":"YourAPI","SECRET":"YourSecret","Passphrase":"YourPassphrase","RateLimit":"1000","MaxAssets":"7","Reduction":"0.00001","ReduceOnly":"Yes" }
-```
-
-Now for the details:
+A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon your needs. Here is a complete list of all of the configuration items available:
 
 | Property Name | Description |
 | :--- | :--- |
-| `Account` | This MUST be `MAIN`, case sensitive, for the main account of every exchange. |
-| `API` | Your API key exactly as your exchange gives it to you. |
-| `SECRET` | Your SECRET key exactly as your exchange gives it to you. |
-| `Passphrase` | This is only required for exchanges that use passphrases, such as KuCoin. |
+| `Account` | Every exchange/broker has at least one account. Some exchanges/brokers support sub-accounts as well. For your primary or first account, the name **MUST** be **MAIN**, case sensitive. |
+| `API` | Your API key exactly as your exchange/broker gives it to you. Do **NOT** give this out to anyone. |
+| `SECRET` | Your SECRET key exactly as your exchange gives it to you. This may also be called a bearer token (OANDA). Do **NOT** give this our to anyone. |
+| `Passphrase` | This is only required for exchanges that use passphrases, such as KuCoin. Do **NOT** give this out to anyone. |
 | `RateLimit` | This is the amount Relay waits between each exchange API call. <br> ALL EXCHANGES HAVE RATE LIMIT REQUIREMENTS. <br> This value represent milliseconds. 1000 is one second. If you leave this out, chances are you will be banned from your exchange, most likely temporarily. You will have to tweak this number based upon your exchange. |
 | `MaxAssets` | This is the maximum number of assets that can be traded simultaneously. |
 | `ReduceOnly` | This tells the exchange NOT to flip a position from long to short or vice-versa. <br> It can have any value as its presence is only required. |
@@ -54,6 +46,14 @@ Order types `OrderTypeOverride`:
 | `Limit` | Limit order. Exchange decides what you pay (maker/taker). Unlike market orders, limit order have a high rate of failure. |
 | `LimitTaker` | Limit order. You pay taker fee, This is a fill or kill order |
 | `LimitMaker` | Limit order. You pay maker fee. |
+
+Note: KuCoin *requires* a passphrase as well. It is case sensitive and must be
+*EXACTLY* as you gave it to KuCoin. Here is an example:
+
+```json
+# ./JackrabbitRelay2/Config/kucoin.cfg
+{ "Account":"MAIN","API":"YourAPI","SECRET":"YourSecret","Passphrase":"YourPassphrase","RateLimit":"1000","MaxAssets":"7","Reduction":"0.00001","ReduceOnly":"Yes" }
+```
 
 Jackrabbit Relay supports multiple API keys per exchange (sub)account. This is
 accomplished by this format:
