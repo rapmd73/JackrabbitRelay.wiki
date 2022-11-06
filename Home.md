@@ -1,4 +1,4 @@
-# Jackrabbit Relay, Version 2
+# Jackrabbit Relay
 
 Version 1 documents includd in repository. VERSION 2 IS **NOT** READY FOR DOWNLOAD.
 
