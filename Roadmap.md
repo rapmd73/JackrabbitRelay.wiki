@@ -18,7 +18,7 @@ Here is a list of what's finishd (and working), what currently being worked on (
 ## In Progress
 
 1. Version 2
-   1. Distributed lock manager. (Complete)
+   1. Distrubuted lock manager/memory data store (Complete)
    1. Improve suppprt for previous completed cryptocurrency exchanges
    1. Rebuild entire frameork to allow expandability of additional exchanges/brokers
       1. Now allows unlimited API's to be added (Complete)
@@ -28,7 +28,9 @@ Here is a list of what's finishd (and working), what currently being worked on (
       1. Logging fully separated by exchange/broker, account, and asset (Complete)
       1. DSR (duplicate signal remover) converted to Vwersion 2 (Complete)
       1. Tester converted to Version 2 (Complete)
-      1. Improve limit order processing
+      1. Improve limit order processing and management (Complete)
+      1. Improve ledger system (Complete)
+      1. distru1. distrubuted lock manager/memory data store (Complete)buted lock manager/memory data store (Complete)
       1. Convert Version 1 programs to Version 2
 
 ## Future Plans
