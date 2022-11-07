@@ -43,11 +43,11 @@ Here is a breakdown of the above payload. All elements are required.
 | `Asset` | `{{ticker}}` as TradingView will fill it in |
 | `Price` | `{{close}}`, the current closing price at the time of the alert |
 | `AvgProfit`| `{{plot_0}}`, Average Profits. These **MUST** be the exact TV macro used here. They will be filled in at the time of the alert |
-| `LProfit` | `{{plot_1}}` | Last Profit |
-| `TCycles` | `{{plot_2}}` | Completed trade cycles or sells |
-| `CBuys` | `{{plot_3}}` |  Current number of buys for this trade cycle |
+| `LProfit` | `{{plot_1}}`, Last Profit |
+| `TCycles` | `{{plot_2}}`, Completed trade cycles or sells |
+| `CBuys` | `{{plot_3}}`,  Current number of buys for this trade cycle |
 | `MBCycle` | `{{plot_4}}` | Maximum number of buys encountered **SO FAR** |
-| `TBuys` | `{{plot_5}}` | Total buys |
-| `PSize` | The position size. Can be a number or perecentage |
+| `TBuys` | `{{plot_5}}`, Total buys |
 | `Link` | The TradingView link to the chart |
 | `Identity` | You identity for Relay. Required for version 2 |
+| Regular Order mssage | All of the regular elements to complete a standarin order |
