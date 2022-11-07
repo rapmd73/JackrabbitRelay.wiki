@@ -6,7 +6,7 @@ Before I go any further, I need to thank each and every one of my current patron
 
 Your comments, suggestions, and ideas have been and will continue to be, the inspiration for future growth.
 
-There is really no amount of words that I can use to express my gratitude. **Thank you**
+There is really no amount of words that I can use to express my gratitude. **Thank you!**
 
 ## The cost of open source
 
