@@ -58,6 +58,11 @@ mv Identity.safe Identity.cfg
 
 As soon as you complete the above steps, any order that does not have the identity reference will **NOT** be processed and the log will reflect that. You do not need to reboot or restart anything. 
 
-Using MakeIdentity will give you an identity string that can be copied into your exchange configuration. Each acount can have its own identity separate of the clobal one.
+Using MakeIdentity will give you an identity string that can be copied into your exchange configuration. Each acount can have its own identity separate of the global one. Here is an example. Multiple APIs must have the save Identity.
+
+```json
+{ "Account":"MAIN","API 1":"YourAPI","SECRET 1":"YourSecret","RateLimit":"200","Identity":"Your Identity" }
+{ "Account":"MAIN","API 2":"YourAPI","SECRET 2":"YourSecret","RateLimit":"200","Identity":"Your Identity" }
+```
 
 **DO NOT SHARE YOUR IDENTITY WITH ANYONE**. Doing so will give anyone with it control or your trading.
