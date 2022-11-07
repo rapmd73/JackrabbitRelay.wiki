@@ -50,4 +50,4 @@ Here is a breakdown of the above payload. All elements are required.
 | `TBuys` | `{{plot_5}}`, Total buys |
 | `Link` | The TradingView link to the chart |
 | `Identity` | You identity for Relay. Required for version 2 |
-| Regular Order mssage | All of the regular elements to complete a standarin order |
+| Regular Order message | All of the regular elements to complete a standard order |
