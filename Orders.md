@@ -9,7 +9,7 @@ Description of the payload items
 | Property Name | Description |
 | :--- | :--- |
 | `Identity` | The identity string from the main `Identity.cfg` or the one from the exchange config file, if one is used |
-| `Exchange` | This is one of the supported exchanges |
+| `Exchange` | This is one _or more_ of the supported exchanges Relay supports virtual exchanges/brokers, like the [DSR](https://github.com/rapmd73/JackrabbitRelay/wiki/DSR), so they can be supplied here. for example, "dsr,kucoin". A virtual exchange is an order modifier process to enhance or provide extra analysis. |
 | `Market` | This is the market you are trading. `Spot`, `Future`, `Margin`. Only applies to cryptocurrency markets. |
 | `Account` | All main accounts must be called `MAIN`. Subaccounts can be used (if your exchange supports them) and must be exactly as listed on the exchange. |
 | `OrderType` | This is one of the allowed [order types](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#order-types) |
