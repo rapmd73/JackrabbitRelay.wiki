@@ -1,5 +1,17 @@
 # Installation/Setup
 
+## Stopping Version 1
+
+This step only allpies if you are running Version 1. If you are not running Version 1. just skip this step.
+
+```bash
+ps xaf | egrep "JackrabbitRelay|Equilibrium|Procurator"
+```
+
+
+
+## Installing and setting up Version 2
+
 Please be aware that you may need to switch to your root account. Please
 follow the necessary instructions provided by your VPS provider. This
 document assumes you are already at root level or have your virtual
