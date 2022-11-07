@@ -1,4 +1,4 @@
-# Supported Exchanges/Brokers
+# Supported Exchanges and Brokers
 
 ## Forex Brokers
 ### Confirmed working brokers
