@@ -8,7 +8,15 @@ This step only allpies if you are running Version 1. If you are not running Vers
 ps xaf | egrep "JackrabbitRelay|Equilibrium|Procurator"
 ```
 
+You should sewe something like the below image.
 
+![Jackrabbit Relay Version 1 process list](https://github.com/rapmd73/JackrabbitRelay/blob/alpha-1/WikiImages/V1procList.png)
+
+Now we modify the above command to stop all the listed processes.
+
+```bash
+kill -s 9 \`ps xaf | egrep "JackrabbitRelay|Equilibrium|Procurator" | cut -b-8\`
+```
 
 ## Installing and setting up Version 2
 
