@@ -50,4 +50,4 @@ Here is a breakdown of the above payload. All elements are required.
 | `TBuys` | `{{plot_5}}` | Total buys |
 | `PSize` | The position size. Can be a number or perecentage |
 | `Link` | The TradingView link to the chart |
-| `Identity` | You identity for Relay, if you set one up |
+| `Identity` | You identity for Relay. Required for version 2 |
