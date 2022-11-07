@@ -98,7 +98,7 @@ swap, 40 gigs of SSD storage. This software was developed for the
 intention of using a VPS to its fullest extent. If you wish to use a
 virtual environment, please consult your VPS documentation.
 
-Jackrabbit Relay requires Python 3 and pip3. If you do not have pip3, the
+Jackrabbit Relay requires Python 3 (version 3.8.10) and pip3. If you do not have pip3, the
 below link will show you how to install it.
 
     https://www.linuxscrew.com/install-pip
