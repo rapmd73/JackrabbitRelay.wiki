@@ -1,6 +1,6 @@
 # JackrabbitRelay Order Payloads
 
-This document details the various types of order payloads.
+This document details the various types of order payloads or messages. These messages are what help platforms like TradingView talk to Jackrabbit Relay.
 
 ## Payload Synopsis
 
