@@ -30,7 +30,7 @@ Here is a list of what's finishd (and working), what currently being worked on (
       1. Tester converted to Version 2 (Complete)
       1. Improve limit order processing and management (Complete)
       1. Improve ledger system (Complete)
-      1. distru1. distrubuted lock manager/memory data store (Complete)buted lock manager/memory data store (Complete)
+      1. Distrubuted lock manager/memory data store (Complete)buted lock manager/memory data store (Complete)
       1. Convert Version 1 programs to Version 2
 
 ## Future Plans
