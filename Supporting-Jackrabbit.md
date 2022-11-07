@@ -2,15 +2,30 @@
 
 ## Current patrons and subscribers
 
-I need to think each and every one of my current subscribers and sponsors. It's because of you that Jackrabbit has gotten as far as it has. Your financial support has been invaluable and covering all of the expenses needed in developing and testing this software and getting it to progress to where it is right now. There is really no amount of words that I can use to express my gratitude.
+Before I go any further, I need to thank each and every one of my current patrons and sponsors. It's because of you that Jackrabbit has gotten as far as it has. Your financial support has been invaluable in covering all of the expenses needed in developing and testing of Jackrabbit and getting it to where it is right now. 
 
+Your comments, suggestions, and ideas have been and will continue to be, the inspiration for future growth.
+
+There is really no amount of words that I can use to express my gratitude. **Thank you**
 
 ## The cost of open source
 
-Open source software is wonderful as you get to use it for free. It is really a wonderful way of getting to try something and see just how well it works. However, what often doesn't get mentioned or overlooked, is that open source software is not free to develop.
+Open source software is wonderful as you get to use Jackrabbit for free. It is really a wonderful way of getting to try something and see just how well it works. However, what often doesn't get mentioned or is overlooked, is that open source software is not free to develop. Developing Jackrabbit has been and is quite expensive. There is actually quite a bit that goes into developing Jackrabbit (excluding my time),
 
-Developing Jackrabbit has been and is quite expensive. There are a lot of subscriptions and services that need to be paid for its continued development. There are also expenses in electricity for running the machines that I use in my testing and even the servers that I have to rent each month to test different scenarios aren't free. That really is the unspoken dark side to open source software.
+1. Several paid subscriptions
+1. Cost of the development server and associated equipement
+1. Cost of renting servers for testing
+
+That really is the unspoken dark side to open source software.
 
 ## Supporting
 
-If you would like to help support this project financially, please click on the [heart shaped sponsor's button](https://github.com/sponsors/rapmd73) in the right column of this page. Anything donated goes to the costs of sustaining Jackrabbit Relay. Thank you.
+This is where I need your help. Please supoort Jackrabbit to continue its developement.
+
+You can help cover the expenses of developing and maintaining Jackrabbit be choosing one of the following:
+
+* Become a GitHub sponsor by clicking on the [heart shaped sponsor's button](https://github.com/sponsors/rapmd73) in the right column of this page. 
+* Sign up to [my patreon](https://www.patreon.com/RD3277) web site. There is only one tier and your get access to my premium TradingView Jackrabbit TV modules.
+
+**Thank you**
+
