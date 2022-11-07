@@ -4,7 +4,7 @@ This document details setting up an identity. This should only be used if you pl
 
 *This is **NOT** a substitute for a reliable and properly configured firewall*.
 
-**Version 2 REQIRES a global identity to work**.  The server **WILL** refuse to process any orders without it.
+**Version 2 REQUIRES a global identity to work**.  The server **WILL** refuse to process any orders without it.
 
 ##  Identity
 
