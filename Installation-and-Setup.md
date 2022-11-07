@@ -2,6 +2,8 @@
 
 ## Stopping Version 1
 
+**IMPORTANT**: Do **NOT** delete any files! 
+
 This step only allpies if you are running Version 1. If you are not running Version 1. just skip this step.
 
 ```bash
@@ -17,6 +19,8 @@ Now we modify the above command to stop all the listed processes.
 ```bash
 kill -s 9 \`ps xaf | egrep "JackrabbitRelay|Equilibrium|Procurator" | cut -b-8\`
 ```
+
+If you repeat the above `ps` command, all of the previous processes should now be gone and version 1 of Jackrabbit Relay completely shut down.
 
 ## Installing and setting up Version 2
 
