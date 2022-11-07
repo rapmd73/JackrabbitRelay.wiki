@@ -74,6 +74,8 @@ problems. If you would like to donate a test account, please DM me of Discord.
 
 ## Video
 
+Version 2 videos will be released soon.
+
 Yes, there's videos. Please watch them, then come back here and read
 everything. Rinse and repeat as many times as needed :)
 
@@ -93,13 +95,9 @@ A list of supported exchanges/brokers is located [here](https://github.com/rapmd
 
 ## Requirements
 
-This software requires a VPS with one core, one gig of RAM, 2 gigs of
-swap, 40 gigs of SSD storage. This software was developed for the
-intention of using a VPS to its fullest extent. If you wish to use a
-virtual environment, please consult your VPS documentation.
+This software requires a VPS with one core (2 cores is headily recomended), one gig of RAM, 2 gigs of swap, 40 gigs of SSD storage. This software was developed for the intention of using a VPS to its fullest extent. If you wish to use a virtual environment, please consult your VPS documentation.
 
-Jackrabbit Relay requires Python 3 (version 3.8.10) and pip3. If you do not have pip3, the
-below link will show you how to install it.
+Jackrabbit Relay requires Python 3 (version 3.8.10) and pip3. If you do not have pip3, the below link will show you how to install it.
 
     https://www.linuxscrew.com/install-pip
 
@@ -108,7 +106,9 @@ version. please be sure you are in route or in your virtual environment
 appropriate to the documentation of your VPS. the below command is for
 Ubuntu.you will need to use the package manager appropriate to your VPS.
 
+```bash
     apt install python3-pip
+```
 
 ## Security and firewall
 
