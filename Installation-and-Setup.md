@@ -2,7 +2,7 @@
 
 ## Stopping Version 1
 
-**IMPORTANT**: Do **NOT** delete any files! 
+**IMPORTANT**: Follow **ALL** of these steps **IN ORDER**! 
 
 This step only allpies if you are running Version 1. If you are not running Version 1. just skip this step.
 
