@@ -22,13 +22,23 @@ kill -s 9 \`ps xaf | egrep "JackrabbitRelay|Equilibrium|Procurator" | cut -b-8\`
 
 If you repeat the above `ps` command, all of the previous processes should now be gone and version 1 of Jackrabbit Relay completely shut down.
 
+Now to move and backup everything. We are going to make **THREE (3)** backup copies of the `GitHub` folder AND the active `JackrabbitRelay` folder. Yes, I'm being paranoid, _but better safe then sorry_, especially with your configuration files.
+
+```bash
+mkdir -p /home2
+cp -lpr /home/GitHub/ /home2/GH.1
+cp -lpr /home/GitHub/ /home2/GH.2
+cp -lpr /home/GitHub/ /home2/GH.3
+cp -lpr /home/JackrabbitRelay/ /home2/JRR.1
+cp -lpr /home/JackrabbitRelay/ /home2/JRR.2
+cp -lpr /home/JackrabbitRelay/ /home2/JRR.3
+```
+
+At this point, you have three copies of the version 1 GitHub and active Jackrabbit Relay folders.
+
 ## Installing and setting up Version 2
 
-Please be aware that you may need to switch to your root account. Please
-follow the necessary instructions provided by your VPS provider. This
-document assumes you are already at root level or have your virtual
-environment established, both are beyond the scope of this
-documentation.
+Please be aware that you may need to switch to your root account. Please follow the necessary instructions provided by your VPS provider. This document assumes you are already at root level or have your virtual environment established, both are beyond the scope of this documentation.
 
 Start with these shell commands
 
