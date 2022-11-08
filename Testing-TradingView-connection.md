@@ -12,7 +12,7 @@ In the Extras folder is the script that can be copied/pasted into TradingView's 
 
 ## Setup
 
-Use the following or something similar for your TradingView alert message,
+Use the following or something similar for your TradingView alert message (any asset can be used and no actual trades will be placed),
 
 ```json
 { "Exchange":"tester","Market":"Spot","Account":"MAIN","Action":"Buy","Asset":"AAVE/USD","Identity":"Your Identity" }
