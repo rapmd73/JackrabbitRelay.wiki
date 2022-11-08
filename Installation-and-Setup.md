@@ -2,6 +2,8 @@
 
 Please be aware that you may need to switch to your root account. Please follow the necessary instructions provided by your VPS provider. This document assumes you are already at root level or have your virtual environment established, both are beyond the scope of this documentation.
 
+Virtual screens significantly make this process easier. If you aren't familar with them, please watch [This video](https://youtu.be/hoGZ7q-aw6g) before continuing.
+
 ## Stopping Version 1
 
 **IMPORTANT**: Follow **ALL** of these steps **IN ORDER**! 
