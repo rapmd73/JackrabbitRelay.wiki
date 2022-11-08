@@ -119,4 +119,4 @@ The file looks something like this:
 
 Using `nano` or `mcedit` of some other text editor, add your VPS IP address to this file and save it.
 
-Now you need to [configure](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration) your first exchange.
+Now you need to [configure](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration) your first exchange. You will need to follow your exchage/broker documentation to obtain an API/SECRET  or Bearer Token combination.
