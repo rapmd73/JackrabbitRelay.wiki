@@ -98,6 +98,7 @@ cd /home/JackrabbitRelay2/Config
 Now wwe set up the `IPList.cfg` file. The perion (.) is required in this command. This command will copy a list of IP addresses that are allow to place a trade on your system.
 
 ```bash
+cd /home/JackrabbitRelay2/Config
 cp /home/GitHub/JackrabbitRelay/Config/IPList.cfg .
 ```
 
