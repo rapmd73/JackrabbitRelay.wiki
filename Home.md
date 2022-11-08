@@ -68,6 +68,7 @@ accounts.
    1. Riodda
    1. Cozzy
    1. bobo2314
+   1. Alca
 
 Having the test accounts really help in tracking issues and solving
 problems. If you would like to donate a test account, please DM me of Discord.
