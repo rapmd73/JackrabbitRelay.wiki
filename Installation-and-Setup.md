@@ -4,13 +4,13 @@
 
 **IMPORTANT**: Follow **ALL** of these steps **IN ORDER**! 
 
-This step only allpies if you are running Version 1. If you are not running Version 1. just skip this step.
+This step only applies if you are running Version 1. If you are not running Version 1. just skip this step.
 
 ```bash
 ps xaf | egrep "JackrabbitRelay|Equilibrium|Procurator"
 ```
 
-You should sewe something like the below image.
+You should see something like the below image.
 
 ![Jackrabbit Relay Version 1 process list](https://github.com/rapmd73/JackrabbitRelay/blob/alpha-1/WikiImages/V1procList.png)
 
@@ -36,14 +36,14 @@ cp -lpr /home/JackrabbitRelay/ /home2/JRR.3
 
 At this point, you have three copies of the version 1 GitHub and active Jackrabbit Relay folders.
 
-Now we need to removew the version `JackrabbitRelay` folder. **TAKE YOUR TIME AND CHECK YOUR TYPING CAREFULLY**. Be sure you are in the `/home/GitHub` folder. **DOUBLE CHECK EVERYTHING!!**
+Now we need to remove the version 1 `JackrabbitRelay` folder. **TAKE YOUR TIME AND CHECK YOUR TYPING CAREFULLY**. Be sure you are in the `/home/GitHub` folder. **DOUBLE CHECK EVERYTHING!!**
 
 ```bash
 cd /home/GitHub
 rm -r JackrabbitRelay
 ```
 
-All version 1 filles have been removed from the `/home` folder and you are ready to install Version 2. If you have followed **ALL** of the above, you have **THREE (3)** backups as a precaution. Preceed with the installation of Version 2.
+All version 1 files have been removed from the `/home/GitHub` folder and you are ready to install Version 2. If you have followed **ALL** of the above, you have **THREE (3)** backups as a precaution. Proceed with the installation of Version 2.
 
 ## Installing and setting up Version 2
 
