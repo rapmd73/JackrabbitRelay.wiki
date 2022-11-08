@@ -17,7 +17,7 @@ You should see something like the below image.
 Now we modify the above command to stop all the listed processes.
 
 ```bash
-kill -s 9 \`ps xaf | egrep "JackrabbitRelay|Equilibrium|Procurator" | cut -b-8\`
+kill -s 9 `ps xaf | egrep "JackrabbitRelay|Equilibrium|Procurator" | cut -b-8`
 ```
 
 If you repeat the above `ps` command, all of the previous processes should now be gone and version 1 of Jackrabbit Relay completely shut down.
