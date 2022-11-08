@@ -36,6 +36,15 @@ cp -lpr /home/JackrabbitRelay/ /home2/JRR.3
 
 At this point, you have three copies of the version 1 GitHub and active Jackrabbit Relay folders.
 
+Now we need to removew the version `JackrabbitRelay` folder. **TAKE YOUR TIME AND CHECK YOUR TYPING CAREFULLY**. Be sure you are in the `/home/GitHub` folder. **DOUBLE CHECK EVERYTHING!!**
+
+```bash
+cd /home/GitHub
+rm -r JackrabbitRelay
+```
+
+All version 1 filles have been removed from the `/home` folder and you are ready to install Version 2. If you have followed **ALL** of the above, you have **THREE (3)** backups as a precaution. Preceed with the installation of Version 2.
+
 ## Installing and setting up Version 2
 
 Please be aware that you may need to switch to your root account. Please follow the necessary instructions provided by your VPS provider. This document assumes you are already at root level or have your virtual environment established, both are beyond the scope of this documentation.
