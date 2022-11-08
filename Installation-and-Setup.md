@@ -4,7 +4,7 @@
 
 **IMPORTANT**: Follow **ALL** of these steps **IN ORDER**! 
 
-This step only applies if you are running Version 1. If you are not running Version 1. just skip this step.
+This step only applies if you are running Version 1. If you are not running Version 1. just skip this and go to [installing Version 2](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#installing-and-setting-up-version-2).
 
 ```bash
 ps xaf | egrep "JackrabbitRelay|Equilibrium|Procurator"
