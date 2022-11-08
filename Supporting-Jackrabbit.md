@@ -12,7 +12,7 @@ There is really no amount of words that I can use to express my gratitude. **Tha
 
 Open source software is wonderful as you get to use Jackrabbit for free. It is really a wonderful way of getting to try something and see just how well it works. However, what often doesn't get mentioned or is overlooked, is that open source software is not free to develop. Developing Jackrabbit has been and is quite expensive. There is actually quite a bit that goes into developing Jackrabbit (excluding my time),
 
-1. Several paid subscriptions
+1. Several paid subscriptions/services
 1. Cost of the development server and associated equipement
 1. Cost of renting servers for testing
 
