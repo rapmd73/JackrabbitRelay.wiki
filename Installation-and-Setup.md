@@ -94,3 +94,29 @@ cd /home/JackrabbitRelay2/Config
 ```
 
 **DO NOT GIVE THIS INFORMATION TO ANYONE**. This information must be included in your orders for Jackrabbit Relay to carry out a trade.
+
+Now wwe set up the `IPList.cfg` file. The perion (.) is required in this command. This command will copy a list of IP addresses that are allow to place a trade on your system.
+
+```bash
+cp /home/GitHub/JackrabbitRelay/Config/IPList.cfg .
+```
+
+The file looks something like this:
+
+```bash
+# Local host
+127.0.0.1
+
+# TradingView
+52.89.214.238
+34.212.75.30
+54.218.53.128
+52.32.178.7
+
+# Your VPS IP address
+127.0.0.1
+```
+
+Using `nano` or `mcedit` of some other text editor, add your VPS IP address to this file and save it.
+
+Now we need to [configure](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration) your first exchange.
