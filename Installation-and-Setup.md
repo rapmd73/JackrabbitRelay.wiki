@@ -6,7 +6,9 @@ Virtual screens significantly make this process easier. If you aren't familar wi
 
 ## Stopping Version 1
 
-**IMPORTANT**: Follow **ALL** of these steps **IN ORDER**! 
+**IMPORTANT**: Follow **ALL** of these steps **IN ORDER**! **DO NOT DELETE YOUR `/home/Jackrabbit` VERSION 1 DIRECTORY**.
+
+Be sure to carefully **PLAN** when you upgrade from Version 1 to Version 2. Any open trades could potentially take loses.
 
 This step only applies if you are running Version 1. If you are not running Version 1. just skip this and go to [installing Version 2](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#installing-and-setting-up-version-2).
 
