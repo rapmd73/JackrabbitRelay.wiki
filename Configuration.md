@@ -38,6 +38,7 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `Sandbox` | Any value accepted as its presence activates an exchange's/broker's testnet or sandbox mode. Demo accounts (like those provided by OANDA) will most likely **NOT** need this. |
 | `OverridePCTtable` | Overrides the PCT table and forces a balance percentage based upon the immediate current balance of the account for all orders on this exchange. |
 | `RemapSymbol` | For use with the TradingView `{{ticker}}` macro. All orders for this account are remapped. |
+| `CloseOnSell` | For use with the TradingView, particulatly strategies. Closes the enire position of a `sell` action. |
 | `Orphan` | Any value accepted as its presence tells Jackrabbit Relay to use `Oliver Twist` to manage and track limit orders. This applies to **ALL** limit orders on this account. |
 | `Webhook` | Many functions backfeed into Jackrabbit Relay for efficiency. This is usually the local host (127.0.0.1)and the port Jackrabbit Relay is running on. |
 | `Identity` | This is this account's [identity](https://github.com/rapmd73/JackrabbitRelay/wiki/Identity) string. This **MUST** be the same for all accounts of the **same name**. It is optional and *WILL* override the main identity string in `Identity.cfg`. If you use an [account identity](https://github.com/rapmd73/JackrabbitRelay/wiki/Identity), be sure to use in in your order payload as well for that account reference. |
