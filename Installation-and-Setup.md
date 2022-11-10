@@ -6,7 +6,9 @@ Virtual screens significantly make this process easier. If you aren't familar wi
 
 ## Stopping Version 1
 
-**IMPORTANT**: Follow **ALL** of these steps **IN ORDER**! **DO NOT DELETE YOUR `/home/Jackrabbit` VERSION 1 DIRECTORY**.
+**IMPORTANT**: Follow **ALL** of these steps **IN ORDER**! 
+
+**DO NOT DELETE YOUR `/home/Jackrabbit` VERSION 1 DIRECTORY**.
 
 Be sure to carefully **PLAN** when you upgrade from Version 1 to Version 2. Any open trades could potentially take loses.
 
