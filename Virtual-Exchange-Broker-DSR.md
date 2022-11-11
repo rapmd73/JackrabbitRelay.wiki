@@ -14,7 +14,7 @@ Below is an example of the TradingView alert message.
   "Recipe":"#ATR #RSI #DCA",
   "Action":"Buy",
   "Exchange":"dsr,kucoin",
-  "Account":"MAIN",
+  "Account":"Sandbox,MAIN",
   "Market":"Spot",
   "Asset":"{{ticker}}",
   "Price":"{{close}}",
@@ -29,6 +29,17 @@ Below is an example of the TradingView alert message.
   "Identity":"YourIdentity"
 }
 ```
+
+**Important**: the exchange AND the account items must corespond with each other,
+
+```json
+{
+  "Exchange":"dsr,kucoin",
+  "Account":"Sandbox,MAIN",
+}
+```
+
+In the above example, `dsr` uses account `Sandbox` while `kucoin` uses account `MAIN`. The order and count are exact between `Exchange` and `Account`. _ALL security layers are enforced at all times, even with virtual exchanges_.
 
 Here is a breakdown of the above payload. All elements are required.
 
