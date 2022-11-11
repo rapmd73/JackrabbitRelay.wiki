@@ -141,6 +141,8 @@ PORT YOU WANT.
 @reboot ( /home/JackrabbitRelay2/StartJackrabbit 12345 & ) > /dev/null 2>&1
 ```
 
+If you are running Version 1, be sure to disable or remove thew Version 1 startup from youe crobtab when you upgrade to Version 2.
+
 ## Manual startup
 
 Use the following command. Be sure to replace the 12345 with the proper port.
