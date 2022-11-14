@@ -119,12 +119,15 @@ A walk though on [installing and configuring](https://github.com/rapmd73/Jackrab
 
 ## Updating
 
-Please be sure to update Jackrabbit Relay frequently. Running the `install` command also updates your existing code base with the latest version.
+Please be sure to update Jackrabbit Relay frequently. Running the `install` command also updates your existing code base with the latest version. Be sure to run `UpdatePlaceOrder` with a list of your exchanges.
 
 ```bash
 cd /home/GitHub/JackrabbitRelay
 ./install
+./UpdatePlaceOrder binance kucoin
 ```
+
+The above will update Binance and Kucoin. Use **YOUR** exchanges in the command line. If you are using OANDA only, put nothing after `UpdatePlaceOrder`.
 
 ## Configuration files
 
