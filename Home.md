@@ -85,7 +85,7 @@ everything. Rinse and repeat as many times as needed :)
 
 ## Supported Exchanges/Brokers
 
-A list of supported exchanges/brokers is located [here](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-Brokers). In total, over 100 exchanges/brokers are supported.
+A list of supported exchanges/brokers is located [here](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers). In total, over 100 exchanges/brokers are supported.
 
 ## Requirements
 
