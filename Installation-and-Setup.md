@@ -136,6 +136,6 @@ cd /home/GitHub/JackrabbitRelay
 ./UpdatePlaceOrder kucoin
 ```
 
-`TV2Exchange` only need to bwe ran once for every exchange/account you plan to use with TradingView.. The update process will manage the symbol maps from then on.
+`TV2Exchange` only need to be ran once for every exchange/account you plan to use with TradingView.. The update process will manage the symbol maps from then on.
 
 `UpdatePlaceOrder` should be ran for your exchanges after each and every update.
