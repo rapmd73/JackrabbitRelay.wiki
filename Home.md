@@ -129,7 +129,7 @@ cd /home/GitHub/JackrabbitRelay
 ## Configuration files
 
 Information regarding the exchange configuration files can be found
-[here](./Documentation/Config.MD).
+[here](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration).
 
 ## Reboot startup
 
