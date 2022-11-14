@@ -127,3 +127,15 @@ The file looks something like this:
 Using `nano` or `mcedit` of some other text editor, add your VPS IP address to this file and save it.
 
 Now you need to [configure](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration) your first exchange. You will need to follow your exchage/broker documentation to obtain an API/SECRET  or Bearer Token combination.
+
+After you have configured your exchanges/brokers, you'll need to run the following:
+
+```bash
+cd /home/GitHub/JackrabbitRelay
+./Extras/TV2Exchange kucoin MAIN
+./UpdatePlaceOrder kucoin
+```
+
+`TV2Exchange` only need to bwe ran once for every exchange/account you plan to use with TradingView.. The update process will manage the symbol maps from then on.
+
+`UpdatePlaceOrder` should be ran for your exchanges after each and every update.
