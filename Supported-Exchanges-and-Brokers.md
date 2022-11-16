@@ -30,8 +30,7 @@ BitMart requires am **UserID**:
 "UserID":"blah",
 ```
 
-The column name **IS** the Jackrabbit Relay configuration element reference and it is **CASESENSITIVE**.
-
+The column name **IS** the Jackrabbit Relay configuration element reference and it is **CASE SENSITIVE**. Be aware that this table scrolls left/right.
 
 | Exchange | Order types | API | SECRET | UserID | UserLogin | Passphrase | 2Factor | PrivateKey | LoginWallet | Token |
 |:--|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
