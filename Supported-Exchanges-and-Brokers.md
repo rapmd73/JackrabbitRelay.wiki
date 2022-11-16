@@ -16,129 +16,139 @@
 
 ### Theoretically supported
 
-This is a theoretical list. The exchange name listed below is what MUST be
-used in your alert message to interact with a given exchange. Some
-exchange may NOT work, but I have no way of testing them.
+This is a theoretical list. The exchange name listed below is what MUST be used in your alert message to interact with a given exchange. Some exchange may NOT work, but I have no way of testing them. Fields with a **Y** in them are **REQUIRED** by the exchange for login credentials.
 
-| Exchange | Allowed order types |
-|:--|:---|
-| aax                  | Limit and Market |
-| alpaca               | Limit and Market |
-| ascendex             | Limit and Market |
-| bequant              | Limit and Market |
-| bibox                | Limit and Market |
-| bigone               | Limit and Market |
-| binance              | Limit and Market |
-| binancecoinm         | Limit and Market |
-| binanceus            | Limit and Market |
-| binanceusdm          | Limit and Market |
-| bit2c                | Limit and Market |
-| bitbank              | Limit and Market |
-| bitbay               | Limit and Market |
-| bitbns               | Limit and Market |
-| bitcoincom           | Limit and Market |
-| bitfinex             | Limit and Market |
-| bitfinex2            | Limit and Market |
-| bitflyer             | Limit and Market |
-| bitforex             | Limit and Market |
-| bitget               | Limit ONLY |
-| bithumb              | Limit and Market |
-| bitmart              | Limit ONLY |
-| bitmex               | Limit and Market |
-| bitopro              | Limit and Market |
-| bitpanda             | Limit and Market |
-| bitrue               | Limit and Market |
-| bitso                | Limit and Market |
-| bitstamp             | Limit and Market |
-| bitstamp1            | Limit and Market |
-| bittrex              | Limit and Market |
-| bitvavo              | Limit and Market |
-| bkex                 | Limit and Market |
-| bl3p                 | Limit and Market |
-| blockchaincom        | Limit and Market |
-| btcalpha             | Limit and Market |
-| btcbox               | Limit and Market |
-| btcex                | Limit and Market |
-| btcmarkets           | Limit and Market |
-| btctradeua           | Limit and Market |
-| btcturk              | Limit and Market |
-| buda                 | Limit and Market |
-| bw                   | Limit and Market |
-| bybit                | Limit ONLY |
-| bytetrade            | Limit and Market |
-| cex                  | Limit ONLY |
-| coinbase             | Limit and Market |
-| coinbaseprime        | Limit and Market |
-| coinbasepro          | Limit and Market |
-| coincheck            | Limit and Market |
-| coinex               | Limit ONLY |
-| coinfalcon           | Limit and Market |
-| coinmate             | Limit and Market |
-| coinone              | Limit and Market |
-| coinspot             | Limit and Market |
-| crex24               | Limit and Market |
-| cryptocom            | Limit and Market |
-| currencycom          | Limit and Market |
-| delta                | Limit and Market |
-| deribit              | Limit and Market |
-| digifinex            | Limit and Market |
-| exmo                 | Limit and Market |
-| flowbtc              | Limit and Market |
-| fmfwio               | Limit and Market |
-| ftx                  | Limit and Market |
-| ftxus                | Limit and Market |
-| gate                 | Limit and Market |
-| gateio               | Limit and Market |
-| gemini               | Limit and Market |
-| hitbtc               | Limit and Market |
-| hitbtc3              | Limit and Market |
-| hollaex              | Limit and Market |
-| huobi                | Limit ONLY |
-| huobijp              | Limit ONLY |
-| huobipro             | Limit ONLY |
-| idex                 | Limit and Market |
-| independentreserve   | Limit and Market |
-| indodax              | Limit and Market |
-| itbit                | Limit and Market |
-| kraken               | Limit and Market |
-| kucoin               | Limit and Market |
-| kucoinfutures        | Limit and Market |
-| kuna                 | Limit and Market |
-| latoken              | Limit and Market |
-| lbank                | Limit and Market |
-| lbank2               | Limit ONLY |
-| liquid               | Limit and Market |
-| luno                 | Limit and Market |
-| lykke                | Limit and Market |
-| mercado              | Limit and Market |
-| mexc                 | Limit and Market |
-| mexc3                | Limit ONLY |
-| ndax                 | Limit and Market |
-| novadax              | Limit and Market |
-| oceanex              | Limit and Market |
-| okcoin               | Limit ONLY |
-| okex                 | Limit ONLY |
-| okex5                | Limit ONLY |
-| okx                  | Limit ONLY |
-| paymium              | Limit and Market |
-| phemex               | Limit and Market |
-| poloniex             | Limit and Market |
-| probit               | Limit ONLY |
-| qtrade               | Limit and Market |
-| ripio                | Limit and Market |
-| stex                 | Limit and Market |
-| therock              | Limit and Market |
-| tidebit              | Limit and Market |
-| tidex                | Limit and Market |
-| timex                | Limit and Market |
-| tokocrypto           | Limit and Market |
-| upbit                | Limit ONLY |
-| wavesexchange        | Limit ONLY |
-| wazirx               | Limit and Market |
-| whitebit             | Limit and Market |
-| woo                  | Limit ONLY |
-| yobit                | Limit and Market |
-| zaif                 | Limit and Market |
-| zb                   | Limit and Market |
-| zipmex               | Limit and Market |
-| zonda                | Limit and Market |
+For example, Kucoin and BitGet requires a password (PassPhrase), so the following MUST be in your exchange config file:
+
+```
+"Passphrase":"blah",
+```
+
+BitMart requires am **UserID**:
+
+```
+"UserID":"blah",
+```
+
+The column name **IS** the Jackrabbit Relay configuration element reference and it is **CASESENSITIVE**.
+
+
+| Exchange | Order types | API | SECRET | UserID | UserLogin | Passphrase | 2Factor | PrivateKey | LoginWallet | Token |
+|:--|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| aax                  | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| alpaca               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| ascendex             | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bequant              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bibox                | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bigone               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| binance              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| binancecoinm         | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| binanceus            | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| binanceusdm          | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bit2c                | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitbank              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitbay               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitbns               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitcoincom           | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitfinex             | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitfinex2            | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitflyer             | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitforex             | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitget               | Limit ONLY       | Y | Y | - | - | Y | - | - | - | - |
+| bithumb              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitmart              | Limit ONLY       | Y | Y | Y | - | - | - | - | - | - |
+| bitmex               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitopro              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitpanda             | Limit and Market | Y | - | - | - | - | - | - | - | - |
+| bitrue               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitso                | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitstamp             | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitstamp1            | Limit and Market | Y | Y | Y | - | - | - | - | - | - |
+| bittrex              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bitvavo              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bkex                 | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bl3p                 | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| blockchaincom        | Limit and Market | - | Y | - | - | - | - | - | - | - |
+| btcalpha             | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| btcbox               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| btcex                | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| btcmarkets           | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| btctradeua           | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| btcturk              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| buda                 | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bw                   | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| bybit                | Limit ONLY       | Y | Y | - | - | - | - | - | - | - |
+| bytetrade            | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| cex                  | Limit ONLY       | Y | Y | Y | - | - | - | - | - | - |
+| coinbase             | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| coinbaseprime        | Limit and Market | Y | Y | - | - | Y | - | - | - | - |
+| coinbasepro          | Limit and Market | Y | Y | - | - | Y | - | - | - | - |
+| coincheck            | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| coinex               | Limit ONLY       | Y | Y | - | - | - | - | - | - | - |
+| coinfalcon           | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| coinmate             | Limit and Market | Y | Y | Y | - | - | - | - | - | - |
+| coinone              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| coinspot             | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| crex24               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| cryptocom            | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| currencycom          | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| delta                | Limit and Market | Y | - | - | - | - | - | - | - | - |
+| deribit              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| digifinex            | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| exmo                 | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| flowbtc              | Limit and Market | Y | Y | Y | Y | Y | - | - | - | - |
+| fmfwio               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| gate                 | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| gateio               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| gemini               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| hitbtc               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| hitbtc3              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| hollaex              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| huobi                | Limit ONLY       | Y | Y | - | - | - | - | - | - | - |
+| huobijp              | Limit ONLY       | Y | Y | - | - | - | - | - | - | - |
+| huobipro             | Limit ONLY       | Y | Y | - | - | - | - | - | - | - |
+| idex                 | Limit and Market | Y | Y | - | - | - | - | Y | Y | - |
+| independentreserve   | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| indodax              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| itbit                | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| kraken               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| kucoin               | Limit and Market | Y | Y | - | - | Y | - | - | - | - |
+| kucoinfutures        | Limit and Market | Y | Y | - | - | Y | - | - | - | - |
+| kuna                 | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| latoken              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| lbank                | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| lbank2               | Limit ONLY       | Y | Y | - | - | - | - | - | - | - |
+| liquid               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| luno                 | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| lykke                | Limit and Market | Y | - | - | - | - | - | - | - | - |
+| mercado              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| mexc                 | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| mexc3                | Limit ONLY       | Y | Y | - | - | - | - | - | - | - |
+| ndax                 | Limit and Market | Y | Y | Y | Y | Y | - | - | - | - |
+| novadax              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| oceanex              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| okcoin               | Limit ONLY       | Y | Y | - | - | Y | - | - | - | - |
+| okex                 | Limit ONLY       | Y | Y | - | - | Y | - | - | - | - |
+| okex5                | Limit ONLY       | Y | Y | - | - | Y | - | - | - | - |
+| okx                  | Limit ONLY       | Y | Y | - | - | Y | - | - | - | - |
+| paymium              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| phemex               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| poloniex             | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| probit               | Limit ONLY       | Y | Y | - | - | - | - | - | - | - |
+| qtrade               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| ripio                | Limit and Market | Y | - | - | - | - | - | - | - | - |
+| stex                 | Limit and Market | - | - | - | - | - | - | - | - | Y |
+| therock              | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| tidex                | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| timex                | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| tokocrypto           | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| upbit                | Limit ONLY       | Y | Y | - | - | - | - | - | - | - |
+| wavesexchange        | Limit ONLY       | Y | Y | - | - | - | - | - | - | - |
+| wazirx               | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| whitebit             | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| woo                  | Limit ONLY       | Y | Y | - | - | - | - | - | - | - |
+| yobit                | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| zaif                 | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| zb                   | Limit and Market | Y | Y | - | - | - | - | - | - | - |
+| zipmex               | Limit and Market | Y | Y | Y | Y | Y | - | - | - | - |
+| zonda                | Limit and Market | Y | Y | - | - | - | - | - | - | - |
