@@ -24,7 +24,7 @@ For example, Kucoin and BitGet requires a password (PassPhrase), so the followin
 "Passphrase":"blah",
 ```
 
-BitMart requires am **UserID**:
+BitMart requires an **UserID**:
 
 ```
 "UserID":"blah",
