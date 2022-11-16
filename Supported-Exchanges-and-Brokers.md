@@ -16,7 +16,7 @@
 
 ### Theoretically supported
 
-This is a theoretical list. The exchange name listed below is what MUST be used in your alert message to interact with a given exchange. Some exchange may NOT work, but I have no way of testing them. Fields with a **Y** in them are **REQUIRED** by the exchange for login credentials.
+This is a theoretical list. The exchange name listed below is what MUST be used in your alert message to interact with a given exchange. Some exchanges may NOT work, but I have no way of testing them due to legal or juristional limitations/requirements. Fields with a **Y** in them are **REQUIRED** by the exchange for login credentials.
 
 For example, Kucoin and BitGet requires a password (PassPhrase), so the following MUST be in your exchange config file:
 
