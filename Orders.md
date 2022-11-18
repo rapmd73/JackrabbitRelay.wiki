@@ -36,7 +36,7 @@ Description of the payload items
 | `Market` | Market Orders. You pay taker fees on both sides of the trade and this order completes immediately. This is the default if order type is not present and the exchange supports market orders. |
 | `Limit` | Limit Orders. You will pay either a maker fee or a taker fee based upon how long this order sits on the books. This is the default for exchanges that do not support market orders. |
 | `LimitMaker` | Limit Orders with a request to hold this order on the book for a maker fee. |
-| `LimitTaker` | Limit Orders with a fill or kill request. You will pay a taker fee. This order type is a simulated effect of a market order for exchanges that onlt support limit orders. |
+| `LimitTaker` | Limit Orders with a fill or kill request. You will pay a taker fee. This order type is a simulated effect of a market order for exchanges that only support limit orders. |
 
 ### Actions
 
