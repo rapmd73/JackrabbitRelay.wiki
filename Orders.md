@@ -27,7 +27,7 @@ Description of the payload items
 | `RemapSymbol` | For use with the TradingView `{{ticker}}` macro. Only this order is remapped. Applies to THIS order only. |
 | `CloseOnSell` | For use with the TradingView, particularly strategies. Closes the enire position of a `sell` action. Applies to THIS order only.|
 | `Orphan` | Uses OliverTwist to manage and track limit orders. Applies to THIS order only. |
-| `LedgerNotes` | This is a note about this trade that is recorded in the ledger once the trade is filled. Can be any text you want. |
+| `LedgerNotes` | This is a note about this trade that is recorded in the ledger once the trade is filled. Can be any text you want, as long as it doesn't break the JSON format. |
 
 ### Order Types
 
