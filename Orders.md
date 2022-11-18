@@ -20,6 +20,7 @@ Description of the payload items
 | `Leverage` | For binanceusdm and ftx, this sets the leverage amount |
 | `Margin` | For binanceusdm, this sets the margin to `Crossed` or `Isolated`. |
 | `ReduceOnly` | Prevents position flipping on exchanges/brokers that allow it. |
+| `Reduction` | The amount to reduce your position to all your exchange to close it. This is a percentage. Do NOT put a percent (%) sign. Use this ONLY if you receive errors closing a position. Finding the amount of the reduction is strictly trial and error. |
 | `Spread` | This evaluate the difference between the bid and ask prices. Trades are only places if the spread is *under this value* |
 | `OverridePCTtable` | Overrides thew PCT table and forces a balance percentage based upon the immediate current balance of the account |
 | `OverrideMaxAssets` | Override the `MaxAssets` setting from the account configuration for **THIS** order only. |
