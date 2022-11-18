@@ -6,7 +6,7 @@ Jackrabbit Relay is an API endpoint for stock, forex and cryptocurrency exchange
 
 This software is designed to act as an intermediary between TradingView, or any other REST payload generator, and a broker/exchange for stocks, forex, and cryptocurrencies.
 
-**IMPORTANT**: Read all documentation at least once before trying to inatall Jackrabbit Relay. Missing any step in the installation can result in errors and/or losses.
+**IMPORTANT**: Read all documentation at least once before trying to inatall Jackrabbit Relay. Missing any step in the installation can result in errors and/or losses. If you have any problems, please visit the [known issues](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues) section as they may already have been solved or a workaround is available.
 
 ## Disclaimer
 
