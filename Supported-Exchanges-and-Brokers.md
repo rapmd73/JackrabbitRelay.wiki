@@ -8,7 +8,7 @@
 ## Cryptocurrency Exchanges
 ### Confirmed working exchanges
 
-   1. binance (partially, closing a position is still bugged. Buy/Sell fixed amount work fine.)
+   1. binance
    1. ftx
    1. ftxus
    1. kraken
