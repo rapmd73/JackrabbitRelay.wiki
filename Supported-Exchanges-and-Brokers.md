@@ -13,6 +13,7 @@
    1. ftxus
    1. kraken
    1. kucoin
+   1. Phemex (via testnet)
 
 ### Theoretically supported
 
