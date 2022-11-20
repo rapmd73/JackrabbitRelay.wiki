@@ -2,6 +2,8 @@
 
 Please be aware that you may need to switch to your **root** account. Please follow the necessary instructions provided by your VPS provider. This document assumes you are already at root level or have your virtual environment established, both are beyond the scope of this documentation.
 
+**_This system does NOT use containers or Docker_**. Jackrabbit Relay should be ran on its own independant server and NOT shared with ANY other servers. A self -contained VPS works very well. This is done to maximize security and minimize cost.
+
 Virtual screens significantly make this process easier. If you aren't familar with them, please watch [This video](https://youtu.be/hoGZ7q-aw6g) before continuing.
 
 ## Stopping Version 1
