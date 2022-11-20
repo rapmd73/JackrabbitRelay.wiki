@@ -20,7 +20,7 @@ ps xaf | egrep "JackrabbitRelay|Equilibrium|Procurator"
 
 You should see something like the below image.
 
-![Jackrabbit Relay Version 1 process list](https://github.com/rapmd73/JackrabbitRelay/blob/alpha-1/WikiImages/V1procList.png)
+![Jackrabbit Relay Version 1 process list](https://github.com/rapmd73/JackrabbitRelay/blob/main/WikiImages/V1procList.png)
 
 Now we modify the above command to stop all the listed processes.
 
