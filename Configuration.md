@@ -18,7 +18,7 @@ The name of each file is `[exchangename].cfg` where `[exchangename]` is the lowe
 The Jackrabbit Relay configuration files contain JSON-based text. Here is an simple example:
 
 ```json
-{ "Framework":"ccxt","Account":"MAIN","API":"YourAPI","SECRET":"YourSecret","RateLimit":"200","MaxAssets":"7" }
+{ "Framework":"ccxt","Account":"MAIN","MarketType":"Spot","API":"YourAPI","SECRET":"YourSecret","RateLimit":"200","MaxAssets":"7" }
 ```
 
 A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon your needs. Here is a complete list of all of the configuration items available:
@@ -30,6 +30,7 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `API` | Your API key exactly as your exchange/broker gives it to you. Do **NOT** give this out to anyone. |
 | `SECRET` | Your SECRET key exactly as your exchange gives it to you. This may also be called a bearer token (OANDA). Do **NOT** give this our to anyone. |
 | `Passphrase` | This is only required for exchanges that use passphrases, such as KuCoin. Do **NOT** give this out to anyone. |
+| `MarketType` | The market type you are trading on this account, for example: `spot` or `future`. Be sure to check [supported cryptocurrency exchanges](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers#theoretically-supported) for wwhat is supported by **YOUR** exchange. |
 | `RateLimit` | This is the amount Relay waits between each exchange API call. <br>*ALL EXCHANGES HAVE RATE LIMIT REQUIREMENTS*.<br>This value represent milliseconds. 1000 is one second. If you leave this out, chances are you will be banned from your exchange, most likely temporarily. You will have to tweak this number based upon your exchange/broker. |
 | `MaxAssets` | This is the maximum number of assets that can be traded simultaneously. |
 | `ReduceOnly` | This tells the exchange NOT to flip a position from long to short or vice-versa.<br>It can have any value as its presence is only required. |
