@@ -103,7 +103,7 @@ cd /home/JackrabbitRelay2/Config
 
 **DO NOT GIVE THIS INFORMATION TO ANYONE**. This information must be included in your orders for Jackrabbit Relay to carry out a trade.
 
-Now wwe set up the `IPList.cfg` file. The perion (.) is required in this command. This command will copy a list of IP addresses that are allow to place a trade on your system.
+Now we set up the `IPList.cfg` file. The perion (.) is required in this command. This command will copy a list of IP addresses that are allow to place a trade on your system.
 
 ```bash
 cd /home/JackrabbitRelay2/Config
