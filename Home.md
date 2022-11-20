@@ -1,7 +1,5 @@
 # Jackrabbit Relay
 
-Version 1 documents included in repository. VERSION 2 IS **NOT** READY FOR DOWNLOAD.
-
 Jackrabbit Relay is an API endpoint for stock, forex and cryptocurrency exchanges that accept REST webhooks. 
 
 This software is designed to act as an intermediary between TradingView, or any other REST payload generator, and a broker/exchange for stocks, forex, and cryptocurrencies.
@@ -79,15 +77,7 @@ Version 2 videos will be released soon.
 Yes, there's videos. Please watch them, then come back here and read
 everything. Rinse and repeat as many times as needed :)
 
-[Installing Jackrabbit Relay](https://youtu.be/cvtSHj1ubJs)
-
-[Updating Jackrabbit Relay](https://youtu.be/Yb05lp9BPL4)
-
-[Big update to Jackrabbit Relay](https://youtu.be/27XXZTIWSrw)
-
-[Testing the Jackrabbit Relay Server](https://youtu.be/4l3yMbMc6Wc)
-
-[Relay Extras](https://youtu.be/qXykEckzEgs)
+[Prelude to Jackrabbit Relay, version 2](https://youtu.be/DBesU8xABo8)
 
 ## Supported Exchanges/Brokers
 
