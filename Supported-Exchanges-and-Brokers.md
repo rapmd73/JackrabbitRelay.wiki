@@ -41,7 +41,7 @@ Market type should **NOT** be used unless it is explicitly required by the excha
 
 Not all market types support trading. Some market types are for exchange usage only. Please consult your exchange API documentation for proper trading market types.
 
-| Exchange | Order types | Market type | API | SECRET | UserID | UserLogin | Passphrase | 2Factor | PrivateKey | LoginWallet | Token |
+| Exchange<br>Config ID | Order types | Market type | API | SECRET | UserID | UserLogin | Passphrase | 2Factor | PrivateKey | LoginWallet | Token |
 |:--|:--|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | aax                  | Limit<br>Market  | spot<br>future<br>otc<br>saving | Y | Y | - | - | - | - | - | - | - |
 | alpaca               | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
