@@ -1,4 +1,4 @@
-<details><summary>Introduction</summary><br>
+<details open><summary>Introduction</summary><br>
 
 [Jackrabbit Relay](https://github.com/rapmd73/JackrabbitRelay/wiki#jackrabbit-relay)<br>
 [Disclaimer](https://github.com/rapmd73/JackrabbitRelay/wiki#disclaimer)<br>
@@ -14,7 +14,7 @@
 [Manual startup](https://github.com/rapmd73/JackrabbitRelay/wiki#manual-startup)<br>
 </details>
 
-
+***
 
 <details><summary>Installation-and-Setup</summary><br>
 
@@ -27,7 +27,7 @@
 [Your VPS IP address](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#your-vps-ip-address)<br>
 </details>
 
-
+***
 
 <details><summary>Identity</summary><br>
 
@@ -35,7 +35,7 @@
 [Identity](https://github.com/rapmd73/JackrabbitRelay/wiki/Identity#identity)<br>
 </details>
 
-
+***
 
 <details><summary>Configuration</summary><br>
 
@@ -48,7 +48,7 @@
 [./JackrabbitRelay2/Config/kucoin.cfg](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#./jackrabbitrelay2/config/kucoin.cfg)<br>
 </details>
 
-
+***
 
 <details><summary>Orders</summary><br>
 
@@ -59,7 +59,7 @@
 [Examples](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#examples)<br>
 </details>
 
-
+***
 
 <details><summary>Supported-Exchanges-and-Brokers</summary><br>
 
@@ -71,7 +71,7 @@
 [Theoretically supported](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers#theoretically-supported)<br>
 </details>
 
-
+***
 
 <details><summary>Known-Issues</summary><br>
 
@@ -80,14 +80,14 @@
 [BitMex](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#bitmex)<br>
 </details>
 
-
+***
 
 <details><summary>Virtual-Exchange-Broker-DSR</summary><br>
 
 [DSR (Duplicate Signal Remover)](https://github.com/rapmd73/JackrabbitRelay/wiki/Virtual-Exchange-Broker-DSR#dsr-(duplicate-signal-remover))<br>
 </details>
 
-
+***
 
 <details><summary>Testing-TradingView-connection</summary><br>
 
@@ -96,7 +96,7 @@
 [Setup](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#setup)<br>
 </details>
 
-
+***
 
 <details><summary>Roadmap</summary><br>
 
@@ -106,7 +106,7 @@
 [Future Plans](https://github.com/rapmd73/JackrabbitRelay/wiki/Roadmap#future-plans)<br>
 </details>
 
-
+***
 
 <details><summary>Supporting-Jackrabbit</summary><br>
 
@@ -115,5 +115,3 @@
 [The cost of open source](https://github.com/rapmd73/JackrabbitRelay/wiki/Supporting-Jackrabbit#the-cost-of-open-source)<br>
 [Supporting](https://github.com/rapmd73/JackrabbitRelay/wiki/Supporting-Jackrabbit#supporting)<br>
 </details>
-
-
