@@ -39,7 +39,7 @@ Market type should **NOT** be used unless it is explicitly required by the excha
 "MarketType":"future",
 ```
 
-Not all market types support trading. Some market types are for exchange usage only. Please consult your exchange API documentation for proper trading market types.
+Not all market types support trading. Some market types are for exchange usage only. Please consult your exchange API documentation for proper trading market types. The exchange/config ID column is the references used as the configuration file name, for example, the Binance futures market configuration file is `binanceusdm.cfg`.
 
 | Exchange<br>Config ID | Order types | Market type | API | SECRET | UserID | UserLogin | Passphrase | 2Factor | PrivateKey | LoginWallet | Token |
 |:--|:--|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
