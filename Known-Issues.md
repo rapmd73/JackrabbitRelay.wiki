@@ -17,3 +17,7 @@ If you receive an error when closing a position, either by using the close actio
 This will explicitly reduce the amount you want to sell or close by the given **percentage**. A starting value is the taker rate multiplie by 2 (buying/selling wost case scenario). For Binance and Kucoin, that is 0.2. Finding the exact value **YOU** need is trial and error only. You may need to (de/in)rease to find the exact amout of successful reduction.
 
 Please be aware that this situation can exist on any exchange that fails to properly close a position.
+
+## BitMex
+
+The BitMex tickers and orderbook are very unstable and often times do not return any values. I have deployed various tactics to try to get the most reliable information when possible.
