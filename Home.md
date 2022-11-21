@@ -72,11 +72,10 @@ problems. If you would like to donate a test account, please DM me of Discord.
 
 ## Video
 
-Version 2 videos will be released soon.
-
 Yes, there's videos. Please watch them, then come back here and read
-everything. Rinse and repeat as many times as needed :)
+everything. Rinse and repeat as many times as needed :)  In order of Newest first.
 
+[V2 alpha release behind schedule](https://youtu.be/BtBpSEy_RyI)
 [Prelude to Jackrabbit Relay, version 2](https://youtu.be/DBesU8xABo8)
 
 ## Supported Exchanges/Brokers
