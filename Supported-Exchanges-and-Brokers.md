@@ -33,7 +33,7 @@ BitMart requires an **UserID**:
 
 The column name **IS** the Jackrabbit Relay configuration element reference and it is **CASE SENSITIVE**. Be aware that this table scrolls left/right.
 
-Market type should **NOT** be used unless it is explicitly required by the exchange (ByBit, for example), if needed:
+Market type should be used on every exchange.
 
 ```json
 "MarketType":"future",
