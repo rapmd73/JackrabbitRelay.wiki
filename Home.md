@@ -129,6 +129,6 @@ If you are running Version 1, be sure to disable or remove thew Version 1 startu
 Use the following command. Be sure to replace the 12345 with the proper port.
 
 ```bash
-( /home/JackrabbitRelay2/StartJackrabbit 12345 & ) > /dev/null 2>&1
+/home/JackrabbitRelay2/StartJackrabbit 12345
 ```
 
