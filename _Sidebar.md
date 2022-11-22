@@ -18,7 +18,7 @@
 <details><summary>Installation-and-Setup</summary><br>
 
 [Installation/Setup](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#installation/setup)<br>
-[Requirements](https://github.com/rapmd73/JackrabbitRelay/wiki#requirements)<br>
+[Requirements](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#requirements)<br>
 [Stopping Version 1](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#stopping-version-1)<br>
 [Installing and setting up Version 2](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#installing-and-setting-up-version-2)<br>
 [Configuration](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#configuration)<br>
