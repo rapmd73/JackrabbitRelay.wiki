@@ -41,6 +41,8 @@ Below is an example of the TradingView alert message.
 
 In the above example, `dsr` uses account `Sandbox` while `kucoin` uses account `MAIN`. The order and count are exact between `Exchange` and `Account`. _ALL security layers are enforced at all times, even with virtual exchanges_.
 
+**IMPORTANT**: When you use an exchange identity, you must create an account in the dsr.cfg that matches the exchange identity. As an example, if your exchange identity is _AlphaBravoTango_, then you must define an account entry that **MATCHES** exactly as _AlphaBravoTango_. If the idewntities don't match, the order will *NOT* be processed. This does *NOT* apply when everything uses the global identity, even though it must be present in the order payload.
+
 Here is a breakdown of the above payload. All elements are required.
 
 | Property Name | Description |
@@ -60,5 +62,5 @@ Here is a breakdown of the above payload. All elements are required.
 | `MBCycle` | `{{plot_4}}` | Maximum number of buys encountered **SO FAR** |
 | `TBuys` | `{{plot_5}}`, Total buys |
 | `Link` | The TradingView link to the chart |
-| `Identity` | You identity for Relay. Required for version 2 |
+| `Identity` | You identity for Relay. Required for version 2. |
 | Regular Order message | All of the regular elements to complete a standard order |
