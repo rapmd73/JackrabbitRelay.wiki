@@ -22,9 +22,6 @@
 [Stopping Version 1](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#stopping-version-1)<br>
 [Installing and setting up Version 2](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#installing-and-setting-up-version-2)<br>
 [Configuration](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#configuration)<br>
-[Local host](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#local-host)<br>
-[TradingView](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#tradingview)<br>
-[Your VPS IP address](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#your-vps-ip-address)<br>
 </details>
 
 ***
