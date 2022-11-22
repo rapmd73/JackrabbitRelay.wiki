@@ -41,7 +41,6 @@
 [File contents](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#file-contents)<br>
 [Order types `OrderTypeOverride`:](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#order-types-`ordertypeoverride`:)<br>
 [Examples](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#examples)<br>
-[./JackrabbitRelay2/Config/kucoin.cfg](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#./jackrabbitrelay2/config/kucoin.cfg)<br>
 </details>
 
 ***
