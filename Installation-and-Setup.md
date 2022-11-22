@@ -158,3 +158,43 @@ cd /home/GitHub/JackrabbitRelay
 `TV2Exchange` only need to be ran once for every exchange/account you plan to use with TradingView.. The update process will manage the symbol maps from then on.
 
 `UpdatePlaceOrder` should be ran for your exchanges after each and every update.
+
+## Reboot startup
+
+For Jackrabbit Relay to auto start after a reboot, the following line
+needs to be added to your crontab. BE SURE TO CHANGE THE 12345 TO THE
+PORT YOU WANT.
+
+```crontab
+@reboot ( /home/JackrabbitRelay2/StartJackrabbit 12345 & ) > /dev/null 2>&1
+```
+
+If you are running Version 1, be sure to disable or remove thew Version 1 startup from youe crobtab when you upgrade to Version 2.
+
+## Manual startup
+
+Use the following command. Be sure to replace the 12345 with the proper port.
+
+```bash
+/home/JackrabbitRelay2/StartJackrabbit 12345
+```
+
+## Reboot startup
+
+For Jackrabbit Relay to auto start after a reboot, the following line
+needs to be added to your crontab. BE SURE TO CHANGE THE 12345 TO THE
+PORT YOU WANT.
+
+```crontab
+@reboot ( /home/JackrabbitRelay2/StartJackrabbit 12345 & ) > /dev/null 2>&1
+```
+
+If you are running Version 1, be sure to disable or remove thew Version 1 startup from youe crobtab when you upgrade to Version 2.
+
+## Manual startup
+
+Use the following command. Be sure to replace the 12345 with the proper port.
+
+```bash
+/home/JackrabbitRelay2/StartJackrabbit 12345
+```
