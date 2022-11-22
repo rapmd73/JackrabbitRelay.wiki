@@ -111,24 +111,3 @@ The above will update Binance and Kucoin. Use **YOUR** exchanges in the command 
 
 Information regarding the exchange configuration files can be found
 [here](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration).
-
-## Reboot startup
-
-For Jackrabbit Relay to auto start after a reboot, the following line
-needs to be added to your crontab. BE SURE TO CHANGE THE 12345 TO THE
-PORT YOU WANT.
-
-```crontab
-@reboot ( /home/JackrabbitRelay2/StartJackrabbit 12345 & ) > /dev/null 2>&1
-```
-
-If you are running Version 1, be sure to disable or remove thew Version 1 startup from youe crobtab when you upgrade to Version 2.
-
-## Manual startup
-
-Use the following command. Be sure to replace the 12345 with the proper port.
-
-```bash
-/home/JackrabbitRelay2/StartJackrabbit 12345
-```
-
