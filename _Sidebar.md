@@ -9,8 +9,6 @@
 [Installation](https://github.com/rapmd73/JackrabbitRelay/wiki#installation)<br>
 [Updating](https://github.com/rapmd73/JackrabbitRelay/wiki#updating)<br>
 [Configuration files](https://github.com/rapmd73/JackrabbitRelay/wiki#configuration-files)<br>
-[Reboot startup](https://github.com/rapmd73/JackrabbitRelay/wiki#reboot-startup)<br>
-[Manual startup](https://github.com/rapmd73/JackrabbitRelay/wiki#manual-startup)<br>
 </details>
 
 ***
@@ -22,6 +20,8 @@
 [Stopping Version 1](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#stopping-version-1)<br>
 [Installing and setting up Version 2](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#installing-and-setting-up-version-2)<br>
 [Configuration](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#configuration)<br>
+[Reboot startup](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#reboot-startup)<br>
+[Manual startup](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#manual-startup)<br>
 </details>
 
 ***
