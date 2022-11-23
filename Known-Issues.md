@@ -24,4 +24,4 @@ The BitMex tickers and orderbook are very unstable and often times do not return
 
 ## Phemex
 
-This is specifically with listing its markets. There seems to be some kind of limit with respect to the number of assets you can pull at one time. After that amount is reached, Phemex responds with an error they don't have documented. I have tried various methods to work around this, including skipping particular assets. Phemex seems to be able to count quite well though and is very persistent in its actions.
+This is specifically with listing its markets and requesting ticker data of each market sequentially. There seems to be some kind of limit with respect to the number of assets you can pull at one time. After that amount is reached, Phemex responds with an error they don't have documented. I have tried various methods to work around this, including skipping particular assets. Phemex seems to be able to count quite well though and is very persistent in its actions.
