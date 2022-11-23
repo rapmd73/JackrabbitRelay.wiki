@@ -21,3 +21,7 @@ Please be aware that this situation can exist on any exchange that fails to prop
 ## BitMex
 
 The BitMex tickers and orderbook are very unstable and often times do not return any values. I have deployed various tactics to try to get the most reliable information when possible. Unfortunately, there is little to nothing I can do when the exchange provides no infprmation at all. **Please use extreme caution when trading with this exchange**.
+
+## Phemex
+
+This is is specifically with listing its markets. There seems to be some kind of limit with respectto the number of assets you can pull at one time. After that amount is reached, Phemex responds with an error that don't have documented. I have tried various methods to work around this, including skipping particular assets. Phemex seems to be able to count quite well though and is very persistent in its actions.
