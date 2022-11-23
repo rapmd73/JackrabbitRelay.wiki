@@ -5,6 +5,7 @@ Here is a list of what's finishd (and working), what currently being worked on (
 ## In Progress
 
 1. Testing and bug fixing
+1. Spot margin markets
 
 ## Finished
 
