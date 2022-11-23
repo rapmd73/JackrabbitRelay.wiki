@@ -73,6 +73,7 @@
 [Known Issues](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#known-issues)<br>
 [Closing a position fails](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#closing-a-position-fails)<br>
 [BitMex](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#bitmex)<br>
+[Phemex](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#phemex)<br>
 </details>
 
 ***
