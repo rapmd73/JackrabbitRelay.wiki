@@ -3,16 +3,18 @@
 ## Forex Brokers
 ### Confirmed working brokers
 
-   1. oanda
+   1. oanda (via demo account)
 
 ## Cryptocurrency Exchanges
 ### Confirmed working exchanges
 
-   1. binance
-   1. ftx
-   1. ftxus
-   1. kraken
-   1. kucoin
+   1. binance (via testnet)
+   1. binanceusdm (via testnet)
+   1. ftx (via users)
+   1. ftxus (via live trading)
+   1. kraken (spot market via live trading)
+   1. kucoin (via live trading)
+   1. kucoinfutures (via live trading)
    1. Phemex (via testnet)
 
 ### Theoretically supported
