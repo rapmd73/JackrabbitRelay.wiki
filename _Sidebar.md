@@ -85,6 +85,12 @@
 
 ***
 
+<details open><summary>Logs</summary><br>
+
+[Logs](https://github.com/rapmd73/JackrabbitRelay/wiki/Logs)<br>
+</details>
+
+***
 <details open><summary>Testing-TradingView-connection</summary><br>
 
 [Testing TradingView connection](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#testing-tradingview-connection)<br>
