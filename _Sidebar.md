@@ -88,6 +88,8 @@
 <details open><summary>Logs</summary><br>
 
 [Logs](https://github.com/rapmd73/JackrabbitRelay/wiki/Logs)<br>
+[Files](https://github.com/rapmd73/JackrabbitRelay/wiki/Logs#files)<br>
+[JackrabbitRelay](https://github.com/rapmd73/JackrabbitRelay/wiki/Logs#jackrabbitrelay)<br>
 </details>
 
 ***
