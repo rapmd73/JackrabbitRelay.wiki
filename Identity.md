@@ -35,7 +35,7 @@ Here are several exmples:
 { "Identity":"79;Jm5jvx68E6#2Yq7SfgvSLqA)QB.rHg3l*]a/Z4[@m]5omr/)4c!&+q30!<5;gZ@:o&#khi,N-QeH]-_Zc/}Of*,/%vT;4gw>Lhjq$AaVWznGk.k.WQ_>nvtqy,#tj7m#)U6<O#~7CmGJi2.=:wsJ0:jNF!GyHKe6HFi%<v(Nr2PU@XdJNrRJj$Cg=+Svmx#SPXMl_&N" }
 ```
 
-The below command prepares for an **active** identity.
+The below command prepares for an **active** identity. Take special note of the **>**, it is required.
 
 ```bash
 /home/JackrabbitRelay/Extras/MakeIdentity > /home/JackrabbitRelay2/Config/Identity.safe
