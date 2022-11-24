@@ -90,6 +90,7 @@
 [Logs](https://github.com/rapmd73/JackrabbitRelay/wiki/Logs)<br>
 [Files](https://github.com/rapmd73/JackrabbitRelay/wiki/Logs#files)<br>
 [JackrabbitRelay](https://github.com/rapmd73/JackrabbitRelay/wiki/Logs#jackrabbitrelay)<br>
+[PlaceOrder](https://github.com/rapmd73/JackrabbitRelay/wiki/Logs#placeorder)<br>
 </details>
 
 ***
