@@ -77,10 +77,10 @@ The breakdown of this log is simple and intuitive following this format:
    1. The PlaceOrder header with version.
    1. The order (commonly refered to as payload in the support server) is listed. Your identity will **NOT** be listed.
    1. If you are using TradingView and are using its `{{ticker}}` macro, then the asset will be remapped back to the exchange accepted value.
-   1. Minimum accepted amount and costs by the exchange. Present in the first exampl, but not in the second.
-   1. The previous balance or contract value (futures), if any.
+   1. Minimum accepted amount and costs by the exchange. Present in the first example, but not in the second.
+   1. The previous balance or contract value (futures).
    1. Placing the order and its breakdown.
-   1. The new balance or contract value (futures), if any.
+   1. The new balance or contract value (futures).
    1. The time it took, including waiting for exchange/broker responses, to process the order.
 
 ```bash
