@@ -13,7 +13,7 @@
 
 ***
 
-<details><summary>Installation-and-Setup</summary><br>
+<details open><summary>Installation-and-Setup</summary><br>
 
 [Installation/Setup](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#installation/setup)<br>
 [Requirements](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#requirements)<br>
@@ -26,14 +26,14 @@
 
 ***
 
-<details><summary>Identity</summary><br>
+<details open><summary>Identity</summary><br>
 
 [Identity](https://github.com/rapmd73/JackrabbitRelay/wiki/Identity#identity)<br>
 </details>
 
 ***
 
-<details><summary>Configuration</summary><br>
+<details open><summary>Configuration</summary><br>
 
 [Configuration](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#configuration)<br>
 [Configuration files](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#configuration-files)<br>
@@ -45,7 +45,7 @@
 
 ***
 
-<details><summary>Orders</summary><br>
+<details open><summary>Orders</summary><br>
 
 [JackrabbitRelay Order Payloads](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#jackrabbitrelay-order-payloads)<br>
 [Payload Synopsis](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#payload-synopsis)<br>
@@ -56,7 +56,7 @@
 
 ***
 
-<details><summary>Supported-Exchanges-and-Brokers</summary><br>
+<details open><summary>Supported-Exchanges-and-Brokers</summary><br>
 
 [Supported Exchanges/Brokers](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers#supported-exchanges/brokers)<br>
 [Forex Brokers](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers#forex-brokers)<br>
@@ -68,7 +68,7 @@
 
 ***
 
-<details><summary>Known-Issues</summary><br>
+<details open><summary>Known-Issues</summary><br>
 
 [Known Issues](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#known-issues)<br>
 [Closing a position fails](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#closing-a-position-fails)<br>
@@ -78,14 +78,14 @@
 
 ***
 
-<details><summary>Virtual-Exchange-Broker-DSR</summary><br>
+<details open><summary>Virtual-Exchange-Broker-DSR</summary><br>
 
 [DSR (Duplicate Signal Remover)](https://github.com/rapmd73/JackrabbitRelay/wiki/Virtual-Exchange-Broker-DSR#dsr-(duplicate-signal-remover))<br>
 </details>
 
 ***
 
-<details><summary>Testing-TradingView-connection</summary><br>
+<details opn><summary>Testing-TradingView-connection</summary><br>
 
 [Testing TradingView connection](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#testing-tradingview-connection)<br>
 [Testing method](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#testing-method)<br>
@@ -94,7 +94,7 @@
 
 ***
 
-<details><summary>Roadmap</summary><br>
+<details open><summary>Roadmap</summary><br>
 
 [Roadmap](https://github.com/rapmd73/JackrabbitRelay/wiki/Roadmap#roadmap)<br>
 [Finished](https://github.com/rapmd73/JackrabbitRelay/wiki/Roadmap#finished)<br>
@@ -104,7 +104,7 @@
 
 ***
 
-<details><summary>Supporting-Jackrabbit</summary><br>
+<details open><summary>Supporting-Jackrabbit</summary><br>
 
 [Supporting Jackrabbit and it's future development](https://github.com/rapmd73/JackrabbitRelay/wiki/Supporting-Jackrabbit#supporting-jackrabbit-and-it's-future-development)<br>
 [Current patrons and subscribers](https://github.com/rapmd73/JackrabbitRelay/wiki/Supporting-Jackrabbit#current-patrons-and-subscribers)<br>
