@@ -6,6 +6,22 @@ Jackrabbit Relay is quite aggressive in logging activities. Here I will go throu
 
 Below is an example of what you will find in the `/home/Jackrabbit2/Logs` folder. In the vast majority of cases, the framework, exchange name, market, and asset are part of the file name of the log. Jackrabbit Relay logs can become quite extensive, so this breakdown improves monitoring and analysis of a given asset.
 
+Here is the breakdown and meaning of each component in the PlaceOrder log file name.
+
+```bash
+PlaceOrder.kucoinfutures.future.kucoinfutures.MAIN.future.TRXUSDTUSDT.log
+```
+
+| Component | Description |
+| :--| :-- |
+| Program | This will always be `PlaceOrder` |
+| Exchange | This is the exchange you are trading on. See [supported exchanges/brokers](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers#supported-exchangesbrokers) for the exchange name/ID to use in your [order payload](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#jackrabbitrelay-order-payloads). |
+| Market Type | This is the typeof market you are trading in. This information is also available of the supported exchanges/brokers list. |
+| Exchange | Same as above, used as verification |
+| Account | The account reference from your [exchange/broker configurtion file](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#configuration). |
+| Market | This is the market the asset belongs to. It may not neccessarily be the same as market type. |
+| Asset | The actual asset in a file system friendly format | 
+
 ```bash
 JackrabbitOliverTwist.log
 JackrabbitRelay.log
