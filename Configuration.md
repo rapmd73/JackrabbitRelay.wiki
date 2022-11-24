@@ -56,10 +56,9 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 ### Examples
 
 Note: KuCoin *requires* a passphrase as well. It is case sensitive and must be
-*EXACTLY* as you gave it to KuCoin. Here is an example:
+*EXACTLY* as you gave it to KuCoin (`/home/JackrabbitRelay2/Config/kucoin.cfg`). Here is an example:
 
 ```json
-# ./JackrabbitRelay2/Config/kucoin.cfg
 {  "Framework":"ccxt","Account":"MAIN","API":"YourAPI","SECRET":"YourSecret","Passphrase":"YourPassphrase","RateLimit":"1000","MaxAssets":"7","ReduceOnly":"Yes", "Orphan":"Yes","RemapSymbol":"Yes","Webhook":"http://127.0.0.1:12345" }
 ```
 
