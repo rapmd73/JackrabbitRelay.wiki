@@ -8,7 +8,7 @@ This document details setting up an identity. This should only be used if you pl
 
 ##  Identity
 
-Running the MakeIdentity program will generate an identity. *This alone does **NOT** activate it*.
+Running the MakeIdentity program will generate an identity. *This alone does **NOT** activate it*. Yes, I know these strings of unholy long lengths are a real pain in the @$$ to work with.  However, everytime you think about making them shorter, just remember, **_its your money this software is protecting_**.
 
 Here are several exmples:
 
