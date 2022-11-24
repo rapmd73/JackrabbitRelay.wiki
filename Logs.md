@@ -15,7 +15,7 @@ PlaceOrder.kucoinfutures.future.kucoinfutures.MAIN.future.TRXUSDTUSDT.log
 | Component | Description |
 | :--| :-- |
 | Program | This will always be `PlaceOrder` |
-| Exchange | This is the exchange you are trading on. See [supported exchanges/brokers](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers#supported-exchangesbrokers) for the exchange name/ID to use in your [order payload](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#jackrabbitrelay-order-payloads). |
+| Framework<br>Exchange | This is the framework designatory and most often the exchange you are trading on. Note that the framework and exchange can be the same. See [supported exchanges/brokers](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers#supported-exchangesbrokers) for the exchange name/ID to use in your [order payload](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#jackrabbitrelay-order-payloads). |
 | Market Type | This is the type of market you are trading in. This information is also available of the supported exchanges/brokers list. |
 | Exchange | Same as above, used as verification |
 | Account | The account reference from your [exchange/broker configurtion file](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#configuration). |
