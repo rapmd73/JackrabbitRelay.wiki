@@ -36,6 +36,8 @@ Here is a list of what's finishd (and working), what currently being worked on (
 
 ## Future Plans
 
+1. Add web based configuration framework
+1. Add support to pull ledger data into spreadsheet format for tax/legal needs
 1. Add support (REST API)
    1. Finandy
    1. Robinhood
