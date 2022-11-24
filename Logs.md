@@ -58,9 +58,43 @@ These logs are the bulk of the logging system and contain details of each and ev
 
 The breakdown of this log is simple and intuitive following this format:
 
+   1. The PlaceOrder header with version.
    1. The order (commonly refered to as payload in the support server) is listed. Your identity will **NOT** be listed.
-   2. If you are using TradingView and are using its `{{ticker}}` macro, then the asset will e remap back to the exchange accepted value.
-   3. Minimum accepted amount and costs by the exchange.
+   1. If you are using TradingView and are using its `{{ticker}}` macro, then the asset will e remap back to the exchange accepted value.
+   1. Minimum accepted amount and costs by the exchange. Present in the first exampl, but not in the second.
+   1. The previous balance or contract value (futures), if any.
+   1. Placing the order and its breakdown.
+   1. The new balance or contract value (futures), if any.
+   1. The time it took, including waiting for exchange/broker responses, to process the order.
+
+```bash
+2022-11-15 15:54:01.318480 2905971 PlaceOrder SPOT 0.0.0.1.0
+2022-11-15 15:54:01.318799 2905971 Order parsed
+2022-11-15 15:54:01.318895 2905971 |- Exchange: kucoin
+2022-11-15 15:54:01.318968 2905971 |- Market: spot
+2022-11-15 15:54:01.319026 2905971 |- Account: MAIN
+2022-11-15 15:54:01.319079 2905971 |- Action: close
+2022-11-15 15:54:01.319133 2905971 |- Asset: TRXUSDT
+2022-11-15 15:54:01.319185 2905971 |- RemapSymbol: Yes
+2022-11-15 15:54:01.319248 2905971 |- OrderType: market
+2022-11-15 15:54:01.319298 2905971 TradingView Symbol Remap
+2022-11-15 15:54:01.319345 2905971 |- In: TRXUSDT
+2022-11-15 15:54:01.320113 2905971 |- Out: TRX/USDT
+2022-11-15 15:54:01.888385 2905971 Using minimum position amount/price
+2022-11-15 15:54:01.888586 2905971 |- Minimum Amount: 1.00000000
+2022-11-15 15:54:01.888666 2905971 |- Minimum Cost:   0.05088000
+2022-11-15 15:54:02.284503 2905971 Previous Balance: 5.00000000 TRX
+2022-11-15 15:54:02.285201 2905971 |- Forcing balance
+2022-11-15 15:54:02.285626 2905971 Placing Order
+2022-11-15 15:54:02.285948 2905971 |- Asset: TRX/USDT
+2022-11-15 15:54:02.286265 2905971 |- Action: close
+2022-11-15 15:54:02.286575 2905971 |- Amount: 5.00000000
+2022-11-15 15:54:02.286863 2905971 |- Price: 0.05088000
+2022-11-15 15:54:02.287189 2905971 |- Total: 0.25440000
+2022-11-15 15:54:03.815198 2905971 |- Order Confirmation ID: 6373b61b8e16810001d3f62d
+2022-11-15 15:54:04.133270 2905971 New Balance: 0.00000000 TRX
+2022-11-15 15:54:04.617748 2905971 Processing Completed: 0:00:04.531401 seconds
+```
 
 
 ```bash
