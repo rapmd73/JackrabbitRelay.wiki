@@ -13,6 +13,7 @@ Running the MakeIdentity program will generate an identity. *This alone does **N
 Here are several exmples:
 
 ```bash
+cd /home/JackrabbitRelay2/Config
 /home/GitHub/JackrabbitRelay $ /home/JackrabbitRelay2/Extras/MakeIdentity
 { "Identity":"j0IvR5#_R2*EC-9p>I/,WO73B7Y]LADezS]:bYjSp3db891KdhnA$qw;uZzs!oxVw%Q$B.qfGq~=^%^I,q:[ZNxa9EJ.yu~B>VHzNWT}{ak[BOv:#j)GqaXWcLjV&$v%LH>X5B.53I^h2YV#eyPe9$W-k2w-hnITf+%w^Ni5-kTM%V#=UAO]o3rZ_c,mL+O!7B~Rf>Fg~c&$b)Y>.a]z#[{,;R}O#b,r" }
 
