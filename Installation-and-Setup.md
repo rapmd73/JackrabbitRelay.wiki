@@ -23,6 +23,30 @@ Ubuntu.you will need to use the package manager appropriate to your VPS.
     apt install python3-pip
 ```
 
+In addition tp `pip3`, the stat command is also required, but often not installed on many modern VPSes. Type the following to verify that it is present:
+
+```bash
+stat --version
+```
+
+If it is on your VPS, you will see something like this:
+
+```bash
+stat (GNU coreutils) 8.30
+Copyright (C) 2018 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+
+Written by Michael Meskes.
+```
+
+If you get a `command not found` error, type the below command to install it:
+
+```bash
+apt install coreutils
+```
+
 ## Stopping Version 1
 
 **IMPORTANT**: Follow **ALL** of these steps **IN ORDER**! 
