@@ -6,10 +6,12 @@ For the purposes of this example, I will be using Jackrabbit TV, a carefully cra
 
 ## The TradingView payload (alert message)
 
+Here is the message alert or payload we are going to use. Please be aware that the payload is very specific to the [DSR](https://github.com/rapmd73/JackrabbitRelay/wiki/Virtual-Exchange-Broker-DSR#dsr-(duplicate-signal-remover)). More information can be found by following the link.
+
 ```json
 {
   "Time":"{{time}}",
-  "Recipe":"#Momentum #MACD #BBands #DCA",
+  "Recipe":"#Momentum #MACD #AROON #DCA",
   "Action":"Buy",
   "Exchange":"dsr,oanda",
   "Account":"OANDA,MAIN",
@@ -27,3 +29,5 @@ For the purposes of this example, I will be using Jackrabbit TV, a carefully cra
   "Identity":"Your-Identity" 
 }
 ```
+
+The use of the DSR is ONLY for TradingView. You must have a symbol map file as outlined by the installation video.
