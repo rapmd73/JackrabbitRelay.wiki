@@ -120,3 +120,10 @@
 [The cost of open source](https://github.com/rapmd73/JackrabbitRelay/wiki/Supporting-Jackrabbit#the-cost-of-open-source)<br>
 [Supporting](https://github.com/rapmd73/JackrabbitRelay/wiki/Supporting-Jackrabbit#supporting)<br>
 </details>
+
+***
+
+<details><summary>Work in progress</summary><br>
+
+[Step-by-step guide to live trading with TradingView](https://github.com/rapmd73/JackrabbitRelay/wiki/Step-by-step-guide-to-live-trading-with-TradingView)<br>
+</details>
