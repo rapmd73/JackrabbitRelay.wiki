@@ -13,8 +13,8 @@ Here is the message alert or payload we are going to use. Please be aware that t
   "Time":"{{time}}",
   "Recipe":"#Momentum #MACD #AROON #DCA",
   "Action":"Buy",
-  "Exchange":"dsr,oanda",
-  "Account":"OANDA,MAIN",
+  "Exchange":"dsr,binance",
+  "Account":"bSpot,MAIN",
   "Asset":"{{ticker}}",
   "Units":"1",
   "Price":"{{close}}",
@@ -25,9 +25,17 @@ Here is the message alert or payload we are going to use. Please be aware that t
   "MBCycle":"{{plot_4}}",
   "TBuys":"{{plot_5}}",
   "RemapSymbol":"Yes",
-  "Link":"https://www.tradingview.com/chart/naYu8oKU/",
+  "Link":"https://www.tradingview.com/chart/lEXSGNAV/",
   "Identity":"Your-Identity" 
 }
 ```
 
 The use of the DSR is ONLY for TradingView. You must have a symbol map file as outlined by the installation video.
+
+In the `/home/Jackrabbit2/Config/dsr.cfg` file, I added the following,
+
+```json
+{ "Framework":"virtual","Account":"bSpot","Webhook":"http://1.2.3.4:80" }
+```
+
+If you don't use a identity for each exchange, then you can reuse the same DSR account multiple times. Please pay particular attention the the framework is listed as **virtual**. the **1.2.3.4** must be your VPS IP address. TradingView requires Relay run on port 80, if you don't have a web server already using port 80.
