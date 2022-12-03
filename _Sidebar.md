@@ -82,6 +82,7 @@
 <details open><summary>Virtual-Exchange-Broker-DSR</summary><br>
 
 [DSR (Duplicate Signal Remover)](https://github.com/rapmd73/JackrabbitRelay/wiki/Virtual-Exchange-Broker-DSR#dsr-(duplicate-signal-remover))<br>
+[Log Files](https://github.com/rapmd73/JackrabbitRelay/wiki/Virtual-Exchange-Broker-DSR#dsr-logs)<br>
 </details>
 
 ***
