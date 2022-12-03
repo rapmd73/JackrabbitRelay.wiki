@@ -41,12 +41,13 @@ This message alert is specific to the [DSR](https://github.com/rapmd73/Jackrabbi
 ```json
 {
   "Time":"{{time}}",
-  "Recipe":"#ATR #RSI #DCA",
+  "Recipe":"#Momentum #MACD #BBands #DCA",
   "Action":"Buy",
   "Exchange":"dsr,kucoin",
-  "Account":"Sandbox,MAIN",
+  "Account":"bSpot,MAIN",
   "Market":"Spot",
   "Asset":"{{ticker}}",
+  "RemapSymbol","Yes",
   "Price":"{{close}}",
   "AvgProfit":"{{plot_0}}",
   "LProfit":"{{plot_1}}",
@@ -61,4 +62,26 @@ This message alert is specific to the [DSR](https://github.com/rapmd73/Jackrabbi
 
 There is quite a bit here that we ned to unpack. This payload can be confusing. Lets start with all of the elements that are surounded by curly braces, **{{ }}**. These are TradingView macros and they are filled in at the time the alert happens. The macros are a blessing and a really nice time saving feature, especially when you are using a program to generate 50 or more alerts trading the same recipe.
 
-For this message, these macros pertains to specific details of th Jackrabbit DCA module and are **REQUIRED** to ensure proper fucttion.
+For this message, these macros pertains to specific details of th Jackrabbit DCA module and are **REQUIRED** to ensure proper function. **Recipe** can be anything you want, but it must be clear and concise. It is used by the system to track all trades associated with THIS strategy. I found using a hash tag (#) with each module (indicator) to work well for keeping clarity and easy tracking.
+
+**Link** is not required, but I heavily encourage it as a diagnostics tool that gets logged with each trade. As your system grows, tracking situations is going to become tedious without these simple references to help make the task easier, especially is you are using many different strategy combinations.
+
+After you hav checked all your work, click **Create** to make your first alert.
+
+**Sell** and **Close** are identical to the above, with the exception of the action being *Sell* or *Close*.
+
+## TradingView Strategy Differences
+
+TradingView strategies are really not much different. Thisis where the Jackrabbit Analyzer is used. There are only 2 differences that need to be done.
+
+First, the action needs to become a TradingView macro, **{{stratgy.order.action}}**. This gets filled with either **buy** or **sell**. Compared to TradingView studies or indicators, strategies only need ONE alert to both buy and sell. This effectively doubles the number of active alerts you can have. With a premium subscription, this gives you the ability to trade upto 400 different assets.
+
+The second difference specifically deal with how Relay closes a position from a strategy. The ONLY options for a strategy is buy or sell. Because of not actually being able to send a direct **Close** action, you wil need to use the fllowing element in either your exchange config or your order,
+
+```json
+  "CloseOnSell":"Yes",
+```
+
+This explicitly tells Relay to **Close** the position when TradingView sends a **Sell** action.
+
+Thats really it. At this point, you have the knowledge to beigin (hopefully) making *real* money trading.
