@@ -38,7 +38,7 @@ In the `/home/Jackrabbit2/Config/dsr.cfg` file, I added the following,
 { "Framework":"virtual","Account":"bSpot","Webhook":"http://1.2.3.4:80" }
 ```
 
-If you don't use a identity for each exchange, then you can reuse the same DSR account multiple times. Please pay particular attention the the framework is listed as **virtual**. The webhook IP address of **1.2.3.4** must be your VPS IP address. TradingView requires Relay run on port 80, if you don't have a web server already using port 80.
+If you don't use a identity for each exchange, then you can reuse the same DSR account multiple times. Please pay particular attention as the framework is listed as **virtual**. The webhook IP address of **1.2.3.4** must be your VPS IP address. TradingView requires Relay run on port 80, if you don't have a web server already using port 80. If you do have a web server, then you will need to "tuck" Relay under it or use the `RelayPassThru` program to connect them together.
 
 Below is a blank TradingView form for creating alerts. We are going to fill in each component.
 
