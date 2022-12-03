@@ -44,3 +44,6 @@ Below is a blank TradingView form for creating alerts. We are going to fill in e
 
 ![TradingView alert form](https://github.com/rapmd73/JackrabbitRelay/blob/main/WikiImages/AlertMessage.png)
 
+Now to fill in the TradingView alert form. Lets start with **condition**.
+
+The condition is what triggers the alert. In the case of Jackrabbit TV, the condition will be either the [Jackrabbit.modulus.Analyzer](https://www.tradingview.com/script/qWMCapwQ-Jackrabbit-modulus-Analyzer/) or the [Jackrabbit.modulus.DCA](https://www.tradingview.com/script/JUHO8f5x-Jackrabbit-modulus-DCA/) modules.
