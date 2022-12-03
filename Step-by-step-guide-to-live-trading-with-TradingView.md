@@ -39,3 +39,8 @@ In the `/home/Jackrabbit2/Config/dsr.cfg` file, I added the following,
 ```
 
 If you don't use a identity for each exchange, then you can reuse the same DSR account multiple times. Please pay particular attention the the framework is listed as **virtual**. The webhook IP address of **1.2.3.4** must be your VPS IP address. TradingView requires Relay run on port 80, if you don't have a web server already using port 80.
+
+Below is a blank TradingView form for creating alerts. We are going to fill in each component.
+
+![TradingView alert form](https://github.com/rapmd73/JackrabbitRelay/blob/main/WikiImages/AlertMessage.png)
+
