@@ -56,4 +56,30 @@ If your expiration time allows for **OPN ENDED*, put a check in that, otherwise 
 
 Checkmark the Webhook URL option and fill it in. The webhook url needs tp be **http://1.2.3.4:80**. Rember to replace the 1.2.3.4 with **YOUR** IP address. 
 
-While **Alert Name** is not neccessary, it should be used to help track your allerts. I find that putting the name of the exchange or asset with a shortened reference to my strategy to be helpful.
+While **Alert Name** is not neccessary, it should be used to help track your alerts. I find that putting the name of the exchange or asset with a shortened reference to my strategy to be helpful.  For example, **Binance ADAUSDT Buy MMBD**, tells me that this alert is for the Binance exchange, trading ADA/USDT. It is a BUY alert using the Momentum/MACD/Bollingers Bands/DCA recipe. This is a reference I developed. You will need to develop an approach that works for you and is easy to keep track of.
+
+Now we get to the hardest part of the form, that actual message body. This is where your alert message (payload) goes. Because we are using the TradingView remapping system of Relay, this will be a little easier, but there is still quite a bit of planning needed.
+
+This message alert is specific to the [DSR](https://github.com/rapmd73/JackrabbitRelay/wiki/Virtual-Exchange-Broker-DSR#dsr-(duplicate-signal-remover)),
+
+```json
+{
+  "Time":"{{time}}",
+  "Recipe":"#ATR #RSI #DCA",
+  "Action":"Buy",
+  "Exchange":"dsr,kucoin",
+  "Account":"Sandbox,MAIN",
+  "Market":"Spot",
+  "Asset":"{{ticker}}",
+  "Price":"{{close}}",
+  "AvgProfit":"{{plot_0}}",
+  "LProfit":"{{plot_1}}",
+  "TCycles":"{{plot_2}}",
+  "CBuys":"{{plot_3}}",
+  "MBCycle":"{{plot_4}}",
+  "TBuys":"{{plot_5}}",
+  "PSize":"1%",
+  "Link":"https://www.tradingview.com/chart/lMQAJ6YU",
+  "Identity":"YourIdentity"
+}
+```
