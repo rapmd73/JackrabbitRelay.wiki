@@ -54,8 +54,11 @@ This message alert is specific to the [DSR](https://github.com/rapmd73/Jackrabbi
   "CBuys":"{{plot_3}}",
   "MBCycle":"{{plot_4}}",
   "TBuys":"{{plot_5}}",
-  "PSize":"1%",
   "Link":"https://www.tradingview.com/chart/lMQAJ6YU",
   "Identity":"YourIdentity"
 }
 ```
+
+There is quite a bit here that we ned to unpack. This payload can be confusing. Lets start with all of the elements that are surounded by curly braces, **{{ }}**. These are TradingView macros and they are filled in at the time the alert happens. The macros are a blessing and a really nice time saving feature, especially when you are using a program to generate 50 or more alerts trading the same recipe.
+
+For this message, these macros pertains to specific details of th Jackrabbit DCA module and are **REQUIRED** to ensure proper fucttion.
