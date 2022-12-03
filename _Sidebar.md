@@ -9,6 +9,7 @@
 [Installation](https://github.com/rapmd73/JackrabbitRelay/wiki#installation)<br>
 [Updating](https://github.com/rapmd73/JackrabbitRelay/wiki#updating)<br>
 [Configuration files](https://github.com/rapmd73/JackrabbitRelay/wiki#configuration-files)<br>
+[Live Trading](https://github.com/rapmd73/JackrabbitRelay/wiki#live-trading)<br>
 </details>
 
 ***
