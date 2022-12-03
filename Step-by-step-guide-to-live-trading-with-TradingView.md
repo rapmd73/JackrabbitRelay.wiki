@@ -84,4 +84,4 @@ The second difference specifically deal with how Relay closes a position from a 
 
 This explicitly tells Relay to **Close** the position when TradingView sends a **Sell** action.
 
-Thats really it. At this point, you have the knowledge to beigin (hopefully) making *real* money trading.
+Thats really it. At this point, you have the knowledge to begin (hopefully) making *real* money trading.
