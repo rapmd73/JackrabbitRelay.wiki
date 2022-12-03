@@ -22,7 +22,7 @@ Below is a blank TradingView form for creating alerts. We are going to fill in e
 
 Now to fill in the TradingView alert form. Lets start with **condition**.
 
-The condition is what triggers the alert. In the case of Jackrabbit TV, the condition will be either the [Jackrabbit.modulus.Analyzer](https://www.tradingview.com/script/qWMCapwQ-Jackrabbit-modulus-Analyzer/) or the [Jackrabbit.modulus.DCA](https://www.tradingview.com/script/JUHO8f5x-Jackrabbit-modulus-DCA/) modules.
+The condition is what triggers the alert. In the case of Jackrabbit TV, the condition will be either [Jackrabbit.modulus.Analyzer](https://www.tradingview.com/script/qWMCapwQ-Jackrabbit-modulus-Analyzer/) for strategies, or  [Jackrabbit.modulus.DCA](https://www.tradingview.com/script/JUHO8f5x-Jackrabbit-modulus-DCA/) for studies/indicators.
 
 Once you have set the condit to a signal generating script, you will need to click on the box that has the word *crossing* in it. This wil set the intended direction, either **Buy Asset** or **SELL ASSET**, for Jackrabbit modules. If you are using other TradingView scripts that generate signals, this will not be much different. The script will provide instructions in its description. For our example, pick BUY ASSET.
 
