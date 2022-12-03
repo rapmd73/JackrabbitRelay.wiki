@@ -19,3 +19,5 @@ Use the following or something similar for your TradingView alert message (any a
 ```
 
 The **tester** exchange allow the tester place order program to be used. It simple logs the message in the Logs folder. Be sure to read the `/home/Jackrabbit2/Config/tester.cfg` file for more details.
+
+After you have done all the tests and checks, the next steps will be [setting up live tading](https://github.com/rapmd73/JackrabbitRelay/wiki/Step-by-step-guide-to-live-trading-with-TradingView).
