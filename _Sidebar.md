@@ -103,6 +103,15 @@
 
 ***
 
+<details open><summary>Step-by-step guide to live trading with TradingView</summary><br>
+
+[Step-by-step guide to live trading with TradingView](https://github.com/rapmd73/JackrabbitRelay/wiki/Step-by-step-guide-to-live-trading-with-TradingView)<br>
+[Walk Through](https://github.com/rapmd73/JackrabbitRelay/wiki/Step-by-step-guide-to-live-trading-with-TradingView#the-walk-through)<br>
+[Strategy Differences](https://github.com/rapmd73/JackrabbitRelay/wiki/Step-by-step-guide-to-live-trading-with-TradingView#tradingview-strategy-differences)<br>
+</details>
+
+***
+
 <details open><summary>Roadmap</summary><br>
 
 [Roadmap](https://github.com/rapmd73/JackrabbitRelay/wiki/Roadmap#roadmap)<br>
@@ -121,9 +130,3 @@
 [Supporting](https://github.com/rapmd73/JackrabbitRelay/wiki/Supporting-Jackrabbit#supporting)<br>
 </details>
 
-***
-
-<details><summary>Work in progress</summary><br>
-
-[Step-by-step guide to live trading with TradingView](https://github.com/rapmd73/JackrabbitRelay/wiki/Step-by-step-guide-to-live-trading-with-TradingView)<br>
-</details>
