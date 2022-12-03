@@ -18,7 +18,7 @@ The name of each file is `[exchangename].cfg` where `[exchangename]` is the lowe
 The Jackrabbit Relay configuration files contain JSON-based text. Here is an simple example:
 
 ```json
-{ "Framework":"ccxt","Account":"MAIN","MarketType":"Spot","API":"YourAPI","SECRET":"YourSecret","RateLimit":"200","MaxAssets":"7" }
+{ "Framework":"ccxt","Account":"MAIN","Market":"Spot","API":"YourAPI","SECRET":"YourSecret","RateLimit":"200","MaxAssets":"7" }
 ```
 
 A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon your needs. Here is a complete list of all of the configuration items available:
