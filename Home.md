@@ -113,3 +113,7 @@ The above will update Binance and Kucoin. Use **YOUR** exchanges in the command 
 
 Information regarding the exchange configuration files can be found
 [here](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration).
+
+## Live Trading
+
+At this point, we are ready to live trade. If you are using TradingView, then you'll want to move to [testing your connection](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection) with TradingView.
