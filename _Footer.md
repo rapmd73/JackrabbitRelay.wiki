@@ -1,3 +1,5 @@
-If you would like to help support this project financially, please click on the [heart shaped sponsor's button](https://github.com/sponsors/rapmd73) in the right column of this page. Anything donated goes to the costs of sustaining Jackrabbit Relay. Thank you.
+If you would like to help support this project financially, please click on the [heart shaped sponsor's button](https://github.com/sponsors/rapmd73) in the right column of this page. I also have a [merch store](https://jackrabbit-tv.creator-spring.com/?) with some awesome and really cool products.
+
+All subscriptions/sales go to the costs of sustaining Jackrabbit Relay. Thank you.
 
 Be sure to visit my [website](https://rapmd.net) for examples of Jackrabbit Relay in use.
