@@ -28,7 +28,7 @@ You can help cover the expenses of developing and maintaining Jackrabbit be choo
 * Sign up to [my patreon](https://www.patreon.com/RD3277) web site. There is only one tier.
 * Subscribe in the [Jackrabbit support server](https://discord.gg/puZCEDDJdn) on Discord
 
-With any of the above with subscriptions of $24.99 or above, you'll get access to my premium TradingView Jackrabbit TV modules. I will need your TradingView username for access rights to the modules.
+With any of the above with subscriptions of $24.99 or more, you'll get access to my premium TradingView Jackrabbit TV modules. I will need your TradingView username for access rights to the modules.
 
 **Thank you**
 
