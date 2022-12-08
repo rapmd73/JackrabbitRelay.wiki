@@ -75,6 +75,7 @@ problems. If you would like to donate a test account, please DM me of Discord.
 Yes, there's videos. Please watch them, then come back here and read
 everything. Rinse and repeat as many times as needed :)  In order of Newest first.
 
+[Deystifying the Jackrabbit Relay PCT table](https://youtu.be/aixrTAz7fHQ)<br>
 [Nuances of connecting TradingView](https://youtu.be/mBYgjIJTUBs)<br>
 [Installation and setup guide](https://youtu.be/Rwy_CCuXgIs)<br>
 [V2 alpha release behind schedule](https://youtu.be/BtBpSEy_RyI)<br>
