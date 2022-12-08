@@ -25,7 +25,10 @@ This is where I need your help. Please supoort Jackrabbit to continue its develo
 You can help cover the expenses of developing and maintaining Jackrabbit be choosing one of the following:
 
 * Become a GitHub sponsor by clicking on the [heart shaped sponsor's button](https://github.com/sponsors/rapmd73) in the right column of this page. 
-* Sign up to [my patreon](https://www.patreon.com/RD3277) web site. There is only one tier and your get access to my premium TradingView Jackrabbit TV modules.
+* Sign up to [my patreon](https://www.patreon.com/RD3277) web site. There is only one tier.
+* Subscribe in the [Jackrabbit support server](https://discord.gg/puZCEDDJdn) on Discord
+
+With any of the above with subscriptions of $24.99 or above, you'll get access to my premium TradingView Jackrabbit TV modules. I will need your TradingView username for access rights to the modules.
 
 **Thank you**
 
