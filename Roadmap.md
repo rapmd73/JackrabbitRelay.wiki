@@ -41,7 +41,9 @@ Here is a list of what's finishd (and working), what currently being worked on (
 1. Add support (REST API)
    1. Finandy
    1. Robinhood
-   1. TD Ameritrade
+   1. TD Ameritrade (questionable, bought out by Schwab, API may go away)
+   1. Shrimpy
+   1. Interactive Brokers
 1. Add FIX protocol
    1. Add FIX compliant brokers (Not in any order)
       1. Forex (Gain Capital)
