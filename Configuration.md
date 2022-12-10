@@ -36,6 +36,7 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `ReduceOnly` | This tells the exchange NOT to flip a position from long to short or vice-versa.<br>It can have any value as its presence is only required. |
 | `OrderTypeOverride` | This overrides the specified order type and applies to **ALL** orders on this account. |
 | `Reduction` | The amount to reduce your position to all your exchange to close it.<br>This is a percentage. Do NOT put a percent (%) sign. Use this ONLY if you receive errors closing a position. Finding the amount of the reduction is strictly *trial and error*. |
+| `Spread` | This evaluate the difference between the bid and ask prices. Trades are only places if the spread is *under this value* |
 | `Sandbox` | Any value accepted as its presence activates an exchange's/broker's testnet or sandbox mode. Demo accounts (like those provided by OANDA) will most likely **NOT** need this. |
 | `OverridePCTtable` | Overrides the PCT table and forces a balance percentage based upon the immediate current balance of the account for all orders on this exchange. |
 | `RemapSymbol` | For use with the TradingView `{{ticker}}` macro. All orders for this account are remapped. |
