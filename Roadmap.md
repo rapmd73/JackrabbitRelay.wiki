@@ -6,6 +6,7 @@ Here is a list of what's finishd (and working), what currently being worked on (
 
 1. Testing and bug fixing
 1. Spot margin markets
+1. Conditional orders
 
 ## Finished
 
@@ -34,10 +35,11 @@ Here is a list of what's finishd (and working), what currently being worked on (
    1. Infinite gridbot (Equilibrium)
    1. Traditional gridbot (Procurator)
 
-## Future Plans
+## Future Plans (Not in any particular order)
 
 1. Add web based configuration framework
 1. Add support to pull ledger data into spreadsheet format for tax/legal needs
+1. Add support for MetaTrader 5
 1. Add support (REST API)
    1. Finandy
    1. Robinhood
