@@ -10,25 +10,22 @@ There is really no amount of words that I can use to express my gratitude. **Tha
 
 ## The cost of open source
 
-Open source software is wonderful as you get to use Jackrabbit for free. It is really a wonderful way of getting to try something and see just how well it works. However, what often doesn't get mentioned or is overlooked, is that open source software is not free to develop. Developing Jackrabbit has been and is quite expensive. There is actually quite a bit that goes into developing Jackrabbit (excluding my time),
+Developing software, especially open source software, requires a significant amount of time and resources. While the source code for Jackrabbit Relay may be freely available, the development and maintenance of the software is not free. It takes a high amount of dedication to continuously improve and update the software, as well as provide support for users.
 
-1. Several paid subscriptions/services
-1. Cost of the development server and associated equipement
-1. Cost of renting servers for testing
+In addition to the cost of labor, there are also other expenses associated with developing software. This can include the cost of hardware and infrastructure to support the development process, as well as other expenses such as marketing and legal fees.
 
-That really is the unspoken dark side to open source software.
+While it is possible for individuals or organizations to use Jackrabbit Relay for free, the development of the software is not free. Donating to support the development of Jackrabbit Relay is a way to ensure that the software continues to be available and improved upon for everyone. It is also a way to help make automated algorithmic trading more accessible to a wider audience.
+
+By supporting the development of Jackrabbit Relay, you are not only helping to ensure the continued availability and improvement of the software, but you are also contributing to the overall growth and accessibility of automated algorithmic trading. Donating to support the development of the software is a valuable way to contribute to the ongoing improvement and accessibility of automated algorithmic trading for everyone.
 
 ## Supporting
-
-This is where I need your help. Please supoort Jackrabbit to continue its developement.
 
 You can help cover the expenses of developing and maintaining Jackrabbit be choosing one of the following:
 
 * Become a GitHub sponsor by clicking on the [heart shaped sponsor's button](https://github.com/sponsors/rapmd73) in the right column of this page. 
+* Subscribe or a one-time donation through [Buy me a cofee](https://www.buymeacoffee.com/rapmd). 
 * Sign up to [my patreon](https://www.patreon.com/RD3277) web site. There is only one tier.
 * Subscribe in the [Jackrabbit support server](https://discord.gg/puZCEDDJdn) on Discord
-
-With any of the above with subscriptions of $24.99 or more, you'll get access to my premium TradingView Jackrabbit TV modules. I will need your TradingView username for access rights to the modules.
 
 **Thank you**
 
