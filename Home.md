@@ -10,6 +10,10 @@ This software is designed to act as an intermediary between TradingView, or any 
 
 Support is provided through the [issues](https://github.com/rapmd73/JackrabbitRelay/issues) section of this repository or through the [Jackrabbit support server](https://discord.gg/puZCEDDJdn) on Discord.
 
+## Risks
+
+Understanding risk is crucial in automated algorithmic trading because it helps traders make informed decisions about the potential risks and rewards of their trades. By accurately assessing risk, traders can determine the appropriate level of risk to take on and can develop strategies to manage risk effectively. To learn more about the types of risks that exist in automated trading, please [click here](https://rapmd.net/Risk.shtml).
+
 ## Disclaimer
 
 Please note RAPMD Crypto, LLC ("the Company"), does not provide financial
