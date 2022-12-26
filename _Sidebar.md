@@ -1,6 +1,7 @@
 <details open><summary>Introduction</summary><br>
 
 [Jackrabbit Relay](https://github.com/rapmd73/JackrabbitRelay/wiki#jackrabbit-relay)<br>
+[Risks](https://github.com/rapmd73/JackrabbitRelay/wiki#risks)<br>
 [Disclaimer](https://github.com/rapmd73/JackrabbitRelay/wiki#disclaimer)<br>
 [Notes](https://github.com/rapmd73/JackrabbitRelay/wiki#notes)<br>
 [Video](https://github.com/rapmd73/JackrabbitRelay/wiki#video)<br>
