@@ -109,3 +109,11 @@ BNX/USD:USD                    swap           156.85000000         0.45000000   
 2022-11-23 16:50:29.456814 3463732 fetch_ticker failed with: phemex {"error":{"code":6001,"message":"invalid argument"},"id":null,"result":null}
 2022-11-23 16:50:29.457105 3463732 Processing Completed: 0:01:23.085131 seconds
 ```
+
+## Python 3.10
+
+MEMORY LEAK. Unfortunately, Python 3.10 is a train wreck in motion and will crash your VPS with extreme memory usage. You **WILL** have to upgrade your python to version 3.11 to correct the issue. The memory leak is well documented.
+
+More information can be found scattered throught Google just by searching for _python 3.10 memory leak_
+
+This article goes through the details of the [memory leak](https://www.zdnet.com/article/programming-languages-python-team-delivers-three-cursed-updates/) fairly well.
