@@ -27,5 +27,13 @@ You can help cover the expenses of developing and maintaining Jackrabbit be choo
 * Sign up to [my patreon](https://www.patreon.com/RD3277) web site. There is only one tier.
 * Subscribe in the [Jackrabbit support server](https://discord.gg/puZCEDDJdn) on Discord
 
+If you would like to show your support with crypto, please use one of the following:
+
+| Asset | Address | Notes |
+| :-- | :-- | :-- |
+| BTC | 3MUYwEqhktZSzYZ3uPe84YEU1FkGM51knx | This is **NOT** the lightening network |
+| ETH | 0x53abfdea3828c7e8d4f7e1cb8d0c72eeddc72675 | 
+| TRX | TVTYoCRdnCdrS89mCzY9fyXhwyvr9masBP | Use onlr TRC20 network |
+
 **Thank you**
 
