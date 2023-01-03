@@ -32,7 +32,8 @@ If you would like to show your support with crypto, please use one of the follow
 | Asset | Address | Notes |
 | :-- | :-- | :-- |
 | BTC | 3MUYwEqhktZSzYZ3uPe84YEU1FkGM51knx | This is **NOT** the lightening network |
-| ETH | 0x53abfdea3828c7e8d4f7e1cb8d0c72eeddc72675 | 
+| ETH | 0x53abfdea3828c7e8d4f7e1cb8d0c72eeddc72675 | |
+| LTC | LU9dRVrJU18FZuuV2sxaLEVQhtKrkip6Cn | |
 | TRX | TVTYoCRdnCdrS89mCzY9fyXhwyvr9masBP | Use only TRC20 network |
 
 **Thank you**
