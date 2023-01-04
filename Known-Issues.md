@@ -20,7 +20,7 @@ Please be aware that this situation can exist on any exchange that fails to prop
 
 ## BitMex
 
-The BitMex tickers and orderbook are very unstable and often times do not return any values. I have deployed various tactics to try to get the most reliable information when possible. Unfortunately, there is little to nothing I can do when the exchange provides no infprmation at all. **Please use extreme caution when trading with this exchange**.
+The BitMex tickers and orderbook are very unstable and often times do not return any values. I have deployed various tactics to try to get the most reliable information when possible. Unfortunately, there is little to nothing I can do when the exchange provides no information at all. **Please use extreme caution when trading with this exchange**.
 
 ## Phemex
 
