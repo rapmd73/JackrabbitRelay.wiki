@@ -110,6 +110,36 @@ BNX/USD:USD                    swap           156.85000000         0.45000000   
 2022-11-23 16:50:29.457105 3463732 Processing Completed: 0:01:23.085131 seconds
 ```
 
+## ByBit
+
+When placing an order of any type, the below error occurs. The workaround is to disable the ledger system by addng this element to your exchange config:
+
+**"NoLedger":"Yes"**
+
+```
+2023-01-04 18:18:23.196950    5436 PlaceOrder FUTURE 0.0.0.1.15
+2023-01-04 18:18:23.197320    5436 Order parsed
+2023-01-04 18:18:23.197546    5436 |- Exchange: bybit
+2023-01-04 18:18:23.197739    5436 |- Market: swap
+2023-01-04 18:18:23.197928    5436 |- Account: MAIN
+2023-01-04 18:18:23.198118    5436 |- Action: buy
+2023-01-04 18:18:23.198260    5436 |- Asset: MATIC/USDT:USDT
+2023-01-04 18:18:23.198387    5436 |- USD: 20
+2023-01-04 18:18:23.198504    5436 |- Leverage: 10
+2023-01-04 18:18:23.198618    5436 |- OrderType: market
+2023-01-04 18:18:25.329805    5436 Previous Balance: 0.00000000 contract amount
+2023-01-04 18:18:25.330111    5436 Placing Order
+2023-01-04 18:18:25.330337    5436 |- Asset: MATIC/USDT:USDT
+2023-01-04 18:18:25.330533    5436 |- Action: buy
+2023-01-04 18:18:25.330726    5436 |- Contracts: 24.69745616
+2023-01-04 18:18:25.330924    5436 |- Price: 0.80980000
+2023-01-04 18:18:25.331063    5436 |- Total: 20.00000000     
+2023-01-04 18:18:25.412827    5436 |- Order Confirmation ID: 11111111-2222-3333-4444-555555555555
+2023-01-04 18:18:26.108301    5436 New Balance: 24.00000000 contract amount
+2023-01-04 18:18:26.786585    5436 fetchClosedOrders failed with: bybit {"retCode":10004,"retMsg":"error sign! origin_string[api_key=oHJolrv7VK3QqNZGzA\u0026orderStatus=%5B'Filled',+'Canceled'%5D\u0026recv_window=5000\u0026settleCoin=USDT\u0026symbol=MATICUSDT\u0026timestamp=1672856306708]","result":{},"retExtInfo":{},"time":1672856306754}
+2023-01-04 18:18:26.786933    5436 Processing Completed: 0:00:04.432890 seconds
+```
+
 ## Python 3.10
 
 MEMORY LEAK. Unfortunately, Python 3.10 is a train wreck in motion and will crash your VPS with extreme memory usage. You **WILL** have to upgrade your python to version 3.11 to correct the issue. The memory leak is well documented.
