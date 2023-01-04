@@ -76,6 +76,8 @@
 [Closing a position fails](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#closing-a-position-fails)<br>
 [BitMex](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#bitmex)<br>
 [Phemex](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#phemex)<br>
+[ByBit](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#bybit)<br>
+[Python 3.10](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#python-310)<br>
 </details>
 
 ***
