@@ -61,6 +61,10 @@ made or lost in the same situation.
 
 [Sponsoring](https://github.com/sponsors/rapmd73) Jackrabbit Relay now unlocks access to a **private** repository. Currently, it has a large number of charts and information on the OANDA grid bot, including code updates on a daily bases. ALL GitHub teirs unlock this repository (even the $5 one). The is separate from patreon (Jackrabbit TV) and is **NOT** required. It provides analytical data on the forex markets currently, but will be expanded over time to other markets. This is **ONLY** available by becoming a [GitHub Sponsor](https://github.com/sponsors/rapmd73).
 
+This video demonstrates what's in the private repository,
+
+[#EURUSD | Real profits/market analysis (2023.02.11)](https://youtu.be/wkVHMDkIKQQ)
+
 ## Notes
 
 The **stable-1** branch is a frozen copy of version 1 of Jackrabbit Relay.
