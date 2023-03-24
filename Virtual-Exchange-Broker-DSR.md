@@ -6,18 +6,22 @@ The DSR works to help solve that issue. While no system is 100% full proof, the 
 
 The DSR was specifically built for Jackrabbit TV DCA and Analyzer modules.
 
-Below is an example of the TradingView alert message.
+Below is an example of the TradingView alert message. The `Comment` elements are strictly for you and ignored by the DSR.
 
 ```json
 {
+  "Comment1":"Relay required elements",
   "Time":"{{time}}",
   "Recipe":"#ATR #RSI #DCA",
   "Action":"Buy",
   "Exchange":"dsr,kucoin",
   "Account":"Sandbox,MAIN",
   "Market":"Spot",
+  "USD":"1%",
   "Asset":"{{ticker}}",
+  "Comment4":"Price used in limit orders as well as DSR",
   "Price":"{{close}}",
+  "Comment2":"DSR required elements in addition to above",
   "AvgProfit":"{{plot_0}}",
   "LProfit":"{{plot_1}}",
   "TCycles":"{{plot_2}}",
