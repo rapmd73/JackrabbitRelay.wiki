@@ -48,6 +48,7 @@ This message alert is specific to the [DSR](https://github.com/rapmd73/Jackrabbi
   "Market":"Spot",
   "Asset":"{{ticker}}",
   "RemapSymbol","Yes",
+  "USD":"10",
   "Price":"{{close}}",
   "AvgProfit":"{{plot_0}}",
   "LProfit":"{{plot_1}}",
