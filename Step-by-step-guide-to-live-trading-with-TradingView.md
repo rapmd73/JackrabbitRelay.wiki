@@ -24,7 +24,7 @@ Now to fill in the TradingView alert form. Lets start with **condition**.
 
 The condition is what triggers the alert. In the case of Jackrabbit TV, the condition will be either [Jackrabbit.modulus.Analyzer](https://www.tradingview.com/script/qWMCapwQ-Jackrabbit-modulus-Analyzer/) for strategies, or  [Jackrabbit.modulus.DCA](https://www.tradingview.com/script/JUHO8f5x-Jackrabbit-modulus-DCA/) for studies/indicators.
 
-Once you have set the condit to a signal generating script, you will need to click on the box that has the word *crossing* in it. This wil set the intended direction, either **Buy Asset** or **SELL ASSET**, for Jackrabbit modules. If you are using other TradingView scripts that generate signals, this will not be much different. The script will provide instructions in its description. For our example, pick BUY ASSET.
+Once you have set the condit to a signal generating script, you will need to click on the box that has the word *crossing* in it. This will set the intended direction, either **BUY ASSET** or **SELL ASSET**, for Jackrabbit modules. If you are using other TradingView scripts that generate signals, this will not be much different. The script will provide instructions in its description. For our example, pick BUY ASSET.
 
 Now you will be given options of how often to allow the alert. I recomend that all buys be **ONCE PER BAR** and all sells/close be **ONCE PER MINUTE**, unless the timeframe is less then 1 minute, then sell/close at **ONCE PER BAR** as well. This will maximize and priortize you sell signals to capture profit as opportunistically as possible.
 
