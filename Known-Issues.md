@@ -147,3 +147,8 @@ MEMORY LEAK. Unfortunately, Python 3.10 is a train wreck in motion and will cras
 More information can be found scattered throught Google just by searching for _python 3.10 memory leak_
 
 This article goes through the details of the [memory leak](https://www.zdnet.com/article/programming-languages-python-team-delivers-three-cursed-updates/) fairly well.
+
+Please follow this link for upgrading Python 3.10 to Python 3.11
+
+[Upgrading Python 3.10 to Python 3.11](https://ubuntuhandbook.org/index.php/2022/10/python-3-11-released-how-install-ubuntu/amp/)
+
