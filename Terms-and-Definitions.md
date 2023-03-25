@@ -45,3 +45,15 @@ Both brokers and exchanges provide services that help investors buy and sell ass
 1. Regulation: Brokers and exchanges are both regulated, but by different organizations. Brokers are typically regulated by financial authorities, while exchanges are regulated by securities and exchange commissions.
 
 Quite often, the terms are used interchangably, even though they are technically different. From the standpoint of Jackrabbit Relay, they both perform the same functionality - process your order request and purchase or sell an asset.
+
+## Financial asset
+
+This refers to any tradable security, such as stocks, bonds, currencies, commodities, or derivatives.
+
+## Market order
+
+This is an order to buy or sell a financial asset at the current market price. The order is executed immediately and the trader receives the best available price.
+
+## Limit order
+
+This is an order to buy or sell a financial asset at a specified price or better. The order is not executed until the market price reaches the specified price.
