@@ -2,9 +2,17 @@
 
 ## Introduction
 
-Jackrabbit Relay is a program that acts as a bridge for automated algorithmic trading. It uses a REST API to efficiently transfer order payloads from charting/custom software to an exchange. This program was designed with the dual purpose of serving as a fully functional framework for trading, as well as a teaching tool for programming. The ultimate goal is to use Jackrabbit Relay as a means of educating people on the principles of automated algorithmic trading through programming. By using this program, individuals can learn how to code and apply their skills to the world of finance, gaining a unique and valuable perspective on the markets. The program is written in such a way that new brokers and exchanges can be supported dynamically, subsequently allowing for complete and unlimited future growth.
+Jackrabbit Relay is a powerful program designed to facilitate automated algorithmic trading by serving as a bridge between various charting/custom software and brokers/exchanges. This software uses a REST API to transfer order payloads efficiently from charting/custom software to an exchange, enabling users to execute trades seamlessly and automatically.
 
-This software is designed to act as an intermediary between TradingView, or any other REST payload generator, and a broker/exchange for stocks, forex, and cryptocurrencies.
+One of the most notable features of Jackrabbit Relay is its flexibility, as it can support multiple types of financial instruments, including stocks, forex, and cryptocurrencies. This means that users can apply automated algorithmic trading to a wide range of markets and trading strategies, allowing them to diversify their portfolio and improve their chances of success.
+
+Furthermore, Jackrabbit Relay is designed to work seamlessly with popular charting software like TradingView, providing users with a powerful toolset to generate trading signals and strategies. This feature enhances the usability of the program and broadens its potential user base, as it allows individuals to use their preferred charting tools to develop and test trading algorithms.
+
+Another significant advantage of Jackrabbit Relay is its educational value. The program is designed not only as a fully functional framework for trading but also as a teaching tool for programming. By using this program, individuals can learn how to code and apply their skills to the world of finance, gaining a unique and valuable perspective on the markets.
+
+Finally, Jackrabbit Relay is written in such a way that new brokers and exchanges can be supported dynamically, enabling unlimited future growth. This ensures that the program can adapt to changes in the market and continue to provide a valuable service to users for years to come.
+
+Overall, Jackrabbit Relay is a powerful, flexible, and educational program that provides users with the tools they need to succeed in automated algorithmic trading.
 
 **IMPORTANT**: Read all documentation at least once before trying to install Jackrabbit Relay. Missing any step in the installation can result in errors and/or losses. If you have any problems, please visit the [known issues](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues) section as they may already have been solved or a workaround is available.
 
