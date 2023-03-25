@@ -77,3 +77,19 @@ A limit order is a type of order used in trading financial assets, such as stock
 For example, if an investor wants to buy shares of a company, they can place a limit order to buy those shares at a specific price or lower. If the stock reaches that price or lower, the broker will execute the order. Similarly, if an investor wants to sell shares of a company, they can place a limit order to sell those shares at a specific price or higher. If the stock reaches that price or higher, the broker will execute the order.
 
 Limit orders are useful because they allow investors to control the price at which they buy or sell an asset. They can be particularly helpful in volatile markets, where the price of an asset can fluctuate rapidly, and investors may want to limit their exposure to price changes. However, the downside of limit orders is that they may not be executed if the asset price never reaches the specified price. In this case, the order will remain unfilled until the price reaches the specified level, which may not happen.
+
+## API Key
+
+An API key is a unique identifier used to authenticate requests to an API. It's essentially a password that grants access to specific data or functionality.
+
+## Secret Key
+
+A secret key is a piece of confidential data used to encrypt and decrypt messages sent between systems. In the context of API authentication, a secret key is typically used in combination with an API key to generate a signature that verifies the authenticity of the request.
+
+## Pair
+
+A pair is a combination of two financial assets that can be traded against each other. In the context of cryptocurrency trading, for example, a pair might be Bitcoin (BTC) and Ethereum (ETH), which can be traded against each other in the BTC/ETH market.
+
+## Symbol
+
+A symbol is a unique identifier used to represent a financial asset on an exchange or trading platform. For example, the symbol for Apple stock is AAPL, and the symbol for Bitcoin is BTC.
