@@ -117,3 +117,31 @@ Symbols can vary depending on the market and exchange where the asset is traded.
 Symbols are important because they allow traders to quickly and easily identify and trade specific financial assets. They are used to display real-time market data, track performance, and execute trades. When a trader wants to buy or sell a particular asset, they need to enter the correct symbol for that asset into their trading platform or order entry system.
 
 It is important to note that symbols may differ slightly between different trading platforms and exchanges. Traders need to be aware of the specific symbol conventions used by their trading platform or exchange in order to avoid errors when placing trades.
+
+## Open-source
+
+Open-source software is software that is released under a license that allows users to study, modify, and distribute the software freely. This means that anyone can access the source code of the software and make changes to it as they see fit.
+
+## Community-driven
+
+Community-driven refers to a project or initiative that is led and supported by a group of individuals who share a common interest or goal. In the context of Jackrabbit Relay, the project is driven by a community of developers and traders who are passionate about automated algorithmic trading.
+
+## Contributions
+
+Contributions refer to any contributions made by members of the community to the development of Jackrabbit Relay. This can include bug reports, feature requests, code contributions, or financial contributions to support the project's development.
+
+## Bug reports
+
+Bug reports are reports that detail issues or errors that have been encountered while using the software. Bug reports are important for identifying and addressing issues in the software to ensure that it runs smoothly and without errors.
+
+## Feature requests
+
+Feature requests are suggestions for new features or improvements to existing features in the software. Feature requests help to guide the development of the software and ensure that it meets the needs of its users.
+
+## Financial contributions
+
+Financial contributions refer to donations or funding provided to support the development of Jackrabbit Relay. Financial contributions help to ensure the sustainability of the project and allow the developers to devote more time and resources to its development.
+
+## Roadmap
+
+The roadmap is a plan or strategy outlining the development goals and milestones for a project. In the context of Jackrabbit Relay, the roadmap outlines the planned features and updates for the software, as well as the timeline for their implementation.
