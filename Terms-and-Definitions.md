@@ -80,16 +80,40 @@ Limit orders are useful because they allow investors to control the price at whi
 
 ## API Key
 
-An API key is a unique identifier used to authenticate requests to an API. It's essentially a password that grants access to specific data or functionality.
+An API key is a unique code or token that identifies a user and grants access to specific data or functionality on an API (Application Programming Interface). Think of it like a password that allows a user to interact with a web-based service or software application.
+
+API keys are typically used by developers to automate tasks or integrate different systems with each other. They can also be used to monitor usage, set rate limits, and enforce security protocols.
+
+For example, if a developer wanted to create an app that pulls data from Twitter's API, they would need to obtain an API key from Twitter first. This API key would authenticate the app's requests to the Twitter API and grant access to the data the app needs.
+
+API keys are typically kept confidential, as they can provide full access to the associated API account. It's important to keep them secure and not share them with anyone who should not have access to the API account.
 
 ## Secret Key
 
-A secret key is a piece of confidential data used to encrypt and decrypt messages sent between systems. In the context of API authentication, a secret key is typically used in combination with an API key to generate a signature that verifies the authenticity of the request.
+A secret key, also known as an API secret or API secret key, is a piece of confidential data that is used in combination with an API key to authenticate and secure API requests. Think of it as a special secret code that is only known by the authorized parties involved in an API transaction.
+
+When an API request is made using an API key, the secret key is also used to generate a digital signature that verifies the authenticity of the request. This signature is then compared to a signature stored on the API server to ensure that the request was sent by an authorized user and has not been tampered with in transit.
+
+Secret keys are typically kept confidential and not shared with third parties. They are often used in combination with encryption algorithms to ensure the security of data transmitted over the API.
+
+For example, if you were building an e-commerce site that uses an API to process payments, you would need to obtain a secret key from the payment processor in addition to an API key. The secret key would be used to encrypt and sign requests to the payment processor, ensuring that only authorized parties can access sensitive payment data.
 
 ## Pair
 
-A pair is a combination of two financial assets that can be traded against each other. In the context of cryptocurrency trading, for example, a pair might be Bitcoin (BTC) and Ethereum (ETH), which can be traded against each other in the BTC/ETH market.
+In the context of trading, a pair refers to a set of two financial assets that are traded together as a single unit. The price of the pair is determined by the exchange rate between the two assets.
+
+Pairs are often used in the foreign exchange market (Forex), where traders buy or sell one currency in exchange for another. In this market, currency pairs are expressed as three-letter codes that represent each currency, with the first currency listed as the base currency and the second currency as the quote currency. For example, the EUR/USD pair represents the exchange rate between the euro (EUR) and the US dollar (USD).
+
+Pairs can also be used in other financial markets, such as the stock market or the cryptocurrency market. For example, in the stock market, traders may pair two stocks from different companies that operate in the same industry, in order to speculate on the relative performance of one stock against the other.
+
+Trading pairs allows investors to speculate on the relative performance of two assets against each other, rather than just the performance of one asset. This can offer greater flexibility and the potential for higher profits, but also carries a higher level of risk due to the added complexity of trading two assets simultaneously.
 
 ## Symbol
 
-A symbol is a unique identifier used to represent a financial asset on an exchange or trading platform. For example, the symbol for Apple stock is AAPL, and the symbol for Bitcoin is BTC.
+In the context of trading, a symbol is a unique identifier used to represent a specific financial asset, such as a stock, commodity, currency, or cryptocurrency. Each symbol typically has a distinct code that is used to identify it on a trading platform or exchange.
+
+Symbols can vary depending on the market and exchange where the asset is traded. For example, in the stock market, symbols are usually made up of a combination of letters that represent the company name and a unique identifier, such as AAPL for Apple Inc. In the foreign exchange market, symbols are typically expressed as currency pairs, such as EUR/USD for the Euro/US dollar pair.
+
+Symbols are important because they allow traders to quickly and easily identify and trade specific financial assets. They are used to display real-time market data, track performance, and execute trades. When a trader wants to buy or sell a particular asset, they need to enter the correct symbol for that asset into their trading platform or order entry system.
+
+It is important to note that symbols may differ slightly between different trading platforms and exchanges. Traders need to be aware of the specific symbol conventions used by their trading platform or exchange in order to avoid errors when placing trades.
