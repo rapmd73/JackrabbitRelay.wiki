@@ -48,12 +48,32 @@ Quite often, the terms are used interchangably, even though they are technically
 
 ## Financial asset
 
-This refers to any tradable security, such as stocks, bonds, currencies, commodities, or derivatives.
+A financial asset is a tradable instrument or investment product that represents a claim to some form of financial value. Financial assets are typically bought and sold in financial markets, such as stock markets, bond markets, currency markets, or commodity markets, with the aim of generating a profit or earning a return on investment.
+
+There are many types of financial assets, each with its own unique characteristics and risks. Some examples of financial assets across various markets include:
+
+1. Stocks: These are ownership shares in a publicly traded company. Stocks can be bought and sold on stock exchanges, and investors can earn returns in the form of dividends or capital gains.
+
+1. Bonds: These are debt securities issued by companies, governments, or other entities. Bonds typically pay fixed or variable interest rates, and investors can earn returns in the form of interest income.
+
+1. Currencies (Forex): These are monetary units used in international trade and finance. Currencies can be bought and sold in currency markets, with the aim of profiting from changes in exchange rates.
+
+1. Commodities: These are physical goods that are traded in commodity markets, such as gold, oil, or agricultural products. Investors can profit from changes in commodity prices by buying and selling commodity futures contracts or exchange-traded funds (ETFs).
+
+1. Derivatives: These are financial contracts that derive their value from an underlying asset, such as a stock, bond, currency, or commodity. Examples of derivatives include options, futures, swaps, and forwards.
 
 ## Market order
 
-This is an order to buy or sell a financial asset at the current market price. The order is executed immediately and the trader receives the best available price.
+A market order is a type of order used in trading financial assets, such as stocks, bonds, or currencies, that instructs a broker to buy or sell the asset at the current market price. A market order is executed as quickly as possible, typically within seconds or less, and is filled at the best available price at the time the order is placed.
+
+For example, if an investor wants to buy shares of a company using a market order, the broker will execute the order at the current market price, which may be slightly higher or lower than the price when the order was placed. The investor will receive the shares at the market price, regardless of the price at which the shares were trading when the order was placed.
+
+Market orders are typically used when speed of execution is more important than price. They are especially useful for large trades where getting the entire order filled is a priority. However, market orders carry some risks, as the actual price at which the order is filled may differ significantly from the expected price. In fast-moving markets, the price of an asset can change rapidly, and a market order may be filled at a much higher or lower price than expected, resulting in a larger than expected loss or gain.
 
 ## Limit order
 
-This is an order to buy or sell a financial asset at a specified price or better. The order is not executed until the market price reaches the specified price.
+A limit order is a type of order used in trading financial assets, such as stocks, bonds, or currencies, that instructs a broker to buy or sell an asset at a specific price or better. This means that the order will only be executed if the asset reaches the specified price or better.
+
+For example, if an investor wants to buy shares of a company, they can place a limit order to buy those shares at a specific price or lower. If the stock reaches that price or lower, the broker will execute the order. Similarly, if an investor wants to sell shares of a company, they can place a limit order to sell those shares at a specific price or higher. If the stock reaches that price or higher, the broker will execute the order.
+
+Limit orders are useful because they allow investors to control the price at which they buy or sell an asset. They can be particularly helpful in volatile markets, where the price of an asset can fluctuate rapidly, and investors may want to limit their exposure to price changes. However, the downside of limit orders is that they may not be executed if the asset price never reaches the specified price. In this case, the order will remain unfilled until the price reaches the specified level, which may not happen.
