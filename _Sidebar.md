@@ -136,3 +136,7 @@
 [Supporting](https://github.com/rapmd73/JackrabbitRelay/wiki/Supporting-Jackrabbit#supporting)<br>
 </details>
 
+<details open><summary>Terms-and-Definitions</summary><br>
+
+[Terms and Definitions](https://github.com/rapmd73/JackrabbitRelay/wiki/Terms-and-Definitions)
+</details>
