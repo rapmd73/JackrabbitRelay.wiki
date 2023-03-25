@@ -2,9 +2,7 @@
 
 ## Introduction
 
-Jackrabbit Relay is an open-source message relay and transformation tool that simplifies communication between distributed systems. Built with the Pytho 3 language and using JSON, it provides a flexible and powerful platform for routing, filtering, and transforming messages across different protocols and messaging systems.
-
-Whether it is integrating different systems, distributing data across a network, or building event-driven architectures, Jackrabbit Relay can help users overcome the challenges of algorithmic trading and simplify the process of automated trading.
+Jackrabbit Relay is a program that acts as a bridge for automated algorithmic trading. It uses a REST API to efficiently transfer order payloads from charting/custom software to an exchange. This program was designed with the dual purpose of serving as a fully functional framework for trading, as well as a teaching tool for programming. The ultimate goal is to use Jackrabbit Relay as a means of educating people on the principles of automated algorithmic trading through programming. By using this program, individuals can learn how to code and apply their skills to the world of finance, gaining a unique and valuable perspective on the markets. The program is written in such a way that new brokers and exchanges can be supported dynamically, subsequently allowing for complete and unlimited future growth.
 
 This software is designed to act as an intermediary between TradingView, or any other REST payload generator, and a broker/exchange for stocks, forex, and cryptocurrencies.
 
