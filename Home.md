@@ -1,6 +1,12 @@
 # Jackrabbit Relay
 
-Jackrabbit Relay is an API endpoint for stock, forex and cryptocurrency exchanges that accept REST webhooks. 
+## Introduction
+
+Jackrabbit Relay is an open-source message relay and transformation tool that simplifies communication between distributed systems. Built on top of Apache Camel and RabbitMQ, it provides a flexible and powerful platform for routing, filtering, and transforming messages across different protocols and messaging systems.
+
+With Jackrabbit Relay, users can easily configure message exchanges and queues through a simple YAML configuration file, as well as customize message routing and transformation logic through Java-based DSL or scripting. Jackrabbit Relay also provides features such as dead-letter queues, message redelivery, and configurable retry policies to ensure reliable and fault-tolerant message processing.
+
+Whether it is integrating different systems, distributing data across a network, or building event-driven architectures, Jackrabbit Relay can help users overcome the challenges of message-oriented middleware and simplify the process of exchanging messages across a distributed system.
 
 This software is designed to act as an intermediary between TradingView, or any other REST payload generator, and a broker/exchange for stocks, forex, and cryptocurrencies.
 
