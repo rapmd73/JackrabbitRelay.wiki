@@ -20,7 +20,11 @@ Support is provided through the [issues](https://github.com/rapmd73/JackrabbitRe
 
 ## Risks
 
-Understanding risk is crucial in automated algorithmic trading because it helps traders make informed decisions about the potential risks and rewards of their trades. By accurately assessing risk, traders can determine the appropriate level of risk to take on and can develop strategies to manage risk effectively. To learn more about the types of risks that exist in automated trading, please [click here](https://rapmd.net/Risk.shtml).
+Automated algorithmic trading carries inherent risks, and it's important to be aware of these risks to make informed trading decisions. There are several types of risks to consider, including market risk, liquidity risk, and operational risk. Market risk refers to the possibility of losses due to changes in the market, and can be managed through diversification and setting stop loss orders. Liquidity risk is the risk of not being able to execute trades due to low market liquidity, and can be mitigated by choosing liquid markets and maintaining adequate account balances. Operational risk relates to the potential for technical glitches or failures, and can be minimized through proper system design and testing.
+
+In addition to understanding these types of risks, it's important to implement risk management strategies in your trading. This can include using position sizing to manage your exposure, setting stop loss orders to limit losses, and monitoring your trades to ensure they align with your trading plan. You can also use risk management tools like the Sharpe ratio and maximum drawdown to assess the risk-reward tradeoff of your trading strategy.
+
+By understanding the risks of automated algorithmic trading and implementing effective risk management strategies, you can minimize the potential for losses and improve your chances of success. To learn more about the types of risks that exist in automated trading, please [click here](https://rapmd.net/Risk.shtml).
 
 ## Disclaimer
 
