@@ -12,8 +12,6 @@ Another significant advantage of Jackrabbit Relay is its educational value. The 
 
 Finally, Jackrabbit Relay is written in such a way that new brokers and exchanges can be supported dynamically, enabling unlimited future growth. This ensures that the program can adapt to changes in the market and continue to provide a valuable service to users for years to come.
 
-Overall, Jackrabbit Relay is a powerful, flexible, and educational program that provides users with the tools they need to succeed in automated algorithmic trading.
-
 **IMPORTANT**: Read all documentation at least once before trying to install Jackrabbit Relay. Missing any step in the installation can result in errors and/or losses. If you have any problems, please visit the [known issues](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues) section as they may already have been solved or a workaround is available.
 
 **This page outlines the flow of steps in sequence to follow during the installation and setup**.
