@@ -8,6 +8,8 @@ This guide is an essential resource for anyone who is new to using TradingView a
 
 ## Testing method
 
+### Tester virtual exchange
+
 Jackrabbit Relay provides both a TradingView script and place order program to facilitate testing.
 
 In the Extras folder is the script that can be copied/pasted into TradingView's pine editor, ot you can use this link,
@@ -30,5 +32,35 @@ Use the following or something similar for your TradingView alert message (any a
 ```
 
 The **tester** exchange allow the tester place order program to be used. It simple logs the message in the Logs folder. Be sure to read the `/home/Jackrabbit2/Config/tester.cfg` file for more details.
+
+### DSR testing
+
+Please refer to the [DSR setup information](https://github.com/rapmd73/JackrabbitRelay/wiki/Virtual-Exchange-Broker-DSR) for a detailed explaination of these elements.
+
+```JSON
+{
+  "Comment1":"Relay required elements",
+  "Time":"{{time}}",
+  "Recipe":"#ATR #RSI #DCA",
+  "Action":"Buy",
+  "Exchange":"dsr,kucoin",
+  "Account":"Sandbox,MAIN",
+  "Market":"Spot",
+  "USD":"1%",
+  "Asset":"{{ticker}}",
+  "Comment4":"Price used in limit orders as well as DSR",
+  "Price":"{{close}}",
+  "Comment2":"DSR required elements in addition to above",
+  "AvgProfit":"{{plot_0}}",
+  "LProfit":"{{plot_1}}",
+  "TCycles":"{{plot_2}}",
+  "CBuys":"{{plot_3}}",
+  "MBCycle":"{{plot_4}}",
+  "TBuys":"{{plot_5}}",
+  "PSize":"1%",
+  "Link":"https://www.tradingview.com/chart/lMQAJ6YU",
+  "Identity":"YourIdentity"
+}
+```
 
 After you have done all the tests and checks, the next steps will be [setting up live tading](https://github.com/rapmd73/JackrabbitRelay/wiki/Step-by-step-guide-to-live-trading-with-TradingView).
