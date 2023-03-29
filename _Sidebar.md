@@ -109,6 +109,7 @@
 [Testing method](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#testing-method)<br>
 [Setup](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#setup)<br>
 [DSR Testing](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#dsr-testing)<br>
+[Force feeding payloads][(https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#force-feeding-payloads)<br>
 [Next Steps](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#next-steps)<br>
 
 </details>
