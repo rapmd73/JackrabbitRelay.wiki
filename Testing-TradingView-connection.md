@@ -12,11 +12,30 @@ This guide is an essential resource for anyone who is new to using TradingView a
 
 Jackrabbit Relay provides both a TradingView script and place order program to facilitate testing.
 
-In the Extras folder is the script that can be copied/pasted into TradingView's pine editor, ot you can use this link,
+In the Extras folder is the script that can be copied/pasted into TradingView's pine editor, or you can use this link,
 
 [Pine Script Signal Generator](https://www.tradingview.com/script/xBRGQTy0-Signal-generator/)
 
 ## Setup
+
+As a *virtual exchange*, the tester has a configuration file in the Config folder,
+
+```JSON
+# Tester - Virtual Exchange Framework                                                                                                 # Virtual exchanges do NOT follow regular exchange requirements. They can be any                                                      # modifier the developer has in mind. The MUST have all the basic requirements                                                        # of an exchange though, including Identity, including and expecially a webhook.                                                      # The virtual exchange is responsible for sending the modified payload to the                                                         # Relay server thru the webhook.                                                                                                      # A webhook may not be needed if the virtual exchange does not actually send                                                          # orders on. A ligitimate case study would be a full paper trading exchange that                                                      # only analyzes the market or a machine learning process that strictly collects                                                       # data for its own analysis.                                                                                                          
+# Virtual exchange setting must be validated by developer.
+
+# Remember that security is FULLY enforced, no exceptions, not evern for virtual
+# exchanges.
+
+# They may or may not need a login or API. Set be developer. This config is for
+# the tester for TradingView.
+
+# Account is one of the validating elements from the payload. It IS required.
+
+{ "Framework":"virtual","Account":"Sandbox" }
+```
+
+This file sets the requirements for the tester virtual exchange.
 
 Use the following or something similar for your TradingView alert message (any asset can be used and no actual trades will be placed),
 
@@ -31,7 +50,9 @@ Use the following or something similar for your TradingView alert message (any a
 }
 ```
 
-The **tester** exchange allow the tester place order program to be used. It simple logs the message in the Logs folder. Be sure to read the `/home/Jackrabbit2/Config/tester.cfg` file for more details.
+The **tester** exchange allow the tester place order program to be used. It simple logs the message in the Logs folder. Be sure to read the `/home/Jackrabbit2/Config/tester.cfg` file for more details. Once you have verified that your connection is stable, this proceed to the next test.
+
+Common issues are with the identity or JSON payload structure. Using a JSON validator from anywhere on the web can highlight any issues quickly. Identity issues will show up in the logs.
 
 ### DSR testing
 
