@@ -232,6 +232,30 @@ Here there is an problem, but not an error or program crash. This example highli
 
 The actual payload will be listed in the `kucoin.log` file as well as the results from the PlaceOrder kucoin program. Those details are outlined in the [log files](https://github.com/rapmd73/JackrabbitRelay/wiki/Logs).
 
+Here is a test payload for the OANDA broker using the DSR. It is important to remember that the testing process can NOT translate TradingView macros.
+
+```JSON
+{                                                                                                                                       
+  "Identity": "YourID",
+  "Time": "2022-11-09T15:40:45Z", 
+  "Recipe": "#Tester#DCA",                                                                              
+  "Action": "sell",                                                                                                                     
+  "Exchange": "oanda",                                                                                                                  
+  "Account": "MAIN",                                                                                                                    
+  "Asset": "EURUSD",                                                                                                                    
+  "Units": "1",                                                                                                                         
+  "Price": "1.002405",                                                                                                                  
+  "AvgProfit": "0.327011078530943", 
+  "LProfit": "0.3511358400963949",                                                                    
+  "TCycles": "14", 
+  "CBuys": "3", 
+  "MBCycle": "9", 
+  "TBuys": "37",                                                                         
+  "RemapSymbol": "Yes",                                                                                                                 
+  "Link": "https://www.tradingview.com/chart/naYu8oKU/",                                                                                
+  "OrderType": "market"                                                                                                               }
+```
+
 ## Next steps
 
 After you have done all the tests and checks, the next steps will be [setting up live tading](https://github.com/rapmd73/JackrabbitRelay/wiki/Step-by-step-guide-to-live-trading-with-TradingView).
