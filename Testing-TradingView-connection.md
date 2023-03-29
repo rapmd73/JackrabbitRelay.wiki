@@ -1,6 +1,10 @@
 # Testing TradingView connection
 
-This file details the steps and configuration neccessary to test the connection between TradingView and Jackrabbot Relay.
+This content is a technical guide on how to test the connection between TradingView and Jackrabbit Relay. If you are interested in using TradingView and Jackrabbit Relay for trading, this guide can help you ensure that your connection is functioning properly.
+
+The guide outlines the steps and configurations required to perform the test and provides a TradingView script and a program to facilitate the testing process. It also includes setup instructions, such as the TradingView alert message that can be used for testing purposes, and the exchange required for the tester place order program.
+
+This guide is an essential resource for anyone who is new to using TradingView and Jackrabbit Relay and wants to ensure that their connection is working correctly. After testing your connection, the guide also provides a link to a step-by-step guide for setting up live trading.
 
 ## Testing method
 
@@ -15,7 +19,14 @@ In the Extras folder is the script that can be copied/pasted into TradingView's 
 Use the following or something similar for your TradingView alert message (any asset can be used and no actual trades will be placed),
 
 ```json
-{ "Exchange":"tester","Market":"Spot","Account":"Sandbox","Action":"Buy","Asset":"AAVE/USD","Identity":"Your Identity" }
+{ 
+  "Exchange":"tester",
+  "Market":"Spot",
+  "Account":"Sandbox",
+  "Action":"Buy",
+  "Asset":"AAVE/USD",
+  "Identity":"Your Identity" 
+}
 ```
 
 The **tester** exchange allow the tester place order program to be used. It simple logs the message in the Logs folder. Be sure to read the `/home/Jackrabbit2/Config/tester.cfg` file for more details.
