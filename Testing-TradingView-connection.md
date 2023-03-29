@@ -32,12 +32,12 @@ As a *virtual exchange*, the tester has a configuration file in the Config folde
 
 # Account is one of the validating elements from the payload. It IS required.
 
-{ "Framework":"virtual","Account":"Sandbox" }
+{ "Framework":"virtual","Account":"TestBox" }
 ```
 
 This file sets the requirements for the tester virtual exchange.
 
-Use the following or something similar for your TradingView alert message (any asset can be used and no actual trades will be placed),
+Use the following or something similar for your TradingView alert message, *order payload* (any asset can be used and no actual trades will be placed),
 
 ```json
 { 
@@ -58,14 +58,46 @@ Common issues are with the identity or JSON payload structure. Using a JSON vali
 
 Please refer to the [DSR setup information](https://github.com/rapmd73/JackrabbitRelay/wiki/Virtual-Exchange-Broker-DSR) for a detailed explaination of these elements.
 
+Here is a base example of the `dsr.cfg` file,
+
+```JSON
+# DSR - Virtual Exchange Framework
+
+# Virtual exchanges do NOT follow regular exchange requirements. They can be any
+# modifier the developer has in mind. The MUST have all the basic requirements
+# of an exchange though, including Identity, including and expecially a webhook.
+# The virtual exchange is responsible for sending the modified payload to the
+# Relay server thru the webhook.
+
+# A webhook may not be needed if the virtual exchange does not actually send
+# orders on. A ligitimate case study would be a full paper trading exchange that
+# only analyzes the market or a machine learning process that strictly collects
+# data for its own analysis.
+
+# Virtual exchange setting must be validated by developer.
+
+# Remember that security is FULLY enforced, no exceptions, not evern for virtual
+# exchanges.
+
+# They may or may not need a login or API. Set be developer. This config is or
+# the DSR (duplicate signal remover) for TradingView.
+
+# Account is one of the validating elements from the payload. It IS required.
+
+{ "Framework":"virtual","Account":"OANDA","Webhook":"http://127.0.0.1:7732" }
+{ "Framework":"virtual","Account":"Sandbox","Webhook":"http://127.0.0.1:7732" }
+```
+
+Now for the order payload,
+
 ```JSON
 {
   "Comment1":"Relay required elements",
   "Time":"{{time}}",
   "Recipe":"#ATR #RSI #DCA",
   "Action":"Buy",
-  "Exchange":"dsr,kucoin",
-  "Account":"Sandbox,MAIN",
+  "Exchange":"dsr,tester",
+  "Account":"Sandbox,TestBox",
   "Market":"Spot",
   "USD":"1%",
   "Asset":"{{ticker}}",
