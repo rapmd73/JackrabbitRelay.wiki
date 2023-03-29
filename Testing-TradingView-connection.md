@@ -124,9 +124,113 @@ mkdir /home/Testing
 cd /home/Testing
 ```
 
-Now using **mcedit**, **nano**, or some other **PLAIN TEXT EDITOR**, save your payload to a file, ie, ***testmsg*** or ***dsrmsg***.
+Now using **mcedit**, **nano**, or some other **PLAIN TEXT EDITOR**, save your payload to a file, ie, ***testmsg*** or ***dsrmsg***. Please be sure to take the time to neme these filese appropriately as they will be used frequently to diagnose issues.
 
-Lets start with the tester.
+Lets start with the tester. I'm going to use the DSR msg for this example.
+
+```BASH
+/home/JackrabbitRelay2/Base/PlaceOrder.tester < /home/JackrabbitRelay2/Testing/msgDSR
+```
+
+The above command is how you force feed a payload into a place order processor. It is the most effecient way to test any payload (alert messaege).
+
+The output will be similar to the below.
+
+```LOG
+2023-03-29 19:05:31.171939 3408013 PlaceOrder Tester 0.0.0.1.45
+2023-03-29 19:05:31.173601 3408013 Order parsed
+2023-03-29 19:05:31.173691 3408013 |- Comment1: Relayrequiredelements
+2023-03-29 19:05:31.173750 3408013 |- Exchange: dsr
+2023-03-29 19:05:31.173796 3408013 |- Market: Spot
+2023-03-29 19:05:31.173852 3408013 |- Account: Sandbox
+2023-03-29 19:05:31.173897 3408013 |- Action: buy
+2023-03-29 19:05:31.173942 3408013 |- Asset: ETHUSDT
+2023-03-29 19:05:31.174000 3408013 |- USD: 1%
+2023-03-29 19:05:31.174087 3408013 |- RemapSymbol: Yes
+2023-03-29 19:05:31.174168 3408013 |- Comment4: PriceusedinlimitordersaswellasDSR
+2023-03-29 19:05:31.174233 3408013 |- Price: 0.00001059
+2023-03-29 19:05:31.174328 3408013 |- Comment2: DSRrequiredelementsinadditiontoabove
+2023-03-29 19:05:31.174416 3408013 |- Time: 2022-10-14T06:22:00Z
+2023-03-29 19:05:31.174495 3408013 |- Recipe: #Momentum#MACD#BBands#DCA
+2023-03-29 19:05:31.174545 3408013 |- AvgProfit: 1.1534158404637536
+2023-03-29 19:05:31.174600 3408013 |- LProfit: 1.500237191650844
+2023-03-29 19:05:31.174642 3408013 |- TCycles: 4
+2023-03-29 19:05:31.174683 3408013 |- CBuys: 2
+2023-03-29 19:05:31.174774 3408013 |- MBCycle: 16
+2023-03-29 19:05:31.174828 3408013 |- TBuys: 31
+2023-03-29 19:05:31.174870 3408013 |- Link: https://www.tradingview.com/chart/mPaXGZSU/
+2023-03-29 19:05:31.174922 3408013 |- OrderType: market
+2023-03-29 19:05:31.174973 3408013 Processing Completed: 0:00:00.003393 seconds
+```
+
+You will also find this content is the `tester.log` file in the log directory.
+
+Now to test the DSR,
+
+```BASH
+/home/JackrabbitRelay2/Base/PlaceOrder.dsr < /home/JackrabbitRelay2/Testing/msgDSR
+```
+
+```LOG
+2023-03-29 19:10:54.764880 3408300 PlaceOrder DSR 0.0.0.1.45
+2023-03-29 19:10:54.766000 3408300 Order parsed
+2023-03-29 19:10:54.766085 3408300 |- Comment1: Relayrequiredelements
+2023-03-29 19:10:54.766145 3408300 |- Exchange: dsr
+2023-03-29 19:10:54.766196 3408300 |- Market: Spot
+2023-03-29 19:10:54.766250 3408300 |- Account: Sandbox
+2023-03-29 19:10:54.766451 3408300 |- Action: buy
+2023-03-29 19:10:54.766643 3408300 |- Asset: ETHUSDT
+2023-03-29 19:10:54.766812 3408300 |- USD: 1%
+2023-03-29 19:10:54.766947 3408300 |- RemapSymbol: Yes
+2023-03-29 19:10:54.767071 3408300 |- Comment4: PriceusedinlimitordersaswellasDSR
+2023-03-29 19:10:54.767189 3408300 |- Price: 0.00001059
+2023-03-29 19:10:54.767307 3408300 |- Comment2: DSRrequiredelementsinadditiontoabove
+2023-03-29 19:10:54.767426 3408300 |- Time: 2022-10-14T06:22:00Z
+2023-03-29 19:10:54.767554 3408300 |- Recipe: #Momentum#MACD#BBands#DCA
+2023-03-29 19:10:54.767656 3408300 |- AvgProfit: 1.1534158404637536
+2023-03-29 19:10:54.767749 3408300 |- LProfit: 1.500237191650844
+2023-03-29 19:10:54.767839 3408300 |- TCycles: 4
+2023-03-29 19:10:54.767930 3408300 |- CBuys: 2
+2023-03-29 19:10:54.768023 3408300 |- MBCycle: 16
+2023-03-29 19:10:54.768112 3408300 |- TBuys: 31
+2023-03-29 19:10:54.768202 3408300 |- Link: https://www.tradingview.com/chart/mPaXGZSU/
+2023-03-29 19:10:54.768296 3408300 |- OrderType: market
+2023-03-29 19:10:54.875257 3408300 DSR failed with: Duplicate order
+2023-03-29 19:10:54.875400 3408300 Processing Completed: 0:00:00.110808 seconds
+```
+
+Here there is an problem, but not an error or program crash. This example highlights the importance of checking ALL your logs. Below is a successful log entry for kucoin using the DSR,
+
+```LOG
+/home/JackrabbitRelay2/Base/PlaceOrder.dsr < /home/JackrabbitRelay2/Testing/msgDSR
+2023-03-29 19:14:56.697854 3408538 PlaceOrder DSR 0.0.0.1.45
+2023-03-29 19:14:56.698002 3408538 Order parsed
+2023-03-29 19:14:56.698059 3408538 |- Comment1: Relayrequiredelements
+2023-03-29 19:14:56.698105 3408538 |- Exchange: dsr
+2023-03-29 19:14:56.698147 3408538 |- Market: Spot
+2023-03-29 19:14:56.698186 3408538 |- Account: Sandbox
+2023-03-29 19:14:56.698224 3408538 |- Action: buy
+2023-03-29 19:14:56.698264 3408538 |- Asset: ETHUSDT
+2023-03-29 19:14:56.698312 3408538 |- USD: 1%
+2023-03-29 19:14:56.698361 3408538 |- RemapSymbol: Yes
+2023-03-29 19:14:56.698402 3408538 |- Comment4: PriceusedinlimitordersaswellasDSR
+2023-03-29 19:14:56.698444 3408538 |- Price: 0.00001075
+2023-03-29 19:14:56.698485 3408538 |- Comment2: DSRrequiredelementsinadditiontoabove
+2023-03-29 19:14:56.698525 3408538 |- Time: 2022-10-14T06:22:00Z
+2023-03-29 19:14:56.698571 3408538 |- Recipe: #Momentum#MACD#BBands#DCA
+2023-03-29 19:14:56.698627 3408538 |- AvgProfit: 1.1534158404637536
+2023-03-29 19:14:56.698669 3408538 |- LProfit: 1.500237191650844
+2023-03-29 19:14:56.698709 3408538 |- TCycles: 4
+2023-03-29 19:14:56.698822 3408538 |- CBuys: 3
+2023-03-29 19:14:56.698866 3408538 |- MBCycle: 16
+2023-03-29 19:14:56.698905 3408538 |- TBuys: 38
+2023-03-29 19:14:56.698944 3408538 |- Link: https://www.tradingview.com/chart/mPaXGZSU/
+2023-03-29 19:14:56.698984 3408538 |- OrderType: market
+2023-03-29 19:14:56.801423 3408538 Dispatching to kucoin/Sandbox
+2023-03-29 19:15:10.339188 3408538 Processing Completed: 0:00:13.641615 seconds
+```
+
+The actual payload will be listed in the `kucoin.log` file as well as the results from the PlaceOrder kucoin program. Those details are outlined in the [log files](https://github.com/rapmd73/JackrabbitRelay/wiki/Logs).
 
 ## Next steps
 
