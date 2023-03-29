@@ -102,11 +102,15 @@
 </details>
 
 ***
+
 <details open><summary>Testing-TradingView-connection</summary><br>
 
 [Testing TradingView connection](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#testing-tradingview-connection)<br>
 [Testing method](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#testing-method)<br>
 [Setup](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#setup)<br>
+[DSR Testing](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#dsr-testing)<br>
+[Next Steps](https://github.com/rapmd73/JackrabbitRelay/wiki/Testing-TradingView-connection#next-steps)<br>
+
 </details>
 
 ***
