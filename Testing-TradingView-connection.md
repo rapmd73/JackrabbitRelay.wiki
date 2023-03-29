@@ -110,10 +110,24 @@ Now for the order payload,
   "CBuys":"{{plot_3}}",
   "MBCycle":"{{plot_4}}",
   "TBuys":"{{plot_5}}",
-  "PSize":"1%",
   "Link":"https://www.tradingview.com/chart/lMQAJ6YU",
   "Identity":"YourIdentity"
 }
 ```
+
+## Force feeding payloads
+
+Things go wrog once in a while, and subsequently, forced testing is required. This section details how to complete such testing. The first step in forced testing us saving a payload in pure text to a file. It can be anywhere, but I recomend a directory inder the `/home` directory,
+
+```BASH
+mkdir /home/Testing
+cd /home/Testing
+```
+
+Now using **mcedit**, **nano**, or some other **PLAIN TEXT EDITOR**, save your payload to a file, ie, ***testmsg*** or ***dsrmsg***.
+
+Lets start with the tester.
+
+## Next steps
 
 After you have done all the tests and checks, the next steps will be [setting up live tading](https://github.com/rapmd73/JackrabbitRelay/wiki/Step-by-step-guide-to-live-trading-with-TradingView).
