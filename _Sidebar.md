@@ -45,7 +45,7 @@
 [Location and file names](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#location-and-file-names)<br>
 [File contents](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#file-contents)<br>
 [Order types](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#order-types)<br>
-[Examples](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#examples)<br>
+[Examples for the CCXT framework](https://github.com/rapmd73/JackrabbitRelay/wiki/Configuration#examples-for-the-ccxt-framework)<br>
 </details>
 
 ***
