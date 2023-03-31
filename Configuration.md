@@ -11,7 +11,7 @@ named something like `ftxus.cfg`. This file would be the configuration for the F
 
 In general, exchange/broker names follow this convention:
 
-The name of each file is `[exchangename].cfg` where `[exchangename]` is the lowercase representation of your exchange. See the [Exchanges](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers).
+The name of each file is `[exchangename].cfg` where `[exchangename]` is the lowercase representation of your exchange/broker. In this context, an exchange and a broker are one in the same, even though there are distinct differences in methodolog of functionality. See the [Exchanges](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers).
 
 ### File contents
 
@@ -20,6 +20,8 @@ The Jackrabbit Relay configuration files contain JSON-based text. Here is an sim
 ```json
 { "Framework":"ccxt","Account":"MAIN","Market":"Spot","API":"YourAPI","SECRET":"YourSecret","RateLimit":"200","MaxAssets":"7" }
 ```
+
+**IMPORTANT**: Because a(n) exchange/broker may support multiple accounts, or subaccounts, each configuration ***MUST*** be on a sinle line within the configuration file.
 
 A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon your needs. Here is a complete list of all of the configuration items available:
 
@@ -55,7 +57,7 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `LimitTaker` | Limit order. You pay taker fee, This is a fill or kill order |
 | `LimitMaker` | Limit order. You pay maker fee. |
 
-### Examples
+### Examples for the CCXT framework
 
 Note: KuCoin *requires* a passphrase as well. It is case sensitive and must be
 *EXACTLY* as you gave it to KuCoin (`/home/JackrabbitRelay2/Config/kucoin.cfg`). Here is an example:
