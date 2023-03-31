@@ -57,7 +57,7 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `LimitTaker` | Limit order. You pay taker fee, This is a fill or kill order |
 | `LimitMaker` | Limit order. You pay maker fee. |
 
-### Examples for the CCXT framework
+## Examples for the CCXT framework
 
 Note: KuCoin *requires* a passphrase as well. It is case sensitive and must be
 *EXACTLY* as you gave it to KuCoin (`/home/JackrabbitRelay2/Config/kucoin.cfg`). Here is an example:
@@ -75,7 +75,7 @@ Jackrabbit Relay supports multiple API keys per exchange (sub)account. This is a
 
 The above means the your MAIN account has two API/SECRET combinations that Relay will rotate between. You can have as many (sub)account API/SECRETs as your exchange will allow. Jackrabbit Relay automatically supports and uses API rotation where allowed.
 
-### Examples for the OANDA framework
+## Examples for the OANDA framework
 
 The OANDA brokerage is unique in that the bearer-token or API must be recreated with each new subaccount you add to your broker's account list. Also, there is **NO** secret key with OANDA. The API applies to **ALL** (sub)accounts. Please pay particular attention to your **AccountID** as it will be diffent for each (sub)account.
 
