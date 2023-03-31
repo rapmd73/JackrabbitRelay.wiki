@@ -104,3 +104,5 @@ The OANDA brokerage is unique in that the bearer-token or API must be recreated 
 # Long positions
 { "Framework":"oanda","RateLimit":"20","Account":"Cheesecake","AccountID":"001-001-123456789-002","API":"Bearer-Token","Webhook":"http://127.0.0.1:7890" }
 ```
+
+Please be aware the **20** milliseconds is the *lowest* ratelimit you can use without getting your orders throttled. The webhook **MUST** match *YOUR* system setup.
