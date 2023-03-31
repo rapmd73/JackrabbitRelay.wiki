@@ -39,7 +39,7 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `OrderTypeOverride` | This overrides the specified order type and applies to **ALL** orders on this account. |
 | `Reduction` | The amount to reduce your position to all your exchange to close it.<br>This is a percentage. Do NOT put a percent (%) sign. Use this ONLY if you receive errors closing a position. Finding the amount of the reduction is strictly *trial and error*. |
 | `Spread` | This evaluate the difference between the bid and ask prices. Trades are only places if the spread is *under this value* |
-| `Sandbox` | Any value accepted as its presence activates an exchange's/broker's testnet or sandbox mode. Demo accounts (like those provided by OANDA) will most likely **NOT** need this. |
+| `Sandbox` | Any value accepted as its presence activates an exchange's/broker's testnet or sandbox mode or demo account. |
 | `OverridePCTtable` | Overrides the PCT table and forces a balance percentage based upon the immediate current balance of the account for all orders on this exchange. |
 | `RemapSymbol` | For use with the TradingView `{{ticker}}` macro. All orders for this account are remapped. |
 | `CloseOnSell` | For use with the TradingView, particulatly strategies. Closes the enire position of a `sell` action. |
@@ -74,3 +74,24 @@ Jackrabbit Relay supports multiple API keys per exchange (sub)account. This is a
 ```
 
 The above means the your MAIN account has two API/SECRET combinations that Relay will rotate between. You can have as many (sub)account API/SECRETs as your exchange will allow. Jackrabbit Relay automatically supports and uses API rotation where allowed.
+
+### Examples for the OANDA framework
+
+The OANDA brokerage is unique in that the bearer-token or API must be recreated with each new subaccount you add to your broker's account list. Also, there is **NO** secret key with OANDA. The API applies to **ALL** (sub)accounts. Please pay particular attention to your **AccountID** as it will be diffent for each (sub)account.
+
+```JSON
+# Short positions - Aggressive                                                                                                        { "Framework":"oanda","RateLimit":"20","Sandbox":"Yes","Account":"LemonMeringue","AccountID":"001-001-1234567489-001","API":"Bearer-Token","Webhook":"http://127.0.0.1:7890" }                                           
+
+# Long positions - Aggressive                                                                                                         { "Framework":"oanda","RateLimit":"20","Sandbox":"Yes","Account":"StrawberryDelight","AccountID":"001-001-123456789-002","API":"Bearer-Token","Webhook":"http://127.0.0.1:7890" }                                       
+
+# Short positions - Defensive                                                                                                         { "Framework":"oanda","RateLimit":"20","Sandbox":"Yes","Account":"FrenchVanilla","AccountID":"001-001-123456789-003","API":"Bearer-Token","Webhook":"http://127.0.0.1:7890" }                                           
+
+# Long positions - Defensive                                                                                                          { "Framework":"oanda","RateLimit":"20","Sandbox":"Yes","Account":"BlueberryCobbler","AccountID":"001-001-123456789-004","API":"Bearer-Token","Webhook":"http://127.0.0.1:7890" }
+
+# OANDA live account
+
+# Short positions
+{ "Framework":"oanda","RateLimit":"20","Account":"CherryBlossom","AccountID":"001-001-123456789-001","API":"Bearer-Token","Webhook":"http://127.0.0.1:7890" }
+
+# Long positions                                                                                                                      { "Framework":"oanda","RateLimit":"20","Account":"Cheesecake","AccountID":"001-001-123456789-002","API":"Bearer-Token","Webhook":"http://127.0.0.1:7890" }
+```
