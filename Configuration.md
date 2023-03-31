@@ -77,6 +77,8 @@ The above means the your MAIN account has two API/SECRET combinations that Relay
 
 ## Examples for the OANDA framework
 
+Please be sure to watch this [brief overview of OANDA](https://youtu.be/cwDn4lr-VmA).
+
 The OANDA brokerage is unique in that the bearer-token or API must be recreated with each new subaccount you add to your broker's account list. Also, there is **NO** secret key with OANDA. The API applies to **ALL** (sub)accounts. Please pay particular attention to your **AccountID** as it will be diffent for each (sub)account.
 
 ```JSON
