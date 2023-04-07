@@ -1,5 +1,7 @@
 [RAPMD Crypto: Automated algorithmic trading done right](https://rapmd.net)
 
+[JSON Validator](https://rapmd.net/Validator.shtml)
+
 <details open><summary>Introduction</summary><br>
 
 [Jackrabbit Relay](https://github.com/rapmd73/JackrabbitRelay/wiki#jackrabbit-relay)<br>
