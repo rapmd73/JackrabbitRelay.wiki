@@ -6,6 +6,9 @@ The guide outlines the steps and configurations required to perform the test and
 
 This guide is an essential resource for anyone who is new to using TradingView and Jackrabbit Relay and wants to ensure that their connection is working correctly. After testing your connection, the guide also provides a link to a step-by-step guide for setting up live trading.
 
+Please be sure to utilize the [JSON Validator](https://rapmd.net/Validator.shtml) to fully verify your order payloads. Note that there is a copy button that will copy the order payload, in compact form, to your clipboard. This is suitable for TradingView alert messages.
+
+
 ## Testing method
 
 ### Tester virtual exchange
