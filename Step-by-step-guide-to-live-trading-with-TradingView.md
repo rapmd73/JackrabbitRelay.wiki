@@ -80,9 +80,10 @@ First, the action needs to become a TradingView macro, **{{stratgy.order.action}
 The second difference specifically deal with how Relay closes a position from a strategy. The ONLY options for a strategy is buy or sell. Because of not actually being able to send a direct **Close** action, you wil need to use the fllowing element in either your exchange config or your order,
 
 ```json
+  "Action":"{{strategy.order.action}}",
   "CloseOnSell":"Yes",
 ```
 
-This explicitly tells Relay to **Close** the position when TradingView sends a **Sell** action.
+This explicitly tells Relay to **Close** the position when TradingView sends a **Sell** action as well as sending the proper action your script requires.
 
 Thats really it. At this point, you have the knowledge to begin (hopefully) making *real* money trading.
