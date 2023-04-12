@@ -4,6 +4,8 @@ This wis a step by step demonstration of setting up TradingView with Jackrabbit 
 
 For the purposes of this example, I will be using Jackrabbit TV, a carefully crafted trading paradigm for TradingView that is accemulation based. I will specifically be using a recipe (combination) of [MACD, Bollinger Bands, and AROON, coupled with DCA](https://rapmd.net/cgi-bin/TradesList?binance.Sandbox.LTCUSDT.MACD.BBands.AROON.DCA) as the driving algorithm for buys and sells. I chose this particular recipe because it represents a nice balance between defensiveness and aggressiveness.
 
+Plase be aware that these examples use [TradingView macros](https://www.tradingview.com/support/solutions/43000531021-how-to-use-a-variable-value-in-alert/). Please take note and time to familarize yourself with these macros as they are very useful in Pine Script deployment and profitability.
+
 ## The walk through
 
 The use of the DSR is ONLY for TradingView. You must have a symbol map file as outlined by the installation video.
