@@ -187,7 +187,7 @@ cd /home/GitHub/JackrabbitRelay
 
 For Jackrabbit Relay to auto start after a reboot, the following line
 needs to be added to your crontab. BE SURE TO CHANGE THE 12345 TO THE
-PORT YOU WANT.
+PORT YOU WANT. **It is absolutely critical that you are root user or run crontab with sudo privileges. Relay must be in the crontab root level to work correctly**.
 
 ```crontab
 @reboot ( /home/JackrabbitRelay2/StartJackrabbit 12345 & ) > /dev/null 2>&1
