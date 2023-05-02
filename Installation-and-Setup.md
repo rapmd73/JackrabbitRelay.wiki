@@ -193,7 +193,7 @@ PORT YOU WANT. **It is absolutely critical that you are root user or run crontab
 @reboot ( /home/JackrabbitRelay2/StartJackrabbit 12345 & ) > /dev/null 2>&1
 ```
 
-If you are running Version 1, be sure to disable or remove thew Version 1 startup from youe crobtab when you upgrade to Version 2.
+If you are running Version 1, be sure to disable or remove the Version 1 startup from youe crobtab when you upgrade to Version 2.
 
 ## Manual startup
 
