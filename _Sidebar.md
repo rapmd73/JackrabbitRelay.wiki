@@ -84,6 +84,7 @@
 [Phemex](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#phemex)<br>
 [ByBit](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#bybit)<br>
 [Python 3.10](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#python-310)<br>
+[Kucoin Futures/TradingView](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues#kucoin-futurestradingview)<br>
 </details>
 
 ***
