@@ -152,3 +152,8 @@ Please follow this link for upgrading Python 3.10 to Python 3.11
 
 [Upgrading Python 3.10 to Python 3.11](https://ubuntuhandbook.org/index.php/2022/10/python-3-11-released-how-install-ubuntu/amp/)
 
+## Kucoin Futures/TradingView
+
+Please be aware that Kucoin Futures pair are NOT listed on TradingView charts, but there is a workaround. You can use Binance charts on pairs that cross match between both exchanges. There are time differences in price action, but they can be easily analyzed and compensated for, especially with Jackrabbit TV or another pure accumulation approach. 
+
+I have personally used this technique with considerable amount of success. Be sure to take your time in analyzing the slippage differences between the two exchanges. Careful testing is required to get the difference correct and Kucoin does not yet have a testnet for its futures market.
