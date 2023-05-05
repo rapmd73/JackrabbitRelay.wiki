@@ -18,6 +18,14 @@ Finally, Jackrabbit Relay is written in such a way that new brokers and exchange
 
 Support is provided through the [issues](https://github.com/rapmd73/JackrabbitRelay/issues) section of this repository or through the [Jackrabbit support server](https://discord.gg/puZCEDDJdn) on Discord.
 
+## Special Notice
+
+[Sponsoring](https://github.com/sponsors/rapmd73) Jackrabbit Relay now unlocks access to a **private** repository. Currently, it has a large number of charts and information on the OANDA grid bot, including code updates on a daily bases. ALL GitHub teirs unlock this repository (even the $5 one). The is separate from patreon (Jackrabbit TV) and is **NOT** required. It provides analytical data on the forex markets currently, but will be expanded over time to other markets. This is **ONLY** available by becoming a [GitHub Sponsor](https://github.com/sponsors/rapmd73).
+
+This video demonstrates what's in the private repository,
+
+[#EURUSD | Real profits/market analysis (2023.02.11)](https://youtu.be/wkVHMDkIKQQ)
+
 ## Risks
 
 Automated algorithmic trading carries inherent risks, and it's important to be aware of these risks to make informed trading decisions. There are several types of risks to consider, including market risk, liquidity risk, and operational risk. Market risk refers to the possibility of losses due to changes in the market, and can be managed through diversification and setting stop loss orders. Liquidity risk is the risk of not being able to execute trades due to low market liquidity, and can be mitigated by choosing liquid markets and maintaining adequate account balances. Operational risk relates to the potential for technical glitches or failures, and can be minimized through proper system design and testing.
@@ -68,14 +76,6 @@ Past performance is not indicative of future results. Investments involve
 substantial risk. Any past  results provided are intended as examples
 only and are in no way a reflection of what an individual  could have
 made or lost in the same situation.
-
-## Special Notice
-
-[Sponsoring](https://github.com/sponsors/rapmd73) Jackrabbit Relay now unlocks access to a **private** repository. Currently, it has a large number of charts and information on the OANDA grid bot, including code updates on a daily bases. ALL GitHub teirs unlock this repository (even the $5 one). The is separate from patreon (Jackrabbit TV) and is **NOT** required. It provides analytical data on the forex markets currently, but will be expanded over time to other markets. This is **ONLY** available by becoming a [GitHub Sponsor](https://github.com/sponsors/rapmd73).
-
-This video demonstrates what's in the private repository,
-
-[#EURUSD | Real profits/market analysis (2023.02.11)](https://youtu.be/wkVHMDkIKQQ)
 
 ## Notes
 
