@@ -30,9 +30,9 @@ The exclusive access to this repository is ONLY available by becoming a [sponsor
 
 This video demonstrates what's in the private repository,
 
-*A free version ***IS*** provided in this repository as a demonstration of what the bot is capable of. it should only be used with ***DEMO*** accounts.*
-
 [#EURUSD | Real profits/market analysis (2023.02.11)](https://youtu.be/wkVHMDkIKQQ)
+
+*A free version ***IS*** provided in this repository as a demonstration of what the bot is capable of. it should only be used with ***DEMO*** accounts.*
 
 ## Risks
 
