@@ -20,9 +20,6 @@ Support is provided through the [issues](https://github.com/rapmd73/JackrabbitRe
 
 ## Special Notice
 
- Jackrabbit Relay now unlocks access to a **private** repository. Currently, it has a large number of charts and information on the OANDA grid bot, including code updates on a daily bases. ALL GitHub teirs unlock this repository (even the $5 one). The is separate from patreon (Jackrabbit TV) and is **NOT** required. It provides analytical data on the forex markets currently, but will be expanded over time to other markets. This is **ONLY** available by becoming a .
-
-
 [Sponsoring](https://github.com/sponsors/rapmd73) Jackrabbit Relay is an opportunity you don't want to miss. By becoming a [sponsor](https://github.com/sponsors/rapmd73), you will unlock exclusive access to a private repository, which currently contains an extensive array of charts and information on the OANDA grid bot. Moreover, the repository is updated daily with the latest code updates, giving you the most up-to-date information and insights on the market.
 
 What's more, this repository is available to all GitHub tiers, including the $5 one. So, whether you are a seasoned trader or just starting, you can benefit from the valuable information contained within. The repository is entirely separate from Jackrabbit TV's Patreon, and it is not required to become a Jackrabbit TV patron to access it.
@@ -31,17 +28,9 @@ Currently, the repository provides analytical data on the forex markets, but the
 
 The exclusive access to this repository is ONLY available by becoming a [sponsor](https://github.com/sponsors/rapmd73). Don't miss this opportunity to gain valuable insights and stay ahead of the curve in the fast-paced world of trading. Join Jackrabbit Relay's community of sponsors today and take your trading game to the next level.
 
-
-
-
-
-
-
-
-
-
-
 This video demonstrates what's in the private repository,
+
+*A free version ***IS*** provided in this repository as a demonstration of what the bot is capable of. it should only be used with ***DEMO*** accounts.*
 
 [#EURUSD | Real profits/market analysis (2023.02.11)](https://youtu.be/wkVHMDkIKQQ)
 
