@@ -48,9 +48,8 @@ Here is a list of what's finishd (and working), what currently being worked on (
    1. Trader Workstation (TWS)
    1. Saxo Bank
    1. IG Labs (IG)
+   1. LiteForex
+   1. XMarkets
+   1. 24Option
    1. TD Ameritrade (questionable, bought out by Schwab, API may go away)
 1. Add FIX protocol
-   1. Add FIX compliant brokers (Not in any order)
-      1. Forex (Gain Capital)
-      1. IC Markets
-      1. (Added as requested)
