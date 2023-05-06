@@ -24,7 +24,7 @@ Support is provided through the [issues](https://github.com/rapmd73/JackrabbitRe
 
 What's more, this repository is available to all GitHub tiers, including the $5 one. So, whether you are a seasoned trader or just starting, you can benefit from the valuable information contained within. The repository is entirely separate from Jackrabbit TV's Patreon, and it is not required to become a Jackrabbit TV patron to access it.
 
-Currently, the repository provides analytical data on the forex markets, but the team behind Jackrabbit Relay has ambitious plans to expand to other markets over time. This means that by investing in Jackrabbit Relay now, you are not only getting access to valuable information on the forex markets but also positioning yourself to benefit from future market insights across multiple markets.
+Currently, the repository provides analytical data on the forex markets, but I have ambitious plans to expand to other markets over time. This means that by investing in Jackrabbit Relay now, you are not only getting access to valuable information on the forex markets but also positioning yourself to benefit from future market insights across multiple markets.
 
 The exclusive access to this repository is ONLY available by becoming a [sponsor](https://github.com/sponsors/rapmd73). Don't miss this opportunity to gain valuable insights and stay ahead of the curve in the fast-paced world of trading. Join Jackrabbit Relay's community of sponsors today and take your trading game to the next level.
 
