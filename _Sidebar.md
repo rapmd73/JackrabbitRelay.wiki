@@ -1,5 +1,7 @@
 [RAPMD Crypto: Automated algorithmic trading done right](https://rapmd.net)
 
+[Jackrabbit support server](https://discord.gg/puZCEDDJdn)
+
 [JSON Validator](https://rapmd.net/Validator.shtml)
 
 <details open><summary>Introduction</summary><br>
