@@ -4,9 +4,9 @@ Here is a list of what's finishd (and working), what currently being worked on (
 
 ## In Progress
 
-1. Testing and bug fixing
+1. Conditional orders: undergoing prototype testing
+1. Testing and bug fixing: the plight of bugs... seems never-ending
 1. Spot margin markets
-1. Conditional orders
 
 ## Finished
 
