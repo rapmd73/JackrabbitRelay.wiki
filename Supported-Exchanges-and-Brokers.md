@@ -44,7 +44,7 @@ Market type should be used on every exchange appropriate to the MarketType colum
 Not all market types support trading. Some market types are for exchange usage only. Please consult your exchange API documentation for proper trading market types. The exchange/config ID column is the references used as the configuration file name, for example, the Binance futures market configuration file is `binanceusdm.cfg`.
 
 | Exchange | TestNet | Order types | Market type | API | SECRET | UserID | UserLogin | Passphrase | 2Factor | PrivateKey | LoginWallet | Token |
-|:--|:--|:--|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|:--|:-:|:--|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | ace                  | - | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | alpaca               | Y | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | ascendex             | Y | Limit<br>Market  | spot<br>swap<br>future<br>margin | Y | Y | - | - | - | - | - | - | - |
