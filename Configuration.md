@@ -44,9 +44,12 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `RemapSymbol` | For use with the TradingView `{{ticker}}` macro. All orders for this account are remapped. |
 | `CloseOnSell` | For use with the TradingView, particulatly strategies. Closes the enire position of a `sell` action. |
 | `Orphan` | Any value accepted as its presence tells Jackrabbit Relay to use `Oliver Twist` to manage and track limit orders. This applies to **ALL** limit orders on this account. |
+| `Conditional` | Designates all order on this account are conditional. Any value is accepted as its presence is all that matters. |
+| `ConditionalOneShot` | conditional orders are allowed oly *ONE* position. Subsequent purchases are ignored. This applies to all trading on this (sub)account. |
 | `NoLedger` | For exchanges that produce known errors (ByBit) when trying to write ledger entries, this disables the ledger section. |
 | `Webhook` | Many functions backfeed into Jackrabbit Relay for efficiency. This is usually the local host (127.0.0.1)and the port Jackrabbit Relay is running on. |
 | `Identity` | This is this account's [identity](https://github.com/rapmd73/JackrabbitRelay/wiki/Identity) string. This **MUST** be the same for all accounts of the **same name**. It is optional and *WILL* override the main identity string in `Identity.cfg`. If you use an [account identity](https://github.com/rapmd73/JackrabbitRelay/wiki/Identity), be sure to use in in your order payload as well for that account reference. |
+| `Diagnostics` | Turnd on diagnostics for logging. Jackrabbit Relay will become a chattering magpie and log files will grow *dramaticaly*. |
 
 ### Order types
 
@@ -54,8 +57,8 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | :--- | :--- |
 | `Market` | Market order. You will pay taker fees |
 | `Limit` | Limit order. Exchange decides what you pay (maker/taker). Unlike market orders, limit order have a high rate of failure. |
-| `LimitTaker` | Limit order. You pay taker fee, This is a fill or kill order |
-| `LimitMaker` | Limit order. You pay maker fee. |
+| `LimitTaker` | Limit order. You pay taker fee, This is a fill or kill order, usful only on some crypto exchanges. |
+| `LimitMaker` | Limit order. You pay maker fee. Mat or may not be respected by a given exchange. Some exchanges only allow 25% of your orders to be maker orders. |
 
 ## Examples for the CCXT framework
 
