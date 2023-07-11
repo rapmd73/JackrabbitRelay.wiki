@@ -66,6 +66,22 @@
 
 ***
 
+<details open><summary>Conditional Orders</summary><br>
+
+[JackrabbitRelay Order Payloads](https://github.com/rapmd73/JackrabbitRelay/wiki/Conditional-Orders)<br>
+[Payload Synopsis](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#payload-synopsis)<br>
+[Order Types](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#order-types)<br>
+[Actions](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#actions)<br>
+[Examples](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#examples)<br>
+</details>
+
+
+
+
+
+
+***
+
 <details open><summary>Supported-Exchanges-and-Brokers</summary><br>
 
 [Supported Exchanges/Brokers](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers#supported-exchanges/brokers)<br>
