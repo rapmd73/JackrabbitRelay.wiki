@@ -69,16 +69,10 @@
 <details open><summary>Conditional Orders</summary><br>
 
 [JackrabbitRelay Order Payloads](https://github.com/rapmd73/JackrabbitRelay/wiki/Conditional-Orders)<br>
-[Payload Synopsis](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#payload-synopsis)<br>
-[Order Types](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#order-types)<br>
-[Actions](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#actions)<br>
-[Examples](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders#examples)<br>
+[Payload Synopsis](https://github.com/rapmd73/JackrabbitRelay/wiki/Conditional-Orders#conditional-payload-synopsis)<br>
+[Cryptocurency Examples](https://github.com/rapmd73/JackrabbitRelay/wiki/Conditional-Orders#example-for-a-cryprocurreny-exchange)<br>
+[Forex Examples](https://github.com/rapmd73/JackrabbitRelay/wiki/Conditional-Orders#example-for-oanda)<br>
 </details>
-
-
-
-
-
 
 ***
 
