@@ -1,9 +1,15 @@
 # Supported Exchanges/Brokers
 
+## Special Considerations
+
+Exchanges that do not have a TestNet should be considwered higher risk. These exchanges function only on *real* money with no way to validate your trading approach safely. Please use extreme care.
+
+Exchanges that do **NOT** have a public API **WIL** have IP filtering and are all but guarenteed to have some from of KYC (know your customer) verification. Even with a public API, many exchanges use IP filtering.
+
 ## Forex Brokers
 ### Confirmed working brokers
 
-   1. oanda (via demo account)
+   1. oanda (via demo and live account)
 
 ## Cryptocurrency Exchanges
 ### Confirmed working exchanges
@@ -35,7 +41,7 @@ BitMart requires an **UserID**:
 
 The column name **IS** the Jackrabbit Relay configuration element reference and it is **CASE SENSITIVE**. Be aware that this table scrolls left/right.
 
-Market type should be used on every exchange appropriate to the MarketType column and the market you are trading. For example for  market that supports futures:
+Market type should be used on every exchange appropriate to the MarketType column and the market you are trading. For example for market that supports futures:
 
 ```json
 "MarketType":"future",
