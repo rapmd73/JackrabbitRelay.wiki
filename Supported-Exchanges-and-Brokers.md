@@ -2,7 +2,7 @@
 
 ## Special Considerations
 
-Exchanges that do not have a TestNet should be considwered higher risk. These exchanges function only on *real* money with no way to validate your trading approach safely. Please use extreme care.
+Exchanges that do not have a TestNet should be considered higher risk. These exchanges function only on *real* money with no way to validate your trading approach safely. Please use extreme care.
 
 Exchanges that do **NOT** have a public API **WIL** have IP filtering and are all but guarenteed to have some from of KYC (know your customer) verification. Even with a public API, many exchanges use IP filtering.
 
