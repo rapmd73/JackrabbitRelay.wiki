@@ -12,7 +12,7 @@
 [Disclaimer](https://github.com/rapmd73/JackrabbitRelay/wiki#disclaimer)<br>
 [Notes](https://github.com/rapmd73/JackrabbitRelay/wiki#notes)<br>
 [Video](https://github.com/rapmd73/JackrabbitRelay/wiki#video)<br>
-[Supported Exchanges/Brokers](https://github.com/rapmd73/JackrabbitRelay/wiki#supported-exchanges/brokers)<br>
+[Supported Exchanges/Brokers](https://github.com/rapmd73/JackrabbitRelay/wiki#supported-exchangesbrokers)<br>
 [Security and firewall](https://github.com/rapmd73/JackrabbitRelay/wiki#security-and-firewall)<br>
 [Installation](https://github.com/rapmd73/JackrabbitRelay/wiki#installation)<br>
 [Updating](https://github.com/rapmd73/JackrabbitRelay/wiki#updating)<br>
