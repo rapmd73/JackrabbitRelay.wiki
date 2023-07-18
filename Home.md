@@ -18,6 +18,10 @@ Finally, Jackrabbit Relay is written in such a way that new brokers and exchange
 
 Support is provided through the [issues](https://github.com/rapmd73/JackrabbitRelay/issues) section of this repository or through the [Jackrabbit support server](https://discord.gg/puZCEDDJdn) on Discord.
 
+## Warning
+
+Do *NOT** use any Virtual Private Network (VPN) software when connecting to a broker or exchange. A vast majority of these services use IP filtering as a part of their KYC and customer identifications services. As tempting as it is to do so, especially if you are a United States citizen, ***just don't do it***. If you are caught, and you eventually will be, ***You will loose all of your invested money*** and you will have no legal recourse as you ***deliberately*** *violated the broker/exchange terms of service and United States law*.
+
 ## Special Notice
 
 [Sponsoring](https://github.com/sponsors/rapmd73) Jackrabbit Relay is an opportunity you don't want to miss. By becoming a [sponsor](https://github.com/sponsors/rapmd73), you will unlock exclusive access to a private repository, which currently contains an extensive array of charts and information on the OANDA grid bot. Moreover, the repository is updated daily with the latest code updates, giving you the most up-to-date information and insights on the market.
