@@ -20,7 +20,7 @@ Support is provided through the [issues](https://github.com/rapmd73/JackrabbitRe
 
 ## Warning
 
-Do **NOT**, under any circumstances, use any Virtual Private Network (VPN) software when connecting to a broker or exchange. A vast majority of these services use IP filtering as a part of their KYC and customer identifications services. As tempting as it is to do so, especially if you are a United States citizen, ***just don't do it***. If you are caught, and you eventually will be, ***You will loose all of your invested money*** and you will have no legal recourse as you ***deliberately*** *violated the broker/exchange terms of service and United States law*.
+Do **NOT**, under any circumstances, use any Virtual Private Network (VPN) software when connecting to a broker or exchange. A vast majority of these services use IP filtering as a part of their Know Your Customer (KYC) and customer identifications services. As tempting as it is to do so, especially if you are a United States citizen, ***just don't do it***. If you are caught, and you eventually will be, ***You will loose all of your invested money*** and you will have no legal recourse as you ***deliberately*** *violated the broker/exchange terms of service and any applicacable jurisdictional (United States, for example) law*.
 
 ## Special Notice
 
