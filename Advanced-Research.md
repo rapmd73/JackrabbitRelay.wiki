@@ -73,7 +73,7 @@ Date/Time                   Units      StopLoss         Price       TProfit     
 2023-06-27 07:04:00          1000       1.09182       1.09382       1.09432     2023-06-27 08:04:00 TP       1.09439 ->       0.57000     50003.52000          1:00:00
 ```
 
-1. For the BTC/USDT pair from Kucoin, a $1000 buget with a $20 position, earned $7.03 with 51 winning trades and 9 loosing trades, using a 1% take profit with a 4% stop loss on the 1 hour timeframe. Here is a partial view of the 4 minute analysis:
+2. For the BTC/USDT pair from Kucoin, a $1000 buget with a $20 position, earned $7.03 with 51 winning trades and 9 loosing trades, using a 1% take profit with a 4% stop loss on the 1 hour timeframe. Here is a partial view of the 4 minute analysis:
 
 ```TXT
 ---> BTC/USDT
