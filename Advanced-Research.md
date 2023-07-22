@@ -75,3 +75,24 @@ Date/Time                   Units      StopLoss         Price       TProfit     
 
 1. For the BTC/USDT pair from Kucoin, a $1000 buget with a $20 position, earned $7.03 with 51 winning trades and 9 loosing trades, using a 1% take profit with a 4% stop loss on the 1 hour timeframe. Here is a partial view of the 4 minute analysis:
 
+```TXT
+---> BTC/USDT
+Balance:                    1000.00000000
+Percent per trade:            2
+Timeframe:                  1h 
+Duration:                   62 days, 11:00:00
+Take Profit:                  1%
+Stoploss:                     4%
+Reward-to-risk ratio (R:R): 0.25
+Win-to-loss ratio (W:L):    5.67
+
+TP - Take profit. SL - Stop loss.
+
+                                 Asset Buy                                                                            Asset Sell                                      
+Date/Time                  Amount      StopLoss         Price       TProfit     Date/Time                    Trigger ->           P/L         Balance     Holding Time
+---------------------------------------------------------------------------     --------------------------------------------------------------------------------------
+2023-05-15 04:00:00    0.00073293 26196.19200000 27287.70000000 27560.57700000     2023-05-15 16:00:00 TP 27576.70000000 ->    0.21181705   1000.21181705         12:00:00
+2023-05-15 17:00:00    0.00072715 26409.88800000 27510.30000000 27785.40300000     2023-05-18 17:00:00 SL 26366.60000000 ->    0.83164651    999.38017053  3 days, 0:00:00
+2023-05-18 18:00:00    0.00075085 25555.20000000 26620.00000000 26886.20000000     2023-05-18 21:00:00 TP 27067.50000000 ->    0.33600498    999.71617551          3:00:00
+2023-05-18 22:00:00    0.00074348 25817.08800000 26892.80000000 27161.72800000     2023-05-19 15:00:00 TP 27172.80000000 ->    0.20817507    999.92435058         17:00:00
+```
