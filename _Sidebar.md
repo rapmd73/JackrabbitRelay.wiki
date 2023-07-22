@@ -4,6 +4,8 @@
 
 [JSON Validator](https://rapmd.net/Validator.shtml)
 
+[Advanced Research](https://github.com/rapmd73/JackrabbitRelay/wiki/Advanced-Research)
+
 <details open><summary>Introduction</summary><br>
 
 [Jackrabbit Relay](https://github.com/rapmd73/JackrabbitRelay/wiki#jackrabbit-relay)<br>
