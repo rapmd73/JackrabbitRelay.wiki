@@ -43,3 +43,10 @@ As you embark on this data-driven journey with us, we invite you to explore the 
 Access to this research is automatic by [sponsoring](https://github.com/sponsors/rapmd73) this repository.
 
 We are committed to enhancing the value of our platform for all users, and by sponsoring the Jackrabbit Relay repository, traders gain unparalleled access to cutting-edge research materials, refined strategies, and unique trading insights.
+
+#### Data provided
+
+For example:
+
+1. for the EUR/USD pair from OANDA, a $1000 budget starting ith a $20 position, earned $64.15 with 201 winning trades and 35 loosing trades, using a 5 pip take profit with a 20 pip stop loss on the 4 minute timeframe.
+
