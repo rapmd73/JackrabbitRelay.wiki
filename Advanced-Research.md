@@ -48,5 +48,27 @@ We are committed to enhancing the value of our platform for all users, and by sp
 
 For example:
 
-1. for the EUR/USD pair from OANDA, a $1000 budget starting ith a $20 position, earned $64.15 with 201 winning trades and 35 loosing trades, using a 5 pip take profit with a 20 pip stop loss on the 4 minute timeframe.
+1. for the EUR/USD pair from OANDA, a $1000 budget starting ith a $20 position, earned $64.15 with 201 winning trades and 35 loosing trades, using a 5 pip take profit with a 20 pip stop loss on the 4 minute timeframe. Here is a partial view of the 4 minute analysis:
 
+```TXT
+---> EUR/USD
+Balance:                    1000.00000 at 50:1 margin yeilds 50000.00000
+Percent per trade:            2
+Timeframe:                  M4 
+Duration:                   17 days, 21:28:00
+Take Profit:                5 pips
+Stoploss:                   20 pips
+Reward-to-risk ratio (R:R): 0.25
+Win-to-loss ratio (W:L):    5.74
+
+TP - Take profit. SL - Stop loss.
+
+                                 Asset Buy                                                                            Asset Sell                                      
+Date/Time                   Units      StopLoss         Price       TProfit     Date/Time                    Trigger ->           P/L         Balance     Holding Time
+---------------------------------------------------------------------------     --------------------------------------------------------------------------------------
+2023-06-26 23:28:00          1000       1.08888       1.09088       1.09138     2023-06-27 01:36:00 TP       1.09148 ->       0.60000     50000.60000          2:08:00
+2023-06-27 01:40:00          1000       1.08982       1.09182       1.09232     2023-06-27 01:44:00 TP       1.09249 ->       0.67000     50001.27000          0:04:00
+2023-06-27 01:48:00          1000       1.09080       1.09280       1.09330     2023-06-27 06:44:00 TP       1.09336 ->       0.56000     50001.83000          4:56:00
+2023-06-27 06:48:00          1000       1.09076       1.09276       1.09326     2023-06-27 07:00:00 TP       1.09388 ->       1.12000     50002.95000          0:12:00
+2023-06-27 07:04:00          1000       1.09182       1.09382       1.09432     2023-06-27 08:04:00 TP       1.09439 ->       0.57000     50003.52000          1:00:00
+```
