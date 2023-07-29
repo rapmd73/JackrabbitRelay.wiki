@@ -22,6 +22,22 @@ Support is provided through the [issues](https://github.com/rapmd73/JackrabbitRe
 
 Do **NOT**, under any circumstances, use any Virtual Private Network (VPN, Online Privacy Service) software when connecting to a broker or exchange. A vast majority of these services use IP filtering as a part of their Know Your Customer (KYC, Identity Verification) and customer identifications services. As tempting as it is to do so, especially if you are a United States citizen, ***just don't do it***. If you are caught, and you eventually will be, ***You will loose all of your invested money*** and you will have no legal recourse as you ***deliberately*** *violated the broker/exchange terms of service and any applicacable jurisdictional (United States, for example) law*.
 
+Please be aware that these countries already have clear and defined laws against the usage of VPNs:
+
+1. Belarus
+1. China
+1. Egypt
+1. India
+1. Iran
+1. Iraq
+1. North Korea
+1. Oman
+1. Russia
+1. Türkiye
+1. Turkmenistan
+1. Uganda
+1. United Arab Emirates
+
 ## Special Notice
 
 [Sponsoring](https://github.com/sponsors/rapmd73) Jackrabbit Relay: Unlock Exclusive Advanced Research for Your Trading Success!
