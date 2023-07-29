@@ -23,19 +23,8 @@ By supporting the development of Jackrabbit Relay, you are not only helping to e
 You can help cover the expenses of developing and maintaining Jackrabbit be choosing one of the following:
 
 * Become a GitHub sponsor by clicking on the [heart shaped sponsor's button](https://github.com/sponsors/rapmd73) in the right column of this page. 
-* Subscribe or a one-time donation through [Buy me a cofee](https://www.buymeacoffee.com/rapmd). 
 * Sign up to [my patreon](https://www.patreon.com/RD3277) web site. There is only one tier.
 * Subscribe in the [Jackrabbit support server](https://discord.gg/puZCEDDJdn) on Discord
-
-If you would like to show your support with crypto, please use one of the following:
-
-| Asset | Address | Notes |
-| :--  | :-- | :-- |
-| BTC  | 3MUYwEqhktZSzYZ3uPe84YEU1FkGM51knx | This is **NOT** the lightening network |
-| ETH  | 0x53abfdea3828c7e8d4f7e1cb8d0c72eeddc72675 | |
-| LTC  | LU9dRVrJU18FZuuV2sxaLEVQhtKrkip6Cn | |
-| TRX  | TVTYoCRdnCdrS89mCzY9fyXhwyvr9masBP | Use only TRC20 network |
-| USDT | TVTYoCRdnCdrS89mCzY9fyXhwyvr9masBP | Use only TRC20 network |
 
 **Thank you**
 
