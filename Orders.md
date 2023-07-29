@@ -52,87 +52,190 @@ Description of the payload items
 
 ## Examples
 
-Here are examples of the payload:
+Here are examples of the payload. Payloads can be on a single line or spread acros multiple lines. The format below is multiple lines for readability.
 
-This example of a gewneralized payload for TradingView that uses the `{{ticker}}` macro
+This example of a gewneralized payload for TradingView that uses the `{{ticker}}` macro and requires the SymbolRemap to tell Relay to look up the asset from the `TV2Exchange` remap file.
 
 ```json
-{ "Exchange":"binance","Market":"Spot","Account":"MAIN","Action":"Buy","Asset":"{{ticker}}","SymbolRemap":"Yes","USD":"30" }
+{ 
+  "Exchange":"binance",
+  "Market":"Spot",
+  "Account":"MAIN",
+  "Action":"Buy",
+  "Asset":"{{ticker}}",
+  "SymbolRemap":"Yes",
+  "USD":"30",
+  "Identity":"YourIdentityString"
+}
 ```
 
 This example purchased $30 of AAVE on the FTX US exchange.
 
 ```json
-{ "Exchange":"ftxus","Market":"Spot","Account":"MAIN","Action":"Buy","Asset":"AAVE/USD","USD":"30" }
+{ 
+  "Exchange":"ftxus",
+  "Market":"Spot",
+  "Account":"MAIN",
+  "Action":"Buy",
+  "Asset":"AAVE/USD",
+  "USD":"30",
+  "Identity":"YourIdentityString"
+}
 ```
 
-This example purchases the minimum amount of AAVE in USD. The minimum
-amount is defined by the exchange.
+This example purchases the minimum amount of AAVE in USD. The minimum amount is defined by the exchange.
 
 ```json
-{ "Exchange":"ftxus","Market":"Spot","Account":"MAIN","Action":"Buy","Asset":"AAVE/USD" }
+{ 
+  "Exchange":"ftxus",
+  "Market":"Spot",
+  "Account":"MAIN",
+  "Action":"Buy",
+  "Asset":"AAVE/USD",
+  "Identity":"YourIdentityString"
+}
 ```
 
 This example sells $7 of AAVE
 
 ```json
-{ "Exchange":"ftxus","Market":"Spot","Account":"MAIN","Action":"Sell","Asset":"AAVE/USD","USD":"7" }
+{ 
+  "Exchange":"ftxus",
+  "Market":"Spot",
+  "Account":"MAIN",
+  "Action":"Sell",
+  "Asset":"AAVE/USD",
+  "USD":"7",
+  "Identity":"YourIdentityString"
+}
 ```
 
 This example sells th exchange minimum of AAVE
 
 ```json
-{ "Exchange":"ftxus","Market":"Spot","Account":"MAIN","Action":"Sell","Asset":"AAVE/USD" }
+{ 
+  "Exchange":"ftxus",
+  "Market":"Spot",
+  "Account":"MAIN",
+  "Action":"Sell",
+  "Asset":"AAVE/USD",
+  "Identity":"YourIdentityString"
+}
 ```
 
 This example close out or sells all of AAVE
 
 ```json
-{ "Exchange":"ftxus","Market":"Spot","Account":"MAIN","Action":"Close","Asset":"AAVE/USD" }
+{ 
+  "Exchange":"ftxus",
+  "Market":"Spot",
+  "Account":"MAIN",
+  "Action":"Close",
+  "Asset":"AAVE/USD",
+  "Identity":"YourIdentityString"
+}
 ```
 
 This example purchases AAVE using its base value, in this case, 1 AAVE
 
 ```json
-{ "Exchange":"kraken","Market":"Spot","Account":"MAIN","Action":"Buy","Asset":"AAVE/USD","Base":"1" }
+{ 
+  "Exchange":"kraken",
+  "Market":"Spot",
+  "Account":"MAIN",
+  "Action":"Buy",
+  "Asset":"AAVE/USD",
+  "Base":"1",
+  "Identity":"YourIdentityString"
+}
 ```
 
 This example purchases BCH by the value of BTC
 
 ```json
-{ "Exchange":"ftx","Market":"Spot","Account":"MAIN","Action":"Buy","Asset":"BCH/BTC","Quote":"1" }
+{ 
+  "Exchange":"ftx",
+  "Market":"Spot",
+  "Account":"MAIN",
+  "Action":"Buy",
+  "Asset":"BCH/BTC",
+  "Quote":"1",
+  "Identity":"YourIdentityString"
+}
 ```
 
 This example purchases BCH by the value of BTC using a limit MAKER order
 
 ```json
-{ "Exchange":"ftx","Market":"Spot","Account":"MAIN","Action":"Buy","Asset":"BCH/BTC","Quote":"1","OrderType":"LimitMaker","Close":"ASK" }
+{
+  "Exchange":"ftx",
+  "Market":"Spot",
+  "Account":"MAIN",
+  "Action":"Buy",
+  "Asset":"BCH/BTC",
+  "Quote":"1",
+  "OrderType":
+  "LimitMaker",
+  "Close":"ASK",
+  "Identity":"YourIdentityString"
+}
 ```
 
 This example purchase of a perpetual contract of AAVE with a leverage of 5
 
 ```json
-{ "Exchange":"ftx","Market":"Future","Account":"MAIN","Action":"Buy","Asset":"AAVE/USD:USD","Base":"1","Leverage":"5" }
+{ 
+  "Exchange":"ftx",
+  "Market":"Future",
+  "Account":"MAIN",
+  "Action":"Buy",
+  "Asset":"AAVE/USD:USD",
+  "Base":"1",
+  "Leverage":"5",
+  "Identity":"YourIdentityString"
+}
 ```
 
-This example purchase of a perpetual contract of AAVE with a leverage of 20, using an isolated margin
+This example purchase of a perpetual contract of AAVE with a leverage of 20, using an isolated margin.
 
 ```json
-{ "Exchange":"ftx","Market":"Future","Account":"MAIN","Action":"Buy","Asset":"AAVE/USD:USD","Base":"1","Leverage":"20","Margin":"Isolated" }
+{ 
+  "Exchange":"ftx",
+  "Market":"Future",
+  "Account":"MAIN",
+  "Action":"Buy",
+  "Asset":"AAVE/USD:USD",
+  "Base":"1",
+  "Leverage":"20",
+  "Margin":"Isolated",
+  "Identity":"YourIdentityString"
+}
 ```
 
-This example will purchasw 1% of the total value of the account using the
-USD conversion amount. Market order is assumed.
+This example will purchase 1% of the total value of the account using the USD conversion amount. Market order is assumed.
 
 ```json
-{ "Exchange":"kucoin","Market":"Spot","Account":"MAIN","Action":"Buy","Asset":"ADA/USDT","USD":"1%" }
+{ 
+  "Exchange":"kucoin",
+  "Market":"Spot",
+  "Account":"MAIN",
+  "Action":"Buy",
+  "Asset":"ADA/USDT",
+  "USD":"1%",
+  "Identity":"YourIdentityString"
+}
 ```
 
-This example closes the above. It is important to remember to maintain
-the percentage reference in closing a position. Relay only checks its
-internal tables as needed to retain maximum effecincy. That means you
-must explicitly tell it what tables to check.
+This example closes the above. It is important to remember to maintain the percentage reference in closing a position. Relay only checks its internal tables as needed to retain maximum effecincy. That means you must explicitly tell it what tables to check.
 
 ```json
-{ "Exchange":"kucoin","Market":"Spot","Account":"MAIN","Action":"Close","Asset":"ADA/USDT","USD":"1%" }
+{ 
+  "Exchange":"kucoin",
+  "Market":"Spot",
+  "Account":"MAIN",
+  "Action":"Close",
+  "Asset":"ADA/USDT",
+  "USD":"1%",
+  "Identity":"YourIdentityString"
+}
 ```
