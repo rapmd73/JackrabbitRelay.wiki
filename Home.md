@@ -2,15 +2,15 @@
 
 ## Introduction
 
-Jackrabbit Relay is a powerful program designed to facilitate automated algorithmic trading by serving as a bridge between various charting/custom software and brokers/exchanges. This software uses a REST API to transfer order payloads efficiently from charting/custom software to an exchange, enabling users to execute trades seamlessly and automatically.
+Jackrabbit Relay is a powerful program designed to facilitate automated algorithmic trading by serving as a bridge between various charting/custom software and brokers/exchanges. This software uses a REST API (Communication Interface) to transfer order payloads efficiently from charting/custom software to an exchange, enabling users to execute trades seamlessly and automatically.
 
-One of the most notable features of Jackrabbit Relay is its flexibility, as it can support multiple types of financial instruments, including stocks, forex, and cryptocurrencies. This means that users can apply automated algorithmic trading to a wide range of markets and trading strategies, allowing them to diversify their portfolio and improve their chances of success.
+One of the most notable features of Jackrabbit Relay is its flexibility, as it can support multiple types of financial instruments (Types of Assets), including stocks, forex, and cryptocurrencies. This means that users can apply automated algorithmic trading to a wide range of markets and trading strategies, allowing them to diversify their portfolio and improve their chances of success.
 
-Furthermore, Jackrabbit Relay is designed to work seamlessly with popular charting software like TradingView, providing users with a powerful toolset to generate trading signals and strategies. This feature enhances the usability of the program and broadens its potential user base, as it allows individuals to use their preferred charting tools to develop and test trading algorithms.
+Furthermore, Jackrabbit Relay is designed to work seamlessly with popular charting software (Graphical Analysis Tools), like TradingView, providing users with a powerful toolset to generate trading signals and strategies (Buy/Sell Indicators and Trading Plans). This feature enhances the usability of the program and broadens its potential user base, as it allows individuals to use their preferred charting tools to develop and test trading algorithms.
 
 Another significant advantage of Jackrabbit Relay is its educational value. The program is designed not only as a fully functional framework for trading but also as a teaching tool for programming. By using this program, individuals can learn how to code and apply their skills to the world of finance, gaining a unique and valuable perspective on the markets.
 
-Finally, Jackrabbit Relay is written in such a way that new brokers and exchanges can be supported dynamically, enabling unlimited future growth. This ensures that the program can adapt to changes in the market and continue to provide a valuable service to users for years to come.
+Finally, Jackrabbit Relay is written in such a way that new brokers and exchanges (Trading Platforms) can be supported dynamically, enabling unlimited future growth. This ensures that the program can adapt to changes in the market and continue to provide a valuable service to users for years to come.
 
 **IMPORTANT**: Read all documentation at least once before trying to install Jackrabbit Relay. Missing any step in the installation can result in errors and/or losses. If you have any problems, please visit the [known issues](https://github.com/rapmd73/JackrabbitRelay/wiki/Known-Issues) section as they may already have been solved or a workaround is available.
 
@@ -20,7 +20,7 @@ Support is provided through the [issues](https://github.com/rapmd73/JackrabbitRe
 
 ## Warning
 
-Do **NOT**, under any circumstances, use any Virtual Private Network (VPN) software when connecting to a broker or exchange. A vast majority of these services use IP filtering as a part of their Know Your Customer (KYC) and customer identifications services. As tempting as it is to do so, especially if you are a United States citizen, ***just don't do it***. If you are caught, and you eventually will be, ***You will loose all of your invested money*** and you will have no legal recourse as you ***deliberately*** *violated the broker/exchange terms of service and any applicacable jurisdictional (United States, for example) law*.
+Do **NOT**, under any circumstances, use any Virtual Private Network (VPN, Online Privacy Service) software when connecting to a broker or exchange. A vast majority of these services use IP filtering as a part of their Know Your Customer (KYC, Identity Verification) and customer identifications services. As tempting as it is to do so, especially if you are a United States citizen, ***just don't do it***. If you are caught, and you eventually will be, ***You will loose all of your invested money*** and you will have no legal recourse as you ***deliberately*** *violated the broker/exchange terms of service and any applicacable jurisdictional (United States, for example) law*.
 
 ## Special Notice
 
@@ -38,17 +38,11 @@ Witness the potential of the private repository in this enlightening [video](htt
 
 *Please note that we provide a free and limited version in the repository, meant to demonstrate the bot's capabilities. For live trading, we recommend using **DEMO** accounts for responsible exploration.*
 
-
-
-
-
-
-
 ## Risks
 
-Automated algorithmic trading carries inherent risks, and it's important to be aware of these risks to make informed trading decisions. There are several types of risks to consider, including market risk, liquidity risk, and operational risk. Market risk refers to the possibility of losses due to changes in the market, and can be managed through diversification and setting stop loss orders. Liquidity risk is the risk of not being able to execute trades due to low market liquidity, and can be mitigated by choosing liquid markets and maintaining adequate account balances. Operational risk relates to the potential for technical glitches or failures, and can be minimized through proper system design and testing.
+Automated algorithmic trading carries inherent risks, and it's important to be aware of these risks to make informed trading decisions. There are several types of risks to consider, including market risk, liquidity risk, and operational risk  (Technical Glitch or Failure Risk). Market risk refers to the possibility of losses due to changes in the market, and can be managed through diversification and setting stop loss orders. Liquidity risk is the risk of not being able to execute trades due to low market liquidity, and can be mitigated by choosing liquid markets and maintaining adequate account balances. Operational risk relates to the potential for technical glitches or failures, and can be minimized through proper system design and testing.
 
-In addition to understanding these types of risks, it's important to implement risk management strategies in your trading. This can include using position sizing to manage your exposure, setting stop loss orders to limit losses, and monitoring your trades to ensure they align with your trading plan. You can also use risk management tools like the Sharpe ratio and maximum drawdown to assess the risk-reward tradeoff of your trading strategy.
+In addition to understanding these types of risks, it's important to implement risk management strategies (Methods to Control Losses) in your trading. This can include using position sizing to manage your exposure, setting stop loss orders to limit losses, and monitoring your trades to ensure they align with your trading plan. You can also use risk management tools like the Sharpe ratio and maximum drawdown to assess the risk-reward tradeoff of your trading strategy.
 
 By understanding the risks of automated algorithmic trading and implementing effective risk management strategies, you can minimize the potential for losses and improve your chances of success. To learn more about the types of risks that exist in automated trading, please [click here](https://rapmd.net/Risk.shtml).
 
