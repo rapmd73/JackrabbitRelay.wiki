@@ -4,6 +4,8 @@
 
 [JSON Validator](https://rapmd.net/Validator.shtml)
 
+[https://github.com/rapmd73/fwoba](Frequency Weighted OrderBook Analysis)
+
 [Advanced Research](https://github.com/rapmd73/JackrabbitRelay/wiki/Advanced-Research)
 
 <details open><summary>Introduction</summary><br>
