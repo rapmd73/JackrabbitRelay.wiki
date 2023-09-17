@@ -38,7 +38,7 @@ The basic structure of the payload is the standard [order payload](https://githu
 | Conditional | Its presence alone is what defines a conditional order. The value is not evaluated. |
 | ConditionalOneShot | Only its presence matters, like above. This item determines if Jackrabbit Relay will allow more then 1 position, or accumulation. If this is a *one shot*, then only 1 position is allow. Any furture purchases are ignored as long as this position has not sold off. |
 | Direction | Because OlierTwist does not have access to the chart or your intentions, you **must** explicitly tell it the direction of the trade. |
-| SellAction | Buy/Sell|Close. This depends on the broker or exchange and the direction of the trade. |
+| SellAction | Buy/Sell/Close. This depends on the broker or exchange and the direction of the trade. |
 | TakeProfit | Pips, percentage, or flat price. "5p" for 5 pips, "5%" for 5%, "1.2344" as an exact price. |
 | StopLoss | Same format as TakeProfit, buy for your stop loss, if you have one. |
 
