@@ -1,6 +1,6 @@
 # Oliver Twist: Jackrabbit Relay conditional and orphan order manager
 
-In the realm of cryptocurrency and forex trading, precision, security, and efficiency are paramount. Meet **Oliver Twist**, the dedicated subprogram within the innovative **Jackrabbit Relsy** trading framework. Oliver Twist is your key to mastering conditional trading with a level of sophistication and flexibility that sets it apart from traditional exchanges.
+In the realm of cryptocurrency and forex trading, precision, security, and efficiency are paramount. Meet **Oliver Twist**, the dedicated subprogram within the innovative **Jackrabbit Relay** trading framework. Oliver Twist is your key to mastering conditional trading with a level of sophistication and flexibility that sets it apart from traditional exchanges.
 
 ## Unveiling Oliver Twist's Conditional Methodology
 
