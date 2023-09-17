@@ -26,8 +26,8 @@ Description of the payload items
 | `OverrideMaxAssets` | Override the `MaxAssets` setting from the account configuration for **THIS** order only. |
 | `RemapSymbol` | For use with the TradingView `{{ticker}}` macro. Only this order is remapped. Applies to THIS order only. |
 | `CloseOnSell` | For use with the TradingView, particularly strategies. Closes the enire position of a `sell` action. Applies to THIS order only.|
-| `Orphan` | Uses OliverTwist to manage and track limit orders. Applies to THIS order only. |
-| `Conditional` | Designates THIS order on this account is conditional. Any value is accepted as its presence is all that matters. |
+| `Orphan` | Uses [OliverTwist](https://github.com/rapmd73/JackrabbitRelay/wiki/OliverTwist) to manage and track limit orders. Applies to THIS order only. |
+| `Conditional` | Designates THIS order on this account is [conditional](https://github.com/rapmd73/JackrabbitRelay/wiki/OliverTwist). Any value is accepted as its presence is all that matters. |
 | `ConditionalOneShot` | THIS conditional order is allowed only *ONE* position. Subsequent purchases are ignored. |
 | `LedgerNotes` | This is a note about this trade that is recorded in the ledger once the trade is filled. Can be any text you want, as long as it doesn't break the JSON format. |
 
