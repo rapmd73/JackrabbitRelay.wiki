@@ -6,6 +6,42 @@ In the realm of cryptocurrency and forex trading, precision, security, and effic
 
 Oliver Twist's conditional methodology is a game-changer for traders, and in this comprehensive analysis, we dive deep into its core features and advantages. Let's explore how Oliver Twist empowers traders with simultaneous Take Profit (TP) and Stop Loss (SL) orders, market order discretion, enhanced privacy and security, automation, scalability, and an efficient strategy execution process that requires only a buy signal.
 
+### Simultaneous TP and SL Orders: An Example
+
+To illustrate the power of Oliver Twist's conditional methodology, let's dive into a real-world example of a conditional order payload:
+
+```json
+{
+  "Action": "Buy",
+  "Exchange": "oanda",
+  "Account": "FrenchVanilla",
+  "Asset": "EURUSD",
+  "EnforceFIFO": "Yes",
+  "Units": "-1",
+  "RemapSymbol": "Yes",
+  "Link": "https://www.tradingview.com/chart/M4dbBVTB/",
+  "Comment": "Conditional order entries",
+  "Conditional": "Yes",
+  "ConditionalOneShot": "Yes",
+  "Direction": "Short",
+  "SellAction": "Sell",
+  "TakeProfit": "5p",
+  "StopLoss": "200p",
+  "Identity": "YourIdentity"
+}
+```
+
+The basic structure of the payload is the standard [order payload](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders). The items below the Comment line are specific to conditional orders are are described here:
+
+| Item | Decription |
+| :-- | :-- |
+| Conditional | Its presence alone is what defines a conditional order. The value is not evaluated. |
+| ConditionalOneShot | Only its presence matters, like above. This item determines if Jackrabbit Relay will allow more then 1 position, or accumulation. If this is a *one shot*, then only 1 position is allow. Any furture purchases are ignored as long as this position has not sold off. |
+| Direction | Because OlierTwist does not have access to the chart or your intentions, you **must** explicitly tell it the direction of the trade. |
+| SellAction | Buy/Sell|Close. This depends on the broker or exchange and the direction of the trade. |
+| TakeProfit | Pips, percentage, or flat price. "5p" for 5 pips, "5%" for 5%, "1.2344" as an exact price. |
+| StopLoss | Same format as TakeProfit, buy for your stop loss, if you have one. |
+
 ### Simultaneous take profit and stop loss Orders
 
 Traditionally, traders often find themselves restricted to placing either a Take Profit (TP) or Stop Loss (SL) order for a given position. However, Oliver Twist defies this limitation by allowing traders to place both TP and SL orders simultaneously. This level of risk management precision is unparalleled and opens doors to a world of strategic possibilities.
