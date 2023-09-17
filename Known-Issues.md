@@ -152,6 +152,8 @@ Please follow this link for upgrading Python 3.10 to Python 3.11
 
 [Upgrading Python 3.10 to Python 3.11](https://ubuntuhandbook.org/index.php/2022/10/python-3-11-released-how-install-ubuntu/amp/)
 
+**UPDATE**: While Python 3.10 still has memory leaks, The most recent versions of Jackrabbit Relay aren't as prone to issues due to a different methodology used in managing multiprocessing situations.
+
 ## Kucoin Futures/TradingView
 
 Please be aware that Kucoin Futures pair are NOT listed on TradingView charts, but there is a workaround. You can use Binance charts on pairs that cross match between both exchanges. There are time differences in price action, but they can be easily analyzed and compensated for, especially with Jackrabbit TV or another pure accumulation approach. 
