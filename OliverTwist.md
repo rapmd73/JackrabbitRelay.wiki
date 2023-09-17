@@ -78,6 +78,27 @@ While Oliver Twist excels in handling conditional orders with precision and effi
 
 Orphan orders, within the framework of OliverTwist, are characterized by their simplicity. They are limit orders placed with a specific price and quantity without the expectation of a response or confirmation. Unlike conditional orders that rely on predefined conditions to trigger actions, orphan orders execute solely based on their predetermined parameters.
 
+### Understanding Orphan Orders: An Example
+
+To gain a clear understanding of how orphan orders function within Oliver Twist, let's examine a practical example of an orphan order payload:
+
+```json
+{
+  "Exchange": "kucoin",
+  "Market": "Spot",
+  "Account": "MAIN",
+  "Action": "Close",
+  "Price": "0.52",
+  "Asset": "XRPUSDT",
+  "OrderType": "Limit",
+  "RemapSymbol": "Yes",
+  "Orphan": "Yes",
+  "Identity": "YourIdentity"
+}
+```
+
+The only differing aspect of this order from a regular Jackrabbit Relay order is the **"Orphan":"Yes",** reference. Only its presence matters. Only limit orders are allowed as market order are processed immediately for the caller..
+
 ### Limit-Only Trading
 
 Orphan orders embrace a "limit-only" trading strategy. In this strategy, traders set a specific price at which they are willing to buy or sell an asset, and the order is executed when the market reaches that price level. The simplicity of this approach allows traders to precisely control their entry and exit points in the market.
