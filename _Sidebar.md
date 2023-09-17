@@ -72,10 +72,11 @@
 
 <details open><summary>Conditional Orders</summary><br>
 
-[JackrabbitRelay Order Payloads](https://github.com/rapmd73/JackrabbitRelay/wiki/Conditional-Orders)<br>
-[Payload Synopsis](https://github.com/rapmd73/JackrabbitRelay/wiki/Conditional-Orders#conditional-payload-synopsis)<br>
-[Cryptocurency Examples](https://github.com/rapmd73/JackrabbitRelay/wiki/Conditional-Orders#example-for-a-cryprocurreny-exchange)<br>
-[Forex Examples](https://github.com/rapmd73/JackrabbitRelay/wiki/Conditional-Orders#example-for-oanda)<br>
+[JackrabbitRelay Order Payloads](https://github.com/rapmd73/JackrabbitRelay/wiki/OliverTwist)<br>
+[Oliver Twist: Jackrabbit Relay conditional and orphan order manager](https://github.com/rapmd73/JackrabbitRelay/wiki/OliverTwist#oliver-twist-jackrabbit-relay-conditional-and-orphan-order-manager)<br>
+[Unveiling Oliver Twist's Conditional Methodology](https://github.com/rapmd73/JackrabbitRelay/wiki/OliverTwist#unveiling-oliver-twists-conditional-methodology)<br>
+[Managing Orphan Orders: The Limit-Only Approach](https://github.com/rapmd73/JackrabbitRelay/wiki/OliverTwist#managing-orphan-orders-the-limit-only-approach)<br>
+[The Literary Significance of "Oliver Twist"](https://github.com/rapmd73/JackrabbitRelay/wiki/OliverTwist#the-literary-significance-of-oliver-twist)<br>
 </details>
 
 ***
