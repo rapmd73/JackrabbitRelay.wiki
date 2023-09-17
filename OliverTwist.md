@@ -33,3 +33,31 @@ Perhaps the most unique feature of Oliver Twist is its streamlined strategy exec
 Oliver Twist is the epitome of advanced conditional trading in the cryptocurrency space. Its simultaneous TP and SL orders, market order discretion, and emphasis on privacy, security, automation, scalability, and efficient strategy execution make it an indispensable resource for traders seeking to master the art of conditional trading.
 
 Now, let's delve even deeper into Oliver Twist's conditional methodology and understand how it empowers traders to optimize their trading strategies.
+
+## Managing Orphan Orders: The Limit-Only Approach
+
+While Oliver Twist excels in handling conditional orders with precision and efficiency, it also accommodates a unique class of orders known as orphan orders. These orphan orders stand in stark contrast to conditional orders, as they are exclusively limit-only orders, representing a distinct trading approach.
+
+### Understanding Orphan Orders
+
+Orphan orders, within the framework of OliverTwist, are characterized by their simplicity. They are limit orders placed with a specific price and quantity without the expectation of a response or confirmation. Unlike conditional orders that rely on predefined conditions to trigger actions, orphan orders execute solely based on their predetermined parameters.
+
+### Limit-Only Trading
+
+Orphan orders embrace a "limit-only" trading strategy. In this strategy, traders set a specific price at which they are willing to buy or sell an asset, and the order is executed when the market reaches that price level. The simplicity of this approach allows traders to precisely control their entry and exit points in the market.
+
+### No Waiting for Response
+
+One of the defining features of orphan orders is that they do not wait for a response or confirmation. When a trader places an orphan order, it is sent to the market with the specified price and quantity, and it remains active until the market reaches the designated price level, executing the order without delay.
+
+### Limit Orders: Controlling Entry and Exit
+
+Orphan orders provide traders with a high level of control over their trades. By setting specific price levels for buy and sell orders, traders can strategically time their market entries and exits. This level of precision is valuable for traders with well-defined trading strategies.
+
+### Complementary to Conditional Orders
+
+It's worth noting that while orphan orders and conditional orders represent distinct approaches to trading, they can be complementary within a trader's overall strategy. Traders may utilize conditional orders for automated strategy execution and employ orphan orders when they seek precise control over individual trades.
+
+In the world of cryptocurrency trading, flexibility and adaptability are key, and OliverTwist seamlessly accommodates both conditional and orphan orders, ensuring that traders have the tools they need to execute their strategies with precision and efficiency.
+
+Oliver Twist, with its prowess in handling both conditional and orphan orders, empowers traders to explore diverse trading strategies and achieve their financial goals with confidence.
