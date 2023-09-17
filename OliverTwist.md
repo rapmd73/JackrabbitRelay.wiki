@@ -31,7 +31,7 @@ To illustrate the power of Oliver Twist's conditional methodology, let's dive in
 }
 ```
 
-The basic structure of the payload is the standard [order payload](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders). The items below the Comment line are specific to conditional orders are are described here:
+The basic structure of the payload is the standard [order payload](https://github.com/rapmd73/JackrabbitRelay/wiki/Orders). The items below the Comment line are specific to conditional orders and are described here:
 
 | Item | Decription |
 | :-- | :-- |
