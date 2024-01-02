@@ -2,6 +2,85 @@
 
 This section details the additional program in the Extras sub-directory and how to use them with examples.
 
+## Listing the markets
+
+This command designed to retrieve information about available markets on an exchange or broker. The output includes
+details such as currency pairs, leverage, bid and ask prices, and the spread between them. This utility aids in
+obtaining a comprehensive overview of the supported markets, facilitating informed decision-making for trading
+activities.
+
+### Running the program
+
+```BASH
+/home/JackrabbitRelay2/Extras/ListMarkets oanda CherryBlossom AUD
+```
+
+### Parameters for forex
+
+| Example | Description |
+| :-: | :-- |
+| oanda | The exchange to map. Must be lower case. |
+| CherryBlossom | The account name from the cfg file of the exchange. Must be the exact case of the config file. |
+| AUD | Search field. This will list the pairs with the search patteren in the market list. Case will be folded as needed. |
+
+### Example for forex
+
+| Column | Description |
+| :--|:--|
+| Forex Pair | Represents the currency pair for the respective market. |
+| Margin | Denotes the margin or leverage associated with the pair. |
+| Bid Price | Current bid price indicating the maximum buyer's offer. |
+| Spread | Difference between the bid and ask prices. |
+| Ask Price | Current ask price indicating the minimum seller's offer. |
+
+```BASH
+GBP/AUD                          20:1   1.86559   0.00035   1.86524
+AUD/JPY                          20:1  96.08900   0.02200  96.06700
+AUD/SGD                          20:1   0.89824   0.00044   0.89780
+AUD/HKD                          10:1   5.29234   0.00115   5.29119
+AUD/CHF                          25:1   0.57457   0.00021   0.57436
+AUD/NZD                          33:1   1.08159   0.00038   1.08121
+AUD/USD                          33:1   0.67717   0.00012   0.67705
+AUD/CAD                          33:1   0.90126   0.00024   0.90102
+EUR/AUD                          33:1   1.61839   0.00033   1.61806
+```
+
+### Running the program
+
+```BASH
+/home/JackrabbitRelay2/Extras/ListMarkets kraken MAIN LTC
+```
+
+### Parameters for forex
+
+| Example | Description |
+| :-: | :-- |
+| krakwen | The exchange to map. Must be lower case. |
+| MAIN | The account name from the cfg file of the exchange. Must be the exact case of the config file. |
+| LTC | Search field. This will list the pairs with the search patteren in the market list. Case will be folded as needed. |
+
+### Example for cryptocurrency
+
+| Column                  | Description |
+|:--|:--|
+| Normalized Name         | Provides a normalized name for the cryptocurrency pair, aiding strategy portability. |
+| Exchange/Internal Name  | Represents the internal name or symbol used within the exchange for the cryptocurrency asset. |
+| Market Type             | Indicates the market type for the asset; "spot" is implied if not explicitly mentioned. |
+| Bid Value               | Current bid price indicating the maximum price a buyer is willing to pay. |
+| Spread                  | Difference between the bid and ask prices, offering insights into market liquidity. |
+| Ask Value               | Current ask price indicating the minimum price a seller is willing to accept. |
+
+```BASH
+LTC/AUD                        LTCAUD                         spot           108.79000000         0.26000000       108.53000000
+LTC/ETH                        LTCETH                         spot             0.03104000         0.00005000         0.03099000
+LTC/GBP                        LTCGBP                         spot            58.17412000         0.06143000        58.11269000
+LTC/USDT                       LTCUSDT                        spot            73.40854000         0.02301000        73.38553000
+LTC/BTC                        XLTCXXBT                       margin           0.00161800         0.00000200         0.00161600
+LTC/EUR                        XLTCZEUR                       margin          67.03000000         0.02000000        67.01000000
+LTC/JPY                        XLTCZJPY                       spot         10422.00000000        32.00000000     10390.00000000
+LTC/USD                        XLTCZUSD                       margin          73.38000000         0.01000000        73.37000000
+```
+
 ## Charting a heatmap
 
 Correlation and inverse correlation are two related concepts in trading that measure the degree of statistical
@@ -80,6 +159,7 @@ the upper right corner that will all panning and zooming in/out of the heatmap.
 | oanda | The exchange to map. |
 | CherryBlossom | The account name from the cfg file of the exchange. |
 
-### Example
+### Example output
 
 ![Heatmap of all Oanda paits](https://github.com/rapmd73/JackrabbitRelay/blob/main/WikiImages/oanda.CherryBlossom.Heatmap.png)
+
