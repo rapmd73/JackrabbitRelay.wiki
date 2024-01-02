@@ -147,6 +147,7 @@
 ***
 
 <details open><summary>Additional Programs</summary><br>
+
 [Additional Programs](https://github.com/rapmd73/JackrabbitRelay/wiki/Additional-Programs)<br>
 </etails>
 
