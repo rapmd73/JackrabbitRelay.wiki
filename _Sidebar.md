@@ -146,6 +146,12 @@
 
 ***
 
+<details open><summary>Additional Programs</summary><br>
+[Additional Programs](https://github.com/rapmd73/JackrabbitRelay/wiki/Additional-Programs)<br>
+</etails>
+
+***
+
 <details open><summary>Roadmap</summary><br>
 
 [Roadmap](https://github.com/rapmd73/JackrabbitRelay/wiki/Roadmap#roadmap)<br>
@@ -168,3 +174,4 @@
 
 [Terms and Definitions](https://github.com/rapmd73/JackrabbitRelay/wiki/Terms-and-Definitions)
 </details>
+
