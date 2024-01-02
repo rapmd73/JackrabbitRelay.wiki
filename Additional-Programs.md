@@ -55,7 +55,7 @@ EUR/AUD                          33:1   1.61839   0.00033   1.61806
 
 | Example | Description |
 | :-: | :-- |
-| krakwen | The exchange to map. Must be lower case. |
+| kraken | The exchange to map. Must be lower case. |
 | MAIN | The account name from the cfg file of the exchange. Must be the exact case of the config file. |
 | LTC | Search field. This will list the pairs with the search patteren in the market list. Case will be folded as needed. |
 
@@ -80,6 +80,57 @@ LTC/EUR                        XLTCZEUR                       margin          67
 LTC/JPY                        XLTCZJPY                       spot         10422.00000000        32.00000000     10390.00000000
 LTC/USD                        XLTCZUSD                       margin          73.38000000         0.01000000        73.37000000
 ```
+
+## Analyzing a signle asset
+
+This command evaluates historical market data for a specified currency pair, providing insights into its price
+movements. The analysis includes details such as the highest timeframe, duration, maximum market high, minimum market
+low, highest market spread, market median, and average. Additionally, it calculates and presents statistics on price
+movements in terms of percentage changes. The command concludes with the total number of data points analyzed, the
+percentage of data points above average, and related metrics. This analysis can bew done on both forex and
+cryptocurrency pairs.
+
+### Running the program
+
+```BASH
+/home/JackrabbitRelay2/Extras/AnalyzeAsset oanda CherryBlossom HKD/JPY
+```
+
+### Example
+
+```BASH
+Highest timeframe for HKD/JPY is M
+Timeframe duration: 19 years, 7 months, 0 days
+
+Maximum market high:    19.4566
+Minimum market low:     7.1510
+Highest market spread:  12.3056
+
+Market median:          13.3038
+Market average:         13.8057
+
+Maximum M movement: 5.4650 (28.09%)
+Average M movement: 0.5986 (3.08%)
+
+Total Ms analyzed: 236
+Ms above average:  86 (36.44%)
+```
+
+### Understanding the output
+
+| Output Component       | Description |
+|:--|:--|
+| Highest Timeframe     | Indicates the highest timeframe for the analyzed currency pair (e.g., M for month, 2w for 2 weeks, or the highest timeframe of the exchange) |
+| Timeframe Duration    | Specifies the duration of historical data analyzed in years, months, and days. |
+| Maximum Market High   | Represents the highest recorded market high for the currency pair. |
+| Minimum Market Low    | Denotes the lowest recorded market low for the currency pair. |
+| Highest Market Spread | Presents the highest observed spread between bid and ask prices. |
+| Market Median         | Shows the median value of market prices during the analyzed period. |
+| Market Average        | Represents the average value of market prices during the analyzed period. |
+| Maximum M Movement    | Indicates the maximum movement in M units with corresponding percentage. |
+| Average M Movement    | Represents the average movement in M units with corresponding percentage. |
+| Total Ms Analyzed     | Specifies the total number of data points (Ms) analyzed based on the highest timeframe of the exchange or broker. |
+| Ms Above Average      | Indicates the number and percentage of data points above the average based on the highest timeframe of the exchange or broker. |
 
 ## Charting a heatmap
 
