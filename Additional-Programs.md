@@ -14,7 +14,7 @@ This section details the additional program in the Extras sub-directory and how 
 | :-: | :-- |
 | I | Save an image of the chart. Using **H** will save an interactive HTML file. 
 | oanda | The exchange to map. |
-| ChewrryBlossom | The account name from the cfg file of the exchange. |
+| CherryBlossom | The account name from the cfg file of the exchange. |
 
 ### Example
 
