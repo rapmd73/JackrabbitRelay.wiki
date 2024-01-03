@@ -1,0 +1,38 @@
+This command is a versatile tool that combines the functionalities of ListMarket and AnalyzeAsset to provide a
+comprehensive analysis of multiple trading pairs within a specific market or exchange.
+
+### Running the program
+
+```BASH
+/home/JackrabbitRelay2/Extras/AnalyzeMarket kraken MAIN LTC
+```
+
+```BASH
+Asset                TF        Max High         Max Low      Max Spread   Market Median  Market Average    Max Movement  % Max     Avg Movement  % Avg  Tot >AV Duration
+LTC/AUD              2w    525.00000000     53.00000000    472.00000000    289.00000000    150.12873563    255.47000000  48.66%     46.70954023   8.90%  87  34 3y 6m 12d
+LTC/ETH              2w      0.23439000      0.03023000      0.20416000      0.13231000      0.07620174      0.10023000  42.76%      0.01578067   6.73%  90  29 3y 7m 26d
+LTC/GBP              2w    294.64538000     25.38484000    269.26054000    160.01511000     80.09542348    138.36016000  46.96%     25.69340867   8.72%  90  33 3y 7m 26d
+LTC/USDT             2w    412.98999000     30.00000000    382.98999000    221.49499500    104.75510604    199.23999000  48.24%     35.36503344   8.56%  90  30 3y 7m 26d
+LTC/BTC              2w      0.02498000      0.00158600      0.02339400      0.01328300      0.00692784      0.01500000  60.05%      0.00192475   7.71% 182  27 7y 5m 6d
+LTC/EUR              2w    340.00000000      1.00000000    339.00000000    170.50000000     54.90136786    233.95000000  68.81%     19.59282869   5.76% 251  30 10y 3m 7d
+LTC/JPY              2w  44920.00000000   5479.00000000  39441.00000000  25199.50000000  13723.08974359  20896.00000000  46.52%   4034.89743590   8.98%  78  37 3y 1m 29d
+LTC/USD              2w    413.47000000      1.25000000    412.22000000    207.36000000     63.75329301    278.90000000  67.45%     23.38814516   5.66% 248  29 10y 1m 22d
+```
+
+
+| Column               | Description                                                                                  |
+|----------------------|----------------------------------------------------------------------------------------------|
+| Asset                | Represents the trading pair or asset under analysis                                           |
+| Timeframe            | Indicates the highest timeframe used for the analysis, e.g., "2w" for 2 weeks                  |
+| Max High             | Specifies the maximum recorded high price for the asset during the analyzed period            |
+| Max Low              | Denotes the minimum recorded low price for the asset during the analyzed period               |
+| Max Spread           | Presents the highest observed spread between bid and ask prices                               |
+| Market Median        | Represents the median value of market prices during the analyzed period                        |
+| Market Average       | Specifies the average value of market prices during the analyzed period                       |
+| Max Movement         | Indicates the maximum movement in the highest timeframe units with corresponding percentage    |
+| % Max                | Represents the percentage of maximum movement relative to the analyzed data                    |
+| Avg Movement         | Represents the average movement in the highest timeframe units with corresponding percentage    |
+| % Avg                | Represents the percentage of average movement relative to the analyzed data                    |
+| Tot >AV              | Indicates the total number of data points (Ms) above the average                               |
+| Duration             | Specifies the duration of the analysis in years, months, and days                             |
+
