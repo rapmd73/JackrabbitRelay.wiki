@@ -2,6 +2,59 @@
 
 This section details the additional program in the Extras sub-directory and how to use them with examples.
 
+## Getting your balances
+
+This command retrieves and displays the current balances for various assets in a specified account of the specified
+exchange/broker. It provides information on the total balance and the available balance (excluding amounts held in limit
+orders) for each listed asset. This tool is essential for tracking and managing the current financial state of a trading
+account, aiding in decision-making for trading strategies and asset allocation.
+
+### Running the program
+
+```BASH
+/home/JackrabbitRelay2/Extras/Balances oanda CherryBlossom
+```
+
+### Example for forex
+
+```BASH
+Balance         760.40960
+EUR/USD         722.57004 short  14.58
+
+### Running the program (2)
+
+```BASH
+/home/JackrabbitRelay2/Extras/Balances kraken MAIN
+
+### Example for cryptocurrency
+
+```BASH
+DOT                        0.00000012       0.00000012
+EOS                        0.00000120       0.00000120
+TRX                        0.00000046       0.00000046
+ETH                        0.00000001       0.00000001
+BTC                        0.00000000       0.00000000
+USD                        0.10620000       0.10620000
+```
+
+### Running the program (3)
+
+```BASH
+/home/JackrabbitRelay2/Extras/Balances binance Sandbox
+```
+
+### Example for cryptocurrency (2)
+
+```BASH
+ETH                        1.00000000       1.00000000
+BTC                        1.00000000       1.00000000
+LTC                        6.00000000       6.00000000
+BNB                        2.00000000       2.00000000
+USDT                   10000.00000000   10000.00000000
+TRX                     4758.00000000    4758.00000000
+XRP                      802.00000000     802.00000000
+```
+
 ## Listing the markets
 
 This command designed to retrieve information about available markets on an exchange or broker. The output includes
