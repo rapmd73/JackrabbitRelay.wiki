@@ -20,11 +20,13 @@ account, aiding in decision-making for trading strategies and asset allocation.
 ```BASH
 Balance         760.40960
 EUR/USD         722.57004 short  14.58
+```
 
 ### Running the program (2)
 
 ```BASH
 /home/JackrabbitRelay2/Extras/Balances kraken MAIN
+```
 
 ### Example for cryptocurrency
 
