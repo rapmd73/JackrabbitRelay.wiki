@@ -4,7 +4,6 @@ Here is a list of what's finishd (and working), what currently being worked on (
 
 ## In Progress
 
-1. Conditional orders: undergoing prototype testing
 1. Testing and bug fixing: the plight of bugs... seems never-ending
 1. Spot margin markets
 
@@ -24,12 +23,11 @@ Here is a list of what's finishd (and working), what currently being worked on (
       1. Improve limit order processing and management
       1. Improve ledger system
       1. Convert Version 1 programs to Version 2
-1. Version 1
+   1. Conditional orders: undergoing prototype testing
+   1. Advanced gridbot for OANDA
+1. Version 1 (**Obsolete**)
    1. Robust REST API server with payload processing. Current supported platforms,
       1. TradingView
-      1. MetaTrader 4
-      1. MetaTrader 5
-      1. NinjaTrader
       1. any JSON compliant payload (custom bot)
    1. Supports 100+ cryptocurrency exchanges
    1. Infinite gridbot (Equilibrium)
@@ -37,14 +35,19 @@ Here is a list of what's finishd (and working), what currently being worked on (
 
 ## Future Plans (Not in any particular order)
 
-1. Add web based configuration framework
+1. Add proxy framework from diverse distrubited functionality
+1. Add forward testing virtual exchange (Mimic)
+1. Add advanced gridbot for cryptocurrency market
 1. Add support to pull ledger data into spreadsheet format for tax/legal needs
 1. Add support for MetaTrader 5
+1. MetaTrader 4
+1. MetaTrader 5
+1. NinjaTrader
 1. Add support (REST API)
    1. Finandy
    1. Robinhood
    1. Interactive Brokers
-   1. Forex
+   1. Forex(.com)
    1. Trader Workstation (TWS)
    1. Saxo Bank
    1. IG Labs (IG)
@@ -52,4 +55,5 @@ Here is a list of what's finishd (and working), what currently being worked on (
    1. XMarkets
    1. 24Option
    1. TD Ameritrade (questionable, bought out by Schwab, API may go away)
+1. Add web based configuration framework
 1. Add FIX protocol
