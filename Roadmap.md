@@ -10,6 +10,11 @@ Here is a list of what's finishd (and working), what currently being worked on (
 ## Finished
 
 1. Version 2
+   1. Proxy framework (partially complete)
+      1. Markets
+      1. Ticker
+      1. OHLCV
+      1. Orderboook
    1. Distrubuted lock manager/memory data store
    1. Improve suppprt for previous completed cryptocurrency exchanges
    1. Rebuild entire frameork to allow expandability of additional exchanges/brokers
