@@ -8,7 +8,6 @@ This guide is an essential resource for anyone who is new to using TradingView a
 
 Please be sure to utilize the [JSON Validator](https://rapmd.net/Validator.shtml) to fully verify your order payloads. Note that there is a copy button that will copy the order payload, in compact form, to your clipboard. This is suitable for TradingView alert messages.
 
-
 ## Testing method
 
 ### Tester virtual exchange
@@ -42,7 +41,7 @@ This file sets the requirements for the tester virtual exchange.
 
 Use the following or something similar for your TradingView alert message, *order payload* (any asset can be used and no actual trades will be placed),
 
-```json
+```JSON
 { 
   "Exchange":"tester",
   "Market":"Spot",
@@ -115,6 +114,39 @@ Now for the order payload,
   "TBuys":"{{plot_5}}",
   "Link":"https://www.tradingview.com/chart/lMQAJ6YU",
   "Identity":"YourIdentity"
+}
+```
+
+Now lets put it all together. This is an example of using the DSR, an exchange, and conditional orders, all in a single payload. Comment(1/2/3), Recipe, and Link aren't needed, but recommended to help keep your order organized. This payload also uses TradingView macros. The take profit and stoploss are descretionary based upon *your* resk management.
+
+```JSON
+{ 
+  "Comment1","Basic order",
+  "Exchange":"dsr,kraken", 
+  "Account":"Kraken,MAIN", 
+  "Market":"Spot", 
+  "Action":"Buy", 
+  "Asset":"{{ticker}}", 
+  "Base":"1",
+  "RemapSymbol":"Yes",
+  "Comment2","DSR section",
+  "Recipe":"17/47 #Crossover 197 #Momentum", 
+  "Link":"https://www.tradingview.com/chart/M4dbBVTB/", 
+  "Time":"{{time}}", 
+  "Price":"{{close}}", 
+  "AvgProfit":"{{plot_0}}", 
+  "LProfit":"{{plot_1}}", 
+  "TCycles":"{{plot_2}}",
+  "CBuys":"{{plot_3}}", 
+  "MBCycle":"{{plot_4}}", 
+  "TBuys":"{{plot_5}}",
+  "Comment3":"Conditional order section", 
+  "Conditional":"Yes", 
+  "Direction":"Long", 
+  "SellAction":"Sell",
+  "TakeProfit":"2%",
+  "StopLoss":"9%",
+  "Identity":"Redacted"
 }
 ```
 
