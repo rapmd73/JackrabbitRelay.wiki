@@ -16,8 +16,6 @@ Exchanges that do **NOT** have a public API **WIL** have IP filtering and are al
 
    1. binance (via testnet)
    1. binanceusdm (via testnet)
-   1. ftx (via users)
-   1. ftxus (via live trading)
    1. kraken (spot market via live trading)
    1. kucoin (via live trading)
    1. kucoinfutures (via live trading)
@@ -51,7 +49,7 @@ Not all market types support trading. Some market types are for exchange usage o
 
 The public API test is conducted from a server located in the United States. The test requires that market, ticker, OHLCV, and orderbook data be readable without having to log in to the exchange. The importance of public access is that you are avle to verify the the market is transparent. While there is never any guarentees that the echange is fair, having transparency does help in making informed descisions.
 
-| Exchange | Public<br>API| TestNet  Maker<br>Fee | Taker<br>Fee || Order types | Market type | API | SECRET | UserID | UserLogin | Passphrase | 2Factor | PrivateKey | LoginWallet | Token |
+| Exchange | Public<br>API| TestNet | Maker<br>Fee | Taker<br>Fee | Order types | Market type | API | SECRET | UserID | UserLogin | Passphrase | 2Factor | PrivateKey | LoginWallet | Token |
 |:--|:-:|:-:|:-:|:-:|:--|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | [ace](https://ace.io/) | Y | - | 0.0005 | 0.001 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [alpaca](https://alpaca.markets) | - | Y | 0.0015 | 0.0025 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
@@ -93,7 +91,7 @@ The public API test is conducted from a server located in the United States. The
 | [bybit](https://www.bybit.com) | - | Y | 0.0001 | 0.00075 | Limit<br>ONLY    | spot<br>margin<br>future<br>swap<br>option<br>investment<br>unified<br>funding<br>fund<br>contract | Y | Y | - | - | - | - | - | - | - |
 | [cex](https://cex.io) | Y | - | 0.0016 | 0.0025 | Limit<br>ONLY    | spot | Y | Y | Y | - | - | - | - | - | - |
 | [coinbase](https://www.coinbase.com) | - | - | 0.004 | 0.006 | Limit<br>ONLY    | spot | Y | Y | - | - | - | - | - | - | - |
-| [coinbasepro](https://pro.coinbase.com/) | - | Y | 0.004 | 0.006 | Limit<br>Market  | spot | Y | Y | - | - | Y | - | - | - | - |
+| [coinbasepro](https://pro.coinbase.com/) | Y | Y | 0.004 | 0.006 | Limit<br>Market  | spot | Y | Y | - | - | Y | - | - | - | - |
 | [coincheck](https://coincheck.com) | Y | - | 0.0 | 0.0 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [coinex](https://www.coinex.com) | Y | - | 0.001 | 0.001 | Limit<br>ONLY    | spot | Y | Y | - | - | - | - | - | - | - |
 | [coinlist](https://coinlist.co) | Y | - | 0.0025 | 0.0045 | Limit<br>Market  | CoinList Pro<br>CoinList Pro trading account<br>Pro<br>pro<br>trade<br>trading<br>CoinList<br>CoinList wallet<br>Wallet<br>wallet<br>fund<br>funding | Y | Y | - | - | - | - | - | - | - |
@@ -115,8 +113,8 @@ The public API test is conducted from a server located in the United States. The
 | [hitbtc](https://hitbtc.com) | Y | Y | 0.0009 | 0.0009 | Limit<br>Market  | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
 | [hitbtc3](https://hitbtc.com) | Y | Y | 0.0009 | 0.0009 | Limit<br>Market  | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
 | [hollaex](https://hollaex.com) | Y | Y | 0.001 | 0.001 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
-| [htx](https://www.huobi.com) | Y | - | 0.002 | 0.002 | Limit<br>ONLY    | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
-| [huobi](https://www.huobi.com) | Y | - | 0.002 | 0.002 | Limit<br>ONLY    | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
+| [htx](https://www.huobi.com) | - | - | 0.002 | 0.002 | Limit<br>ONLY    | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
+| [huobi](https://www.huobi.com) | - | - | 0.002 | 0.002 | Limit<br>ONLY    | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
 | [huobijp](https://www.huobi.co.jp) | Y | - | 0.002 | 0.002 | Limit<br>ONLY    | spot | Y | Y | - | - | - | - | - | - | - |
 | [idex](https://idex.io) | Y | Y | UKNN | UKNW | Limit<br>Market  | spot | Y | Y | - | - | - | - | Y | Y | - |
 | [independentreserve](https://www.independentreserve.com) | Y | - | 0.005 | 0.005 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
