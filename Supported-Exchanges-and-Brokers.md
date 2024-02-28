@@ -72,7 +72,7 @@ The public API test is conducted from a server located in the United States. The
 | [bitforex](https://www.bitforex.com) | - | - | 0.1 | 0.1 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [bitget](https://www.bitget.com) | Y | - | UKNN | UKNW | Limit<br>ONLY    | spot<br>cross<br>isolated<br>swap<br>usdc_swap<br>future<br>p2p | Y | Y | - | - | Y | - | - | - | - |
 | [bithumb](https://www.bithumb.com) | Y | - | 0.25 | 0.25 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
-| [bitmart](https://www.bitmart.com/) | Y | - | 0.35000000000000003 | 0.4 | Limit<br>ONLY    | spot<br>swap | Y | Y | Y | - | - | - | - | - | - |
+| [bitmart](https://www.bitmart.com/) | Y | - | 0.35 | 0.4 | Limit<br>ONLY    | spot<br>swap | Y | Y | Y | - | - | - | - | - | - |
 | [bitmex](https://www.bitmex.com) | Y | Y | UKNN | UKNW | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [bitopro](https://www.bitopro.com) | Y | - | 0.1 | 0.2 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [bitpanda](https://onetrading.com/) | - | - | 0.1 | 0.15 | Limit<br>Market  | spot | Y | - | - | - | - | - | - | - | - |
@@ -91,10 +91,10 @@ The public API test is conducted from a server located in the United States. The
 | [bybit](https://www.bybit.com) | - | Y | 0.01 | 0.075 | Limit<br>ONLY    | spot<br>margin<br>future<br>swap<br>option<br>investment<br>unified<br>funding<br>fund<br>contract | Y | Y | - | - | - | - | - | - | - |
 | [cex](https://cex.io) | Y | - | 0.16 | 0.25 | Limit<br>ONLY    | spot | Y | Y | Y | - | - | - | - | - | - |
 | [coinbase](https://www.coinbase.com) | - | - | 0.4 | 0.6 | Limit<br>ONLY    | spot | Y | Y | - | - | - | - | - | - | - |
-| [coinbasepro](https://pro.coinbase.com/) | - | Y | 0.4 | 0.6 | Limit<br>Market  | spot | Y | Y | - | - | Y | - | - | - | - |
+| [coinbasepro](https://pro.coinbase.com/) | Y | Y | 0.4 | 0.6 | Limit<br>Market  | spot | Y | Y | - | - | Y | - | - | - | - |
 | [coincheck](https://coincheck.com) | Y | - | 0.0 | 0.0 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [coinex](https://www.coinex.com) | Y | - | 0.1 | 0.1 | Limit<br>ONLY    | spot | Y | Y | - | - | - | - | - | - | - |
-| [coinlist](https://coinlist.co) | Y | - | 0.25 | 0.44999999999999996 | Limit<br>Market  | CoinList Pro<br>CoinList Pro trading account<br>Pro<br>pro<br>trade<br>trading<br>CoinList<br>CoinList wallet<br>Wallet<br>wallet<br>fund<br>funding | Y | Y | - | - | - | - | - | - | - |
+| [coinlist](https://coinlist.co) | Y | - | 0.25 | 0.45 | Limit<br>Market  | CoinList Pro<br>CoinList Pro trading account<br>Pro<br>pro<br>trade<br>trading<br>CoinList<br>CoinList wallet<br>Wallet<br>wallet<br>fund<br>funding | Y | Y | - | - | - | - | - | - | - |
 | [coinmate](https://coinmate.io) | Y | - | 0.12 | 0.25 | Limit<br>Market  | spot | Y | Y | Y | - | - | - | - | - | - |
 | [coinmetro](https://coinmetro.com/) | Y | Y | 0.0 | 0.1 | Limit<br>Market  | spot | - | - | Y | - | - | - | - | - | Y |
 | [coinone](https://coinone.co.kr) | Y | - | 0.2 | 0.2 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
@@ -114,7 +114,7 @@ The public API test is conducted from a server located in the United States. The
 | [hitbtc3](https://hitbtc.com) | Y | Y | 0.09 | 0.09 | Limit<br>Market  | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
 | [hollaex](https://hollaex.com) | Y | Y | 0.1 | 0.1 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [htx](https://www.huobi.com) | Y | - | 0.2 | 0.2 | Limit<br>ONLY    | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
-| [huobi](https://www.huobi.com) | Y | - | 0.2 | 0.2 | Limit<br>ONLY    | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
+| [huobi](https://www.huobi.com) | - | - | 0.2 | 0.2 | Limit<br>ONLY    | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
 | [huobijp](https://www.huobi.co.jp) | Y | - | 0.2 | 0.2 | Limit<br>ONLY    | spot | Y | Y | - | - | - | - | - | - | - |
 | [idex](https://idex.io) | Y | Y | UKNN | UKNW | Limit<br>Market  | spot | Y | Y | - | - | - | - | Y | Y | - |
 | [independentreserve](https://www.independentreserve.com) | Y | - | 0.5 | 0.5 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
@@ -128,7 +128,7 @@ The public API test is conducted from a server located in the United States. The
 | [lbank](https://www.lbank.com) | Y | - | 0.1 | 0.1 | Limit<br>ONLY    | spot | Y | Y | - | - | - | - | - | - | - |
 | [luno](https://www.luno.com) | Y | - | 0.0 | 0.1 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [lykke](https://www.lykke.com) | Y | - | 0 | 0 | Limit<br>Market  | spot | Y | - | - | - | - | - | - | - | - |
-| [mercado](https://www.mercadobitcoin.com.br) | - | - | 0.3 | 0.7000000000000001 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
+| [mercado](https://www.mercadobitcoin.com.br) | - | - | 0.3 | 0.7 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [mexc](https://www.mexc.com/) | Y | - | 0.2 | 0.2 | Limit<br>ONLY    | spot<br>swap | Y | Y | - | - | - | - | - | - | - |
 | [ndax](https://ndax.io) | Y | Y | 0.2 | 0.25 | Limit<br>Market  | spot | Y | Y | Y | Y | Y | - | - | - | - |
 | [novadax](https://www.novadax.com.br) | Y | - | 0.25 | 0.5 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
