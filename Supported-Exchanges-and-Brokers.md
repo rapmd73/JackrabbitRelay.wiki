@@ -91,7 +91,7 @@ The public API test is conducted from a server located in the United States. The
 | [bybit](https://www.bybit.com) | - | Y | 0.0001 | 0.00075 | Limit<br>ONLY    | spot<br>margin<br>future<br>swap<br>option<br>investment<br>unified<br>funding<br>fund<br>contract | Y | Y | - | - | - | - | - | - | - |
 | [cex](https://cex.io) | Y | - | 0.0016 | 0.0025 | Limit<br>ONLY    | spot | Y | Y | Y | - | - | - | - | - | - |
 | [coinbase](https://www.coinbase.com) | - | - | 0.004 | 0.006 | Limit<br>ONLY    | spot | Y | Y | - | - | - | - | - | - | - |
-| [coinbasepro](https://pro.coinbase.com/) | Y | Y | 0.004 | 0.006 | Limit<br>Market  | spot | Y | Y | - | - | Y | - | - | - | - |
+| [coinbasepro](https://pro.coinbase.com/) | - | Y | 0.004 | 0.006 | Limit<br>Market  | spot | Y | Y | - | - | Y | - | - | - | - |
 | [coincheck](https://coincheck.com) | Y | - | 0.0 | 0.0 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [coinex](https://www.coinex.com) | Y | - | 0.001 | 0.001 | Limit<br>ONLY    | spot | Y | Y | - | - | - | - | - | - | - |
 | [coinlist](https://coinlist.co) | Y | - | 0.0025 | 0.0045 | Limit<br>Market  | CoinList Pro<br>CoinList Pro trading account<br>Pro<br>pro<br>trade<br>trading<br>CoinList<br>CoinList wallet<br>Wallet<br>wallet<br>fund<br>funding | Y | Y | - | - | - | - | - | - | - |
@@ -102,7 +102,7 @@ The public API test is conducted from a server located in the United States. The
 | [coinspot](https://www.coinspot.com.au) | Y | - | UKNN | UKNW | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [cryptocom](https://crypto.com/) | Y | Y | 0.004 | 0.004 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [currencycom](https://www.currency.com) | Y | Y | 0.002 | 0.002 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
-| [delta](https://www.delta.exchange) | Y | Y | 0.001 | 0.0015 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
+| [delta](https://www.delta.exchange) | - | Y | 0.001 | 0.0015 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [deribit](https://www.deribit.com) | Y | Y | UKNN | UKNW | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [digifinex](https://www.digifinex.com) | Y | - | 0.002 | 0.002 | Limit<br>ONLY    | spot<br>margin<br>OTC | Y | Y | - | - | - | - | - | - | - |
 | [exmo](https://exmo.me) | Y | - | 0.004 | 0.004 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
@@ -114,7 +114,7 @@ The public API test is conducted from a server located in the United States. The
 | [hitbtc3](https://hitbtc.com) | Y | Y | 0.0009 | 0.0009 | Limit<br>Market  | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
 | [hollaex](https://hollaex.com) | Y | Y | 0.001 | 0.001 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [htx](https://www.huobi.com) | - | - | 0.002 | 0.002 | Limit<br>ONLY    | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
-| [huobi](https://www.huobi.com) | - | - | 0.002 | 0.002 | Limit<br>ONLY    | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
+| [huobi](https://www.huobi.com) | Y | - | 0.002 | 0.002 | Limit<br>ONLY    | spot<br>funding<br>future | Y | Y | - | - | - | - | - | - | - |
 | [huobijp](https://www.huobi.co.jp) | Y | - | 0.002 | 0.002 | Limit<br>ONLY    | spot | Y | Y | - | - | - | - | - | - | - |
 | [idex](https://idex.io) | Y | Y | UKNN | UKNW | Limit<br>Market  | spot | Y | Y | - | - | - | - | Y | Y | - |
 | [independentreserve](https://www.independentreserve.com) | Y | - | 0.005 | 0.005 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
@@ -136,7 +136,7 @@ The public API test is conducted from a server located in the United States. The
 | [okcoin](https://www.okcoin.com) | Y | Y | 0.001 | 0.002 | Limit<br>ONLY    | classic<br>spot<br>funding<br>main<br>unified | Y | Y | - | - | Y | - | - | - | - |
 | [okx](https://www.okx.com) | Y | Y | 0.001 | 0.0015 | Limit<br>ONLY    | funding<br>trading<br>spot<br>future<br>futures<br>margin<br>swap<br>option | Y | Y | - | - | Y | - | - | - | - |
 | [onetrading](https://onetrading.com/) | - | - | 0.001 | 0.0015 | Limit<br>Market  | spot | Y | - | - | - | - | - | - | - | - |
-| [p2b](https://p2pb2b.com/) | Y | - | [[0.0, 0.2], [1.0, 0.18], [5.0, 0.16], [10.0, 0.14], [25.0, 0.12], [75.0, 0.1], [100.0, 0.08], [150.0, 0.06], [300.0, 0.04], [450.0, 0.02], [500.0, 0.01]] | [[0.0, 0.2], [1.0, 0.19], [5.0, 0.18], [10.0, 0.17], [25.0, 0.16], [75.0, 0.15], [100.0, 0.14], [150.0, 0.13], [300.0, 0.12], [450.0, 0.11], [500.0, 0.1]] | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
+| [p2b](https://p2pb2b.com/) | Y | - | 0.2 | 0.2 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [paymium](https://www.paymium.com) | Y | - | -0.001 | 0.005 | Limit<br>Market  | spot | Y | Y | - | - | - | - | - | - | - |
 | [phemex](https://phemex.com) | Y | Y | 0.001 | 0.001 | Limit<br>Market  | spot<br>swap | Y | Y | - | - | - | - | - | - | - |
 | [poloniex](https://www.poloniex.com) | Y | Y | 0.0009 | 0.0009 | Limit<br>ONLY    | spot<br>future | Y | Y | - | - | - | - | - | - | - |
