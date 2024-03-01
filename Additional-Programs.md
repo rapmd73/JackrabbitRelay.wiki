@@ -246,6 +246,27 @@ LTC/USD              2w    413.47000000      1.25000000    412.22000000    207.3
 | Tot >AV              | Indicates the total number of data points (Ms) above the average                               |
 | Duration             | Specifies the duration of the analysis in years, months, and days                             |
 
+## Building exchange profiles with public access
+
+This command create a new config or appends to an existing config file any exchanges that have a public API
+interface. The program will not create duplicate listings. You must provide the port number of your *local*
+Jackrabbit Relay.
+
+### Running the program
+
+```BASH
+/home/JackrabbitRelay2/Extras/AppendPublicConfig 1234
+```
+
+### Example output
+
+```BASH
+blofin
+coinmetro
+htx
+huobi
+indodax
+```
 ## Charting a heatmap
 
 Correlation and inverse correlation are two related concepts in trading that measure the degree of statistical
