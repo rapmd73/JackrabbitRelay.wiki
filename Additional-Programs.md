@@ -155,9 +155,9 @@ cryptocurrency pairs.
 
 | Example | Description |
 | :-: | :-- |
-| kraken | The exchange to map. Must be lower case. |
-| MAIN | The account name from the cfg file of the exchange. Must be the exact case of the config file. |
-| LTC | Search field. This will list the pairs with the search patteren in the market list. Case will be folded as needed. |
+| oanda | The exchange to map. Must be lower case. |
+| CherryBlosom | The account name from the cfg file of the exchange. Must be the exact case of the config file. |
+| HDK/JPY | Search field. This will list the pairs with the search patteren in the market list. Case will be folded as needed. |
 
 ### Example
 
@@ -250,7 +250,9 @@ LTC/USD              2w    413.47000000      1.25000000    412.22000000    207.3
 
 This command create a new config or appends to an existing config file any exchanges that have a public API
 interface. The program will not create duplicate listings. You must provide the port number of your *local*
-Jackrabbit Relay.
+Jackrabbit Relay. 
+
+**IMPORTANT**: Be sure you check your port. Fixing 100+ typos is a real pain.
 
 ### Running the program
 
@@ -267,6 +269,31 @@ htx
 huobi
 indodax
 ```
+
+## Building exchange profiles For Mimic to use public data sources
+
+This command create a new config or appends to an existing config file for MIMIC for using public API interface.
+The program will not create duplicate listings. You must provide the port number of your *local* Jackrabbit
+Relay.
+
+**IMPORTANT**: Be sure you check your port. Fixing 100+ typos is a real pain.
+
+### Running the program
+
+```BASH
+/home/JackrabbitRelay2/Extras/AppendMimicConfig 1234
+```
+
+### Example output
+
+```BASH
+blofin
+coinmetro
+htx
+huobi
+indodax
+```
+
 ## Charting a heatmap
 
 Correlation and inverse correlation are two related concepts in trading that measure the degree of statistical
