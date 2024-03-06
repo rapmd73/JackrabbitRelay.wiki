@@ -116,7 +116,7 @@
 
 <details open><summary>Jackrabbit-Mimic</summary><br>
 
-[Jackrabbit Mimic](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md)<br>
+[Jackrabbit Mimic](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic)<br>
 [Introduction](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#introduction)<br>
 [Usage](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#usage)<br>
 [Data Source Integration](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#data-source-integration)<br>
