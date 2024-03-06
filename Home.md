@@ -48,18 +48,6 @@ So, as you embark on this trading journey, remember that treating it as a hobby 
 
 Support is provided through the [issues](https://github.com/rapmd73/JackrabbitRelay/issues) section of this repository or through the [Jackrabbit support server](https://discord.gg/puZCEDDJdn) on Discord.
 
-
-
-
-
-
-
-
-
-
-
-
-
 ## Warning
 
 Do **NOT**, under any circumstances, use any Virtual Private Network (VPN, Online Privacy Service) software when connecting to a broker or exchange. A vast majority of these services use IP filtering as a part of their Know Your Customer (KYC, Identity Verification) and customer identifications services. As tempting as it is to do so, especially if you are a United States citizen, ***just don't do it***. If you are caught, and you eventually will be, ***You will loose all of your invested money*** and you will have no legal recourse as you ***deliberately*** *violated the broker/exchange terms of service and any applicacable jurisdictional (United States, for example) law*.
@@ -81,6 +69,38 @@ Please be aware that these countries already have clear and defined laws against
 1. United Arab Emirates
 
 ## Special Notice
+
+The long awaited [Jackrabbit Mimic](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic) is now **LIVE**.
+
+Jackrabbit Mimic is an innovative educational platform designed to provide traders with a hands-on learning
+experience in the dynamic world of cryptocurrency trading. It offers a comprehensive yet accessible environment
+where traders can gain practical insights into market dynamics, risk management strategies, and trading
+psychology.
+
+At its core, Mimic serves as a virtual exchange that mirrors the operations of real-world cryptocurrency markets,
+drawing upon live data from leading exchanges such as Binance, Kraken, and KuCoin. Through Mimic's immersive
+capabilities, traders can explore the nuances of market behavior, test trading strategies, and refine their
+decision-making processes in a controlled environment.
+
+One of Mimic's standout features is its innovative approach to shorting, simplifying the process of entering and
+exiting short positions while maintaining educational integrity. By allowing traders to issue negative amounts to
+initiate short positions, Mimic fosters a clear understanding of short-selling mechanics without the logistical
+complexities often associated with traditional exchanges.
+
+Mimic goes beyond being a mere trading simulator; it is a platform for continuous learning and skill development.
+Whether users are novice traders seeking to grasp the fundamentals of trading or experienced professionals
+looking to fine-tune their strategies, Mimic offers a wealth of educational resources and practical exercises to
+support their journey towards trading mastery.
+
+The platform provides a simple setup process, leveraging real-life cryptocurrency exchanges to mirror live data,
+including tickers, order books, and OHLCV data. While closely mimicking the functionality of a live exchange,
+Mimic also highlights subtle differences, ensuring users are aware of its unique features and capabilities.
+
+With Mimic, traders can maximize their learning experience by replicating the trading experience of a live
+cryptocurrency exchange while harnessing the power of real-time data. By following guidelines for effective
+usage, traders can unlock Mimic's full potential as a powerful tool for trading simulation and skill development.
+
+***
 
 [Sponsoring](https://github.com/sponsors/rapmd73) Jackrabbit Relay: Unlock Exclusive Advanced Research for Your Trading Success!
 
