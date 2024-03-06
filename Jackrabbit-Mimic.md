@@ -259,7 +259,7 @@ to offer direct support to patrons and sponsors of Jackrabbit Relay.
 
 Maintaining and updating Mimic requires significant resources, both in terms of time and costs. By prioritizing
 support for [patrons](https://patreon.com/RD3277) and [sponsors](https://github.com/sponsors/rapmd73) (please
-pick oe or the other, not both), I can ensure that they receive prompt assistance and continued access to the
+pick one or the other, not both), I can ensure that they receive prompt assistance and continued access to the
 latest features and improvements.
 
 Your understanding and support are greatly appreciated as I work to maintain the quality and sustainability of
