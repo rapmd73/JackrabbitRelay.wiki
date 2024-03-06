@@ -114,6 +114,28 @@
 
 ***
 
+<details open><summary>Jackrabbit-Mimic</summary><br>
+
+[Jackrabbit Mimic](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md)<br>
+[Introduction](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#introduction)<br>
+[Usage](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#usage)<br>
+[Data Source Integration](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#data-source-integration)<br>
+[Simple Setup Process](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#simple-setup-process)<br>
+[Understanding Differences](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#understanding-differences)<br>
+[Educational Focus](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#educational-focus)<br>
+[Setup and Configuration](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#setup-and-configuration)<br>
+[Wallets and history](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#wallets-and-history)<br>
+[How cryptocurrency wallets work](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#how-cryptocurrency-wallets-work)<br>
+[Long positions](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#Long-positions)<br>
+[Short positions](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#short-positions)<br>
+[Alert/Signal messages](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#alert-Signal-messages)<br>
+[Long positions](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#long-positions)<br>
+[Short positions](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#short-positions)<br>
+[Supporting Jackrabbit Mimic](https://github.com/rapmd73/JackrabbitRelay/wiki/Jackrabbit-Mimic.md#supporting-jackrabbit-mimic)<br>
+</details>
+
+***
+
 <details open><summary>Logs</summary><br>
 
 [Logs](https://github.com/rapmd73/JackrabbitRelay/wiki/Logs)<br>
