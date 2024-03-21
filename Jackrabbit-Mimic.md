@@ -60,6 +60,8 @@ powerful tool for trading simulation and skill development.
 
 ## Setup and Configuration
 
+Please watch the [Setup walkthrough](https://youtu.be/pLLloZZEfaQ) for Mimic before proceeding.
+
 It is importand to have the *latest* version of Jackrabbit Relay installed.
 
 There are a few commands that need to be ran before we can really begin to use Mimic. First, let's start with
