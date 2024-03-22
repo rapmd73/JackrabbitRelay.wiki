@@ -10,6 +10,10 @@ Here is a list of what's finishd (and working), what currently being worked on (
 ## Finished
 
 1. Version 2
+   1. Mimic virtual exchange (open alpha)
+      1. Program included to scan for allowable public APIs
+      1. Program included to build mimic.cfg fromavailable list of exchanges with public API
+      1. Program included to inspect a pair in a Mimic wallet (uses 0 balance approach)
    1. Proxy framework (partially complete)
       1. Markets
       1. Ticker
@@ -41,7 +45,6 @@ Here is a list of what's finishd (and working), what currently being worked on (
 ## Future Plans (Not in any particular order)
 
 1. Add proxy framework from diverse distrubited functionality
-1. Add forward testing virtual exchange (Mimic)
 1. Add advanced gridbot for cryptocurrency market
 1. Add support to pull ledger data into spreadsheet format for tax/legal needs
 1. Add support for MetaTrader 5
