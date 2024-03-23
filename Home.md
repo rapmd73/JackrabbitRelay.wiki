@@ -180,6 +180,7 @@ accounts.
    1. Cozzy
    1. bobo2314
    1. Alca
+   1. .m.e.d.i.a.t.e.
 
 Having the test accounts really help in tracking issues and solving
 problems. If you would like to donate a test account, please DM me of Discord.
@@ -189,6 +190,7 @@ problems. If you would like to donate a test account, please DM me of Discord.
 Yes, there's videos. Please watch them, then come back here and read
 everything. Rinse and repeat as many times as needed :)  In order of Newest first.
 
+[Configuring Jackrabbit Mimic](https://youtu.be/pLLloZZEfaQ)<br>
 [Deystifying the Jackrabbit Relay PCT table](https://youtu.be/aixrTAz7fHQ)<br>
 [Nuances of connecting TradingView](https://youtu.be/mBYgjIJTUBs)<br>
 [Installation and setup guide](https://youtu.be/Rwy_CCuXgIs)<br>
