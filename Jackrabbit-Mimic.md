@@ -8,46 +8,48 @@
 
 Jackrabbit Mimic is a groundbreaking educational platform meticulously designed to provide traders with a
 hands-on learning experience in the dynamic realm of cryptocurrency trading. Mimic transcends conventional
-simulation tools by offering a comprehensive yet accessible environment where traders can gain practical insights
-into market dynamics, risk management strategies, and trading psychology.
+simulation tools by offering a comprehensive yet accessible environment where traders can gain practical
+insights into market dynamics, risk management strategies, and trading psychology.
 
-At its core, Mimic serves as a virtual exchange that mirrors the operations of real-world cryptocurrency markets,
-drawing upon live data from leading exchanges such as Binance, Kraken, and KuCoin. Through Mimic's immersive
-capabilities, traders can explore the nuances of market behavior, test trading strategies, and refine their
-decision-making processes in a controlled environment.
+At its core, Mimic serves as a virtual exchange that mirrors the operations of real-world cryptocurrency
+markets, drawing upon live data from leading exchanges such as Binance, Kraken, and KuCoin. Through Mimic's
+immersive capabilities, traders can explore the nuances of market behavior, test trading strategies, and
+refine their decision-making processes in a controlled environment.
 
-One of Mimic's standout features is its innovative approach to shorting, which simplifies the process of entering
-and exiting short positions while maintaining educational integrity. By allowing traders to issue negative
-amounts to initiate short positions, Mimic fosters a clear understanding of short-selling mechanics without the
-logistical complexities often associated with traditional exchanges.
+One of Mimic's standout features is its innovative approach to shorting, which simplifies the process of
+entering and exiting short positions while maintaining educational integrity. By allowing traders to issue
+negative amounts to initiate short positions, Mimic fosters a clear understanding of short-selling mechanics
+without the logistical complexities often associated with traditional exchanges.
 
 Mimic is more than just a trading simulator; it is a platform for continuous learning and skill development.
 Whether you are a novice trader seeking to grasp the fundamentals of trading or an experienced professional
-looking to fine-tune your strategies, Mimic offers a wealth of educational resources and practical exercises to
-support your journey towards trading mastery.
+looking to fine-tune your strategies, Mimic offers a wealth of educational resources and practical exercises
+to support your journey towards trading mastery.
 
 ## Usage
 
-Mimic serves as a versatile tool for traders seeking to replicate the trading experience of a live cryptocurrency
-exchange while harnessing the power of real-time data. Below are guidelines for using Mimic effectively:
+Mimic serves as a versatile tool for traders seeking to replicate the trading experience of a live
+cryptocurrency exchange while harnessing the power of real-time data. Below are guidelines for using Mimic
+effectively:
 
 ### Data Source Integration
 
-Mimic leverages real-life cryptocurrency exchanges to mirror live data, including the ticker, order book, and
-OHLCV (Open, High, Low, Close, Volume) data. It is important to note that Mimic is designed to emulate the
-trading experience rather than directly replicate any specific exchange.
+Mimic leverages real-life cryptocurrency exchanges to mirror live data, including the ticker, order book,
+and OHLCV (Open, High, Low, Close, Volume) data. It is important to note that Mimic is designed to emulate
+the trading experience rather than directly replicate any specific exchange.
 
 ### Simple Setup Process
 
 Setting up Mimic is straightforward and aligns with the standard procedures for configuring a cryptocurrency
-exchange within the Jackrabbit Relay framework. The setup process ensures seamless integration with the chosen
-data source, enabling traders to access accurate and up-to-date market information for simulation purposes.
+exchange within the Jackrabbit Relay framework. The setup process ensures seamless integration with the
+chosen data source, enabling traders to access accurate and up-to-date market information for simulation
+purposes.
 
 ### Understanding Differences
 
-While Mimic closely mimics the functionality of a live exchange, there are subtle differences that traders should
-be aware of. These variances will be elaborated upon throughout the documentation to ensure a comprehensive
-understanding of Mimic's unique features and capabilities.
+While Mimic closely mimics the functionality of a live exchange, there are subtle differences that traders
+should be aware of. These variances will be elaborated upon throughout the documentation to ensure a
+comprehensive understanding of Mimic's unique features and capabilities.
 
 ### Educational Focus
 
@@ -64,24 +66,25 @@ Please watch the [Setup walkthrough](https://youtu.be/pLLloZZEfaQ) for Mimic bef
 
 It is importand to have the *latest* version of Jackrabbit Relay installed.
 
-There are a few commands that need to be ran before we can really begin to use Mimic. First, let's start with
-building configuration to all exchanges you have available is *YOUR* legal juristion. This program runs through
-four different tests to determin which exchange has a public API access point that *YOU* are allowed to use.
+There are a few commands that need to be ran before we can really begin to use Mimic. First, let's start
+with building configuration to all exchanges you have available is *YOUR* legal juristion. This program runs
+through four different tests to determin which exchange has a public API access point that *YOU* are allowed
+to use.
 
 ```BASH
 /home/GitHub/JackrabbitRelay/Extras/AppendPublicConfig <port>
 ```
 
-This command will build config files for every exchange you have access to. If an exchange already exists, it
-will APPEND the public reference to the config file. **AS A PRECAUTION**, You should back up your Relay folder
-**FIRST**.
+This command will build config files for every exchange you have access to. If an exchange already exists,
+it will APPEND the public reference to the config file. **AS A PRECAUTION**, You should back up your Relay
+folder **FIRST**.
 
-The port **MUST** be the port number of **YOUR** local Jackrabbit Relay server. ***Take the time to double check
-your typing as this command will generate 100+ config files***. Having to fix a simple typo after the fact will
-not be a pleseant experience.
+The port **MUST** be the port number of **YOUR** local Jackrabbit Relay server. ***Take the time to double
+check your typing as this command will generate 100+ config files***. Having to fix a simple typo after the
+fact will not be a pleseant experience.
 
-Here is an **EXAMPLE** of what will be created is *YOUR* Jackrabbit Relay Config folder. In this example, port 80
-is the port Jackrabbit Relay uses. API and SECRET **MUST** be *Public*.
+Here is an **EXAMPLE** of what will be created is *YOUR* Jackrabbit Relay Config folder. In this example,
+port 80 is the port Jackrabbit Relay uses. API and SECRET **MUST** be *Public*.
 
 ```JSON
 # Public access API 
@@ -162,32 +165,32 @@ Now for the particulars of the transaction history.
 
 ## How cryptocurrency wallets work
 
-For the purposes of this discussion and examples, the following assumptions will hold true and will be based upon
-BTC/USDT. We will buy/sell 0.001 BTC in these examples.
+For the purposes of this discussion and examples, the following assumptions will hold true and will be based
+upon BTC/USDT. We will buy/sell 0.001 BTC in these examples.
 
-Ticker: Ask: 67104.1, Bid: 67111.7, Spread: 7.6
+Ticker: Ask: 67104.1, Bid: 67111.7, Spread: 7.6<br>
 OHLCV: Open: 67130.1, High: 67157.1, Low: 67086.4, Close: 67093.0, Volume 0.01799784
 
-The two (2) wallets being used are BTC (base currency) and USDT (quote currency). BTC has a balance of zero (0),
-while USDT has a balance of 10,000.
+The two (2) wallets being used are BTC (base currency) and USDT (quote currency). BTC has a balance of zero
+(0), while USDT has a balance of 10,000.
 
 ### Long positions
 
 For a long position at the current price, the actual price your position will take place at is Bid+Apread or
 67111.7+7.6 or 67,119.3. The exchange we are using commands a 0.26% fee (Kraken)
 
-Since we want 0.001 BTC, we will pay 67.1193 USDT. 0.0009 (This value is based upon the quote side after fees are
-paid) will be add to the BTC wallet, a fee of 0.1745 USDT will be paid to Kraken while 67.1193 will be
-subtracted from the USDT wallet.
+Since we want 0.001 BTC, we will pay 67.1193 USDT. 0.0009 (This value is based upon the quote side after
+fees are paid) will be add to the BTC wallet, a fee of 0.1745 USDT will be paid to Kraken while 67.1193 will
+be subtracted from the USDT wallet.
 
 ### Short positions
 
-For a short position, atthe current price, the actual price your position will take place at is Ask-Spread or
-67104.1-7.6 or 67069.5.
+For a short position, atthe current price, the actual price your position will take place at is Ask-Spread
+or 67104.1-7.6 or 67069.5.
 
-Since we want 0.001 BTC, we will pay 67.0695 USDT. 0.0009 (This value is based upon the quote side after fees are
-paid) will be add to the BTC wallet, a fee of 0.1743 USDT will be paid to Kraken while 66.8961 will be
-subtracted from the USDT wallet.
+Since we want 0.001 BTC, we will pay 67.0695 USDT. 0.0009 (This value is based upon the quote side after
+fees are paid) will be add to the BTC wallet, a fee of 0.1743 USDT will be paid to Kraken while 66.8961 will
+be subtracted from the USDT wallet.
 
 ## Alert/Signal messages
 
@@ -251,6 +254,21 @@ Opening a short poition, then using OliverTwist to close it.
   "StopLoss":"7%",
   "Identity":"Redacted"
 }
+```
+
+### Position Flipping
+
+Position flipping in the cryptocurrency market involves quickly transitioning from buying to selling a
+cryptocurrency to profit from price movements. However, this carries the risk of losses due to market
+volatility, transaction costs, and timing challenges. Traders must be cautious and manage these risks
+effectively.
+
+To disable position in Mimic, you must add this line to your `mimic.cfg` for the specific account, or to
+your order payload. Using this technique in the `mimic.cfg` gives a global effect, while in the order pauload
+for fine tuned control,
+
+```JSON
+  "ReduceOnly":"Yes",
 ```
 
 ## Supporting Jackrabbit Mimic
