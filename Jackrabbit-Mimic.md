@@ -264,7 +264,7 @@ volatility, transaction costs, and timing challenges. Traders must be cautious a
 effectively.
 
 To disable position in Mimic, you must add this line to your `mimic.cfg` for the specific account, or to
-your order payload. Using this technique in the `mimic.cfg` gives a global effect, while in the order pauload
+your order payload. Using this technique in the `mimic.cfg` gives a global effect, while in the order payload
 for fine tuned control,
 
 ```JSON
