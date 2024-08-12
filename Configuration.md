@@ -51,6 +51,7 @@ A Jackrabbit Relay echange/broker config file can be quite elaborate, based upon
 | `Webhook` | Many functions backfeed into Jackrabbit Relay for efficiency. This is usually the local host (127.0.0.1)and the port Jackrabbit Relay is running on. |
 | `Identity` | This is this account's [identity](https://github.com/rapmd73/JackrabbitRelay/wiki/Identity) string. This **MUST** be the same for all accounts of the **same name**. It is optional and *WILL* override the main identity string in `Identity.cfg`. If you use an [account identity](https://github.com/rapmd73/JackrabbitRelay/wiki/Identity), be sure to use in in your order payload as well for that account reference. |
 | `Diagnostics` | Turn on diagnostics for extended logging. Jackrabbit Relay will become a chattering magpie and log files will grow *dramatically*. |
+| `NoLiquidation` | For **Mimic** only. This sets Mimic wallets to spot only where liquidation won't occur, but simply error with 'not enough balance' |
 
 ### Order types
 
