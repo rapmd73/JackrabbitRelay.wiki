@@ -72,4 +72,4 @@ By following these instructions, you will have set up an isolated Python environ
 
 Adding the activation command to `.bashrc` automates the process, ensuring that the virtual environment is always ready when you open a new terminal session, streamlining your development workflow.
 
-Now you can follow the rest of the Jackrabbit Relay [Install and Setup](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#installation/setup).
+Now you can follow the rest of the Jackrabbit Relay [Install and Setup](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#installing-and-setting-up-version-2).
