@@ -98,6 +98,11 @@ All version 1 files have been removed from the `/home/GitHub` folder and you are
 
 ## Installing and setting up Version 2
 
+ALL new versions of Jackrabbit Relay now use a virtual environment. Plesae follow these
+instructions to set up your [virtual
+environment](https://github.com/rapmd73/JackrabbitRelay/wiki/Creating-a-Virtual-Environment).
+This must be done **BEFORE CONTINUING**.
+
 Start with these shell commands
 
 ```bash

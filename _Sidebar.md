@@ -28,7 +28,7 @@
 
 <details open><summary>Installation-and-Setup</summary><br>
 
-[Creating a Virtual Environment](https://github.com/rapmd73/JackrabbitRelay/wiki/Creating-a-Virtual-Environment)
+[Creating a Virtual Environment](https://github.com/rapmd73/JackrabbitRelay/wiki/Creating-a-Virtual-Environment)<br>
 [Installation/Setup](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#installation/setup)<br>
 [Requirements](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#requirements)<br>
 [Stopping Version 1](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#stopping-version-1)<br>
