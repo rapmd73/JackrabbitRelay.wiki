@@ -4,6 +4,8 @@
 
 Welcome to Jackrabbit Relay, your gateway to the world of automated algorithmic trading. This powerful program serves as a bridge between various charting and custom software and brokers and exchanges, allowing for seamless and automated trading execution. In this introduction, we'll explore the capabilities of Jackrabbit Relay and what it means for your trading journey.
 
+**TL;DR**: Want to get started quickly? [Start here](https://github.com/rapmd73/JackrabbitRelay/wiki/Installation-and-Setup#installing-and-setting-up-version-2). This is a top down approach. READ everything.
+
 ### Unlocking Opportunities and Navigating Realities
 
 Jackrabbit Relay is more than just a software; it's your key to unlocking a world of trading possibilities while navigating the realities of financial markets. This software leverages a REST API (Communication Interface) to efficiently transfer order payloads from your charting or custom software to the exchange. This automation empowers you to execute trades effortlessly, but it's crucial to understand the full picture.
