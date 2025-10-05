@@ -82,6 +82,13 @@
 
 ***
 
+<details open><summary>Technical Analysis (TA)</summary><br>
+
+[JRR TA Introduction](https://github.com/rapmd73/JackrabbitRelay/wiki/JRR-Technical)<br>
+</details>
+
+***
+
 <details open><summary>Supported-Exchanges-and-Brokers</summary><br>
 
 [Supported Exchanges/Brokers](https://github.com/rapmd73/JackrabbitRelay/wiki/Supported-Exchanges-and-Brokers#supported-exchanges/brokers)<br>
