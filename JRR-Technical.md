@@ -27,6 +27,8 @@ One of the standout features of the JRR TA library is its ability to manage OHLC
 ### Customization
 The JRR TA library offers flexibility through customizable parameters for each indicator calculation. Traders can adjust settings such as periods and thresholds according to their specific strategies or preferences. This adaptability makes it suitable for both novice traders looking for straightforward implementations and experienced developers seeking advanced analytical capabilities.
 
+---
+
 ## Usage
 
 Here’s a simple example:
@@ -80,6 +82,70 @@ if __name__=='__main__':
 
 From here you can utilize various methods provided by this class to perform analyses like retrieving OHLCV data or calculating indicators like SMA or RSI.
 
-## Conclusion
-
 The Jackrabbit Relay Technical Analysis Library is an essential resource for anyone involved in quantitative trading or algorithmic strategy development within financial markets. Its robust architecture combined with an array of technical tools empowers users to make informed decisions based on comprehensive market analyses while maintaining ease-of-use through its intuitive design principles. Whether you are developing new trading algorithms or enhancing existing ones with reliable analytical capabilities—this library serves as a valuable addition to your toolkit in navigating complex market dynamics effectively.
+
+---
+
+## Understanding the Rolling Window (Matrix)
+
+The **rolling window**, also called the **matrix**, is the structural foundation of the entire analysis system. It acts as a living record of market behavior, continuously updating and evolving as new price data arrives.
+
+### 1. What the Rolling Window Is
+
+The rolling window is a list of lists — each row represents a single *moment in market time* (for example, one candlestick of OHLCV data: open, high, low, close, volume).  
+
+Every time new market information is received, it is appended to this matrix. Older data gradually moves out of view, leaving only the most recent observations.
+
+In essence, this creates a **sliding frame of reference** over the market, always showing the latest “X” periods of data (such as the last 5000 candles).  
+
+It’s not a static dataset — it’s dynamic, self-updating, and designed to reflect the most current state of the market without losing short-term context.
+
+### 2. Why It Matters
+
+Traditional indicators like Moving Averages or RSI rely on discrete series of prices stored elsewhere or recalculated each time.  
+
+By contrast, the rolling window keeps **all calculations transparent and in sync**. Each indicator adds its own column to the same shared structure. This means:
+
+- **Every transformation is visible.**
+  Nothing is hidden inside a function or overwritten in memory.
+
+  You can inspect each step of computation — from raw OHLCV data to intermediate averages and final indicator outputs.
+
+- **Historical continuity is preserved.**
+  Each new row adds to the story; no indicator acts in isolation.
+
+- **Indicators are interdependent.**
+  Because all values share the same row alignment, one indicator can reference another directly (for instance, using SMA output as input for MACD), producing compound, layered analytics without opaque recalculations.
+
+### 3. Transparency vs. Traditional Indicators
+
+Most charting platforms calculate indicators in memory, hiding intermediary data and logic.  
+
+The matrix approach exposes the entire analytical process, line by line:
+
+| Timestamp | Open | High | Low | Close | Volume | SMA | EMA | RSI | ADX |
+|---|---|---|---|---|---|---|---|---|---|
+| 12:00:00   | 1.23 | 1.25 | 1.22 | 1.24 | 2000 | 1.22 | 1.23 | 54 | 23 |
+| 12:01:00   | 1.24 | 1.27 | 1.23 | 1.26 | 2300 | 1.23 | 1.24 | 56 | 25 |
+
+Every cell can be traced back to its source and method of computation.  
+
+This level of transparency allows complete auditability of the trading logic — you can see **how** and **why** each number was produced.
+
+### 4. Benefits of the Rolling Matrix
+
+- **Unified Data Environment:** All indicators, statistics, and price series exist within one coherent table.  
+
+- **Cumulative Learning:** The system doesn’t recalculate everything from scratch; it builds intelligence over time.  
+
+- **Error Detection:** Since all rows are human-readable, anomalies or data feed errors are immediately visible.  
+
+- **Research Transparency:** It provides an empirical framework for testing and understanding the actual formation of trading signals.
+
+### 5. Conceptual Summary
+
+The rolling window is not just a data structure; it is the **core instrument of market transparency**.  
+
+It turns the hidden machinery of technical analysis into something that can be observed, measured, and verified.  
+
+Every indicator built on top of it — from SMA to Ichimoku — inherits this openness, allowing the trader or researcher to see, in clear detail, the evolution of each computed value as the market unfolds in real time.
