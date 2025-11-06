@@ -230,6 +230,7 @@ The core of the `TechnicalAnalysis` class is its extensive library of technical 
 **Other Indicators:**
 
 *   **`BollingerBands(idx, period=20, stddev_mult=2)`**: Volatility bands placed above and below a moving average.
+*   **`BollingerBandsB(self, CloseIDX, UpperBandIDX, LowerBandIDX)`**: Calculates the Bollinger Bands %B indicator to quantify the price's position relative to the upper and lower bands.
 *   **`Volatility(CloseIDX=4, periods=14)`**: Calculates the statistical volatility of the asset.
 *   **`Support(low_idx=3, period=14)`**: Identifies the support level based on recent lows.
 *   **`Resistance(high_idx=2, period=14)`**: Identifies the resistance level based on recent highs.
