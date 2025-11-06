@@ -1,102 +1,143 @@
 # Technical Analysis Indicators
 
-## CandleCounter(self, idx, target_value, reset_count) 
+This wiki page provides a detailed an alysis of the `TechnicalAnalysis` class from the `Technical-Analysis.py` script, a powerful tool designed for financial market analysis. This script is part of the Jackrabbit Relay project, an API endpoint for cryptocurrency and forex exchanges.
 
-The CandleCounter is a function designed to monitor a specific event over a series of data points, referred to as "candles," which are often used in financial analysis. When the function is called, it first checks if there is any data available; if not, it adds a placeholder and exits. It then retrieves the most recent data point and attempts to access a particular value within that point. If successful, it looks at the previous count from the last recorded data point to determine how many more candles should be tracked. If the current value matches a predefined target, it resets this count to a specified number; otherwise, it decrements the count until it reaches zero. Finally, this updated count is added back into the dataset for future reference.
+**Disclaimer:** The code is not multiprocessing or thread-safe.
 
-| Trigger (-1) | Counter |
-| --: | --: |
-| -1.00000000 | 10.00000000 |
-|  0.00000000 |  9.00000000 |
-|  1.00000000 |  8.00000000 |
-|  0.00000000 |  7.00000000 |
-|  0.00000000 |  6.00000000 |
-|  0.00000000 |  5.00000000 |
-|  0.00000000 |  4.00000000 |
+## Class: TechnicalAnalysis
 
+The `TechnicalAnalysis` class provides a comprehensive suite of tools for technical analysis of financial market data. It interfaces with the Jackrabbit Relay to fetch market data and applies a wide range of technical indicators and candlestick pattern recognition algorithms.
 
+### Initialization
 
+The class is initialized with the following parameters:
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| `exchange` | `str` | The name of the exchange to connect to. |
+| `account` | `str` | The account name on the exchange. |
+| `asset` | `str` | The asset to be analyzed (e.g., 'BTC/USD'). |
+| `timeframe` | `str` | The timeframe for the OHLCV data (e.g., '1h', '4h', '1d'). |
+| `count` | `int` | The number of historical candles to fetch. The default is 5000. |
+| `length` | `int` | The padding for display purposes. The default is 16. |
+| `precision` | `int` | The numerical precision for display. The default is 8. |
 
-ts2date(self,timestamp)
-Win2Text(self,idx)
-Log(self,idx,end=0,purge=False)
-Display(self,idx)
-GetSize(self)
-GetRow(self,row)
-LastRow(self)
-AddColumn(self,value)
-Load(self,fn=None,verbose=True)
-Rolling(self,slice=None)
-UpdateOHLCVRolling(self,live=True)
-ReadOHLCV(self,fn)
-GetOHLCV(self)
-GetTicker(self)
-GetSyntheticTicker(self,previous_ticker,deviation=0.0005)
-MakeOHLCV(self,days=0,hours=0,minutes=0,seconds=60,synthetic=False)
+### Data Handling Methods
 
+These methods are responsible for managing the historical and live market data.
 
+*   **`Load(fn=None, verbose=True)`**: Reloads the data matrix from a log file.
+*   **`Rolling(slice=None)`**: Manages a rolling window of market data, adding new data slices and ensuring the window size is maintained.
+*   **`UpdateOHLCVRolling(live=True)`**: Updates the rolling window with the latest OHLCV (Open, High, Low, Close, Volume) data.
 
-| Cross(self,idx1,idx2) | 2 columns (fast/slow | **2 columns**, distance between the 2 columns, Cross over/under |
-| SMA(self,idx,period=17) | Closing (4) is a common index | 1 column, the simple moving average |
-| EMA(self,idx,period=17) | Closing (4) is a common index | 1 column, the exponential moving average |
-| WMA(self,idx,period=17) | Closing (4) is a common index | 1 column, the weighted moving average |
-| VWMA(self,idx,period=17) | Closing (4) is a common index | 1 column, the volume weighted moving average |
-RMA(self, idx, period=14)
-HMA(self, wmaIDX, wma2IDX, period=21)
-ZeroLag(self, idx, period=17)
-SineWeight(self, idx, period=17)
-JMA(self, idx=4, period=14, phase=0, factor=0.45)
-RSI(self, idx, period=14)
-ADX(self, high_idx=2, low_idx=3, close_idx=4, period=14)
-BollingerBands(self, idx, period=20, stddev_mult=2)
-MACD(self, idxFAST, idxSLOW, period=9, signal_func=None)
-ATR(self, high_idx=1, low_idx=2, close_idx=4, period=14, malen=14, smooth_func=None)
-Stochastic(self, high_idx, low_idx, close_idx, k_period=14, k_smooth=3, d_smooth=3, ma_func=None)
-WilliamsR(self, high_idx, low_idx, close_idx, period=14)
-Volatility(self, CloseIDX=4, periods=14)
-Support(self, low_idx=3, period=14)
-Resistance(self, high_idx=2, period=14)
-PSAR(self, HighIDX=2, LowIDX=3, startAF=0.02, stepAF=0.02, maxAF=0.2)
-Momentum(self, colIDX, period=10)
-RateOfChange(self, colIDX, period=10,absolute=False)
-OBV(self, closeIDX=4, volumeIDX=5)
-VolumePriceTrend(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, VolIDX=5)
-VWAP(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, VolIDX=5)
-Vortex(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, period=14)
-Aroon(self, HighIDX=2, LowIDX=3, period=14)
-IchimokuCloud(self, tenkan_idx, kijun_idx, senkouA_idx, senkouB_idx, chikou_idx, close_idx=4)
+### Data Retrieval Methods
 
-Doji(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4,threshold=0.1)
-TriStarDoji(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4,threshold1=0.1,threshold2=0.1,threshold3=0.1)
-Hammer(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4)
-InvertedHammer(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4)
-SpinningTop(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4)
-HangingMan(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4)
-ShootingStar(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4)
-BullishMarubozu(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4,threshold=0.1)
-BearishMarubozu(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4,threshold=0.1)
-HighWave(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4,threshold=2)
-BullishBeltHold(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4,threshold=0.1)
-BearishBeltHold(self,OpenIDX=1,HighIDX=2,LowIDX=3,CloseIDX=4,threshold=0.1)
-BullishEngulfing(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4)
-BearishEngulfing(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4)
-TweezerTops(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-TweezerBottoms(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-PiercingLine(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4)
-DarkCloudCover(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4)
-BullishHarami(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4)
-BearishHarami(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4)
-BullishHaramiCross(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-BearishHaramiCross(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-MatchingLow(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-BullishMatHold3(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-BearishMatHold(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-BullishMatHold5(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-BearishMatHold5(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-BullishKickingByLength(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-BearishKickingByLength(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-BullishSeparatingLines(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-BearishSeparatingLines(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, tol=0.001)
-BullishKicker(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4)
-BearishKicker(self, OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4)
+These methods fetch data from the exchange via the Jackrabbit Relay.
+
+*   **`GetOHLCV()`**: Retrieves historical OHLCV data.
+*   **`GetTicker()`**: Fetches the latest ticker information for the specified asset.
+
+### Synthetic Data Generation
+
+For testing and simulation purposes, the class can generate synthetic market data.
+
+*   **`GetSyntheticTicker(previous_ticker, deviation=0.0005)`**: Generates a synthetic forex ticker with realistic fluctuations.
+*   **`MakeOHLCV(days=0, hours=0, minutes=0, seconds=60, synthetic=False)`**: Creates an OHLCV record from ticker data over a specified duration.
+
+### Technical Indicators
+
+The core of the `TechnicalAnalysis` class is its extensive library of technical indicators. These methods calculate various metrics that can be used to analyze market trends and volatility.
+
+**Moving Averages:**
+
+*   **`SMA(idx, period=17)`**: Simple Moving Average.
+*   **`EMA(idx, period=17)`**: Exponential Moving Average.
+*   **`WMA(idx, period=17)`**: Weighted Moving Average.
+*   **`HMA(wmaIDX, wma2IDX, period=21)`**: Hull Moving Average.
+*   **`VWMA(idx, vol_idx=5, period=20)`**: Volume Weighted Moving Average.
+*   **`RMA(idx, period=14)`**: Wilder's Moving Average.
+*   **`JMA(idx=4, period=14, phase=0, factor=0.45)`**: Jurik Moving Average.
+
+**Oscillators and Trend Indicators:**
+
+*   **`RSI(idx, period=14)`**: Relative Strength Index.
+*   **`ADX(high_idx=2, low_idx=3, close_idx=4, period=14)`**: Average Directional Index.
+*   **`MACD(idxFAST, idxSLOW, period=9, signal_func=None)`**: Moving Average Convergence Divergence.
+*   **`ATR(high_idx=1, low_idx=2, close_idx=4, period=14, malen=14, smooth_func=None)`**: Average True Range.
+*   **`Stochastic(high_idx, low_idx, close_idx, k_period=14, k_smooth=3, d_smooth=3, ma_func=None)`**: Stochastic Oscillator.
+*   **`WilliamsR(high_idx, low_idx, close_idx, period=14)`**: Williams %R.
+*   **`Momentum(colIDX, period=10)`**: Measures the rate of the rise or fall in stock prices.
+*   **`RateOfChange(colIDX, period=10, absolute=False)`**: Rate of Change.
+*   **`OBV(closeIDX=4, volumeIDX=5)`**: On-Balance Volume.
+*   **`VolumePriceTrend(OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, VolIDX=5)`**: Volume Price Trend.
+*   **`VWAP(OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, VolIDX=5)`**: Volume Weighted Average Price.
+*   **`Vortex(OpenIDX=1, HighIDX=2, LowIDX=3, CloseIDX=4, period=14)`**: Vortex Indicator.
+*   **`Aroon(HighIDX=2, LowIDX=3, period=14)`**: Aroon Indicator.
+*   **`IchimokuCloud(...)`**: A collection of indicators that show support and resistance levels, as well as momentum and trend direction.
+
+**Other Indicators:**
+
+*   **`BollingerBands(idx, period=20, stddev_mult=2)`**: Volatility bands placed above and below a moving average.
+*   **`Volatility(CloseIDX=4, periods=14)`**: Calculates the statistical volatility of the asset.
+*   **`Support(low_idx=3, period=14)`**: Identifies the support level based on recent lows.
+*   **`Resistance(high_idx=2, period=14)`**: Identifies the resistance level based on recent highs.
+*   **`PSAR(HighIDX=2, LowIDX=3, startAF=0.02, stepAF=0.02, maxAF=0.2)`**: Parabolic Stop and Reverse.
+
+### Candlestick Patterns
+
+The class also includes a comprehensive set of methods to detect various bullish and bearish candlestick patterns, which can indicate potential market reversals or continuations.
+
+**Single Candle Patterns:**
+
+*   `Doji`
+*   `Hammer`
+*   `InvertedHammer`
+*   `SpinningTop`
+*   `HangingMan`
+*   `ShootingStar`
+*   `BullishMarubozu`
+*   `BearishMarubozu`
+*   `HighWave`
+*   `BullishBeltHold`
+*   `BearishBeltHold`
+
+**Dual Candle Patterns:**
+
+*   `BullishEngulfing`
+*   `BearishEngulfing`
+*   `TweezerTops`
+*   `TweezerBottoms`
+*   `PiercingLine`
+*   `DarkCloudCover`
+*   `BullishHarami`
+*   `BearishHarami`
+*   `BullishHaramiCross`
+*   `BearishHaramiCross`
+*   `MatchingLow`
+*   `BullishSeparatingLines`
+*   `BearishSeparatingLines`
+*   `BullishKicker`
+*   `BearishKicker`
+
+**Multi-Candle Patterns:**
+
+*   `TriStarDoji`
+*   `BullishMatHold3`
+*   `BearishMatHold`
+*   `BullishMatHold5`
+*   `BearishMatHold5`
+*   `BullishKickingByLength`
+*   `BearishKickingByLength`
+
+### Helper Methods
+
+These utility methods assist with data formatting and display.
+
+*   **`ts2date(timestamp)`**: Converts a Unix timestamp to a human-readable date string.
+*   **`Win2Text(idx)`**: Formats a row of the data window for display.
+*   **`Log(idx, end=0, purge=False)`**: Logs data from the window to a file.
+*   **`Display(idx)`**: Prints a formatted row of data to the console.
+*   **`GetSize()`**: Returns the number of rows in the data window.
+*   **`GetRow(row)`**: Retrieves a specific row from the window.
+*   **`LastRow()`**: A convenience method to get the last row.
+*   **`AddColumn(value)`**: Adds a new data column to the latest entry in the window.
