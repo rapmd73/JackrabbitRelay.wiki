@@ -84,7 +84,8 @@
 
 <details open><summary>Technical Analysis (TA)</summary><br>
 
-[JRR TA Introduction](https://github.com/rapmd73/JackrabbitRelay/wiki/JRR-Technical)<br>
+[JRR Technical Analysis Introduction](https://github.com/rapmd73/JackrabbitRelay/wiki/JRR-Technical)<br>
+[jrrTA Functions](https://github.com/rapmd73/JackrabbitRelay/wiki/jrrTAfunctions.md)<br>
 </details>
 
 ***
