@@ -23,7 +23,7 @@ By supporting the development of Jackrabbit Relay, you are not only helping to e
 You can help cover the expenses of developing and maintaining Jackrabbit be choosing one of the following:
 
 * Become a GitHub sponsor by clicking on the [heart shaped sponsor's button](https://github.com/sponsors/rapmd73) in the right column of this page. 
-* Sign up to [my patreon](https://www.patreon.com/RD3277) web site. There is only one tier.
+* Sign up to [my patreon](https://www.patreon.com/RD3277) web site and select the Jackrabbit TV/Relay tier ($25/month).
 * Subscribe in the [Jackrabbit support server](https://discord.gg/puZCEDDJdn) on Discord
 
 **Thank you**
